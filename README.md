@@ -219,8 +219,9 @@ part from OpenStreetMap and are released under the Open Database License (ODbL) 
   doi:10.6084/m9.figshare.24259573.v4. CC BY 4.0.
 - **EpiST-Shield v2.0.0** (district daily admissions): Hossain MM, Hossen MR, Ahammad I, Zenodo 2026,
   doi:10.5281/zenodo.23572711. MIT.
-- **Recife notifications**: dos Santos MF, de Melo ASR, Ricardo CL, Dengue Cases in Recife, Brazil
-  (2013–2025): Clean and Geocoded Dataset, Zenodo record 19412786. CC BY 4.0.
+- **Recife notifications**: Ferreira dos Santos M, dos Santos Rodrigues de Melo A, de Lima Ricardo C,
+  Arboviral Disease Cases in Recife, Brazil (2013–2025): Clean and Geocoded Dataset, Zenodo 2026,
+  doi:10.5281/zenodo.19412786. CC BY 4.0.
 - **Mendeley Data** (CC BY 4.0): Hasan M, Ifti EJ, Ifty F, doi:10.17632/cgwjshkx5k.2; Nazmun Naher,
   doi:10.17632/z5mvwrfgsz.1. Changes made: xlsx converted to CSV.
 - **DGHS** (annual totals and dashboard) and **BBS** (census): no licence stated; used as calibration
