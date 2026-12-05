@@ -1,0 +1,9 @@
+{
+  "status": "pilot on one generator run",
+  "run_dir": "<scratch>/regen/large",
+  "seed": 4001,
+  "people_per_city": 2000,
+  "note": "homes are simulated, population grids and cell counts come from the generator's run",
+  "git_commit": "10ca8ce",
+  "created": "2026-11-01 16:46:30"
+}

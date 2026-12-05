@@ -1,0 +1,6 @@
+run_name: small
+seed: 20261019
+years: [2023]
+cities: [dhaka_north, dhaka_south, chattogram, barishal]
+calibration_iterations: 18
+output_csv: true

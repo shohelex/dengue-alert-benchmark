@@ -1,0 +1,56 @@
+{
+  "status": "pilot: one seed, one generator; not the paper's results",
+  "run_dir": "<scratch>/regen/large",
+  "seed": 301,
+  "outbreaks_per_city": 40,
+  "thinned_by_reporting_yield": true,
+  "sizes": "from natural epidemics, per city",
+  "epsilon_dp": 0.5,
+  "matched_target": "1 false alarm per 52 cell-weeks",
+  "git_commit": "28437af",
+  "created": "2026-11-01 16:32:56",
+  "cities": [
+    {
+      "city": "dhaka_north",
+      "cells": 263,
+      "case_reports": 179745,
+      "facility_reports": 90380,
+      "centres": 40,
+      "outbreak_sizes": [
+        160,
+        246,
+        422
+      ],
+      "outbreaks_all_streams": 40,
+      "outbreaks_facility_stream": 40
+    },
+    {
+      "city": "dhaka_south",
+      "cells": 136,
+      "case_reports": 127733,
+      "facility_reports": 66076,
+      "centres": 40,
+      "outbreak_sizes": [
+        154,
+        236,
+        366
+      ],
+      "outbreaks_all_streams": 40,
+      "outbreaks_facility_stream": 40
+    },
+    {
+      "city": "chattogram",
+      "cells": 242,
+      "case_reports": 55158,
+      "facility_reports": 7069,
+      "centres": 24,
+      "outbreak_sizes": [
+        106,
+        152,
+        222
+      ],
+      "outbreaks_all_streams": 40,
+      "outbreaks_facility_stream": 40
+    }
+  ]
+}

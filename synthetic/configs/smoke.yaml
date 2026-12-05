@@ -1,0 +1,6 @@
+run_name: smoke
+seed: 11
+years: [2023]
+cities: [barishal]
+calibration_iterations: 12
+output_csv: false

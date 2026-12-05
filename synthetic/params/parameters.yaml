@@ -1,0 +1,345 @@
+geography:
+  h3_resolution:
+    value: 8
+    source: assumption
+    note: "H3 cells of about 0.74 km2 stand in for wards, because current ward polygons are not openly available."
+  max_commute_km:
+    value: 12.0
+    source: assumption
+  commute_kernel_km:
+    value: 3.0
+    source: assumption
+    note: "Gravity kernel exp(-d/3 km) weighted by destination population."
+  commute_top_k:
+    value: 40
+    source: assumption
+    note: "Each home cell keeps its 40 most likely daytime destinations."
+  share_time_at_day_location:
+    value: 0.4
+    source: assumption
+    note: "Aedes aegypti bites in daytime, so commuters are exposed at work or school too."
+  commuter_share_adult:
+    value: 0.55
+    source: assumption
+  commuter_share_child:
+    value: 0.30
+    source: assumption
+  spatial_risk_sd:
+    value: 0.7
+    source: assumption
+    note: "SD of the log breeding-habitat field across cells."
+  spatial_risk_smoothing_rings:
+    value: 2
+    source: assumption
+  spatial_risk_year_correlation:
+    value: 0.7
+    source: assumption
+
+transmission:
+  symptomatic_fraction:
+    value: 0.25
+    source: "Bhatt et al. 2013, Nature 496:504-507, doi:10.1038/nature12060 (96 M apparent of 390 M infections)"
+  intrinsic_incubation_mean_days:
+    value: 5.9
+    source: "Chan & Johansson 2012, PLoS One 7:e50972, doi:10.1371/journal.pone.0050972"
+  intrinsic_incubation_sd_days:
+    value: 1.5
+    source: assumption
+  human_infectious_days:
+    value: 5.0
+    source: "WHO 2009 dengue guidelines (viraemia lasts about 4-5 days)"
+  susceptible_fraction_start_of_year:
+    value: 0.85
+    source: assumption
+    note: "Share susceptible to the season's dominant serotype; serotype turnover (DENV-3, DENV-2, DENV-3) is not modelled explicitly."
+  rain_window_days:
+    value: 60
+    source: assumption
+  rain_lag_days:
+    value: 30
+    source: "Literature review: rainfall effects at 1-2 month lags in Dhaka (Hasan et al. 2024)"
+  rain_half_saturation_mm:
+    value: 120.0
+    source: assumption
+  shape_multiplier_bounds:
+    value: [0.4, 2.5]
+    source: assumption
+    note: "Limits of the monthly calibration multiplier g, so weather keeps driving the season and g only corrects it."
+  habitat_floor:
+    value: 0.25
+    source: assumption
+    note: "Stored water and construction sites keep some breeding in the dry season."
+  temperature_smoothing_days:
+    value: 7
+    source: assumption
+  importation_per_100k_per_day:
+    value: 0.05
+    source: assumption
+    note: "Scaled by the national epidemic curve; seeds each season."
+  thermal_traits:
+    source: "Mordecai et al. 2017, S2 Text Table B (Ae. aegypti; PMC5423694); verified 2026-10-20, see research_notes/.../parameter_verification.md"
+    value:
+      a:   {form: briere,    c: 2.02e-4, T0: 13.35, Tm: 40.08}
+      EFD: {form: briere,    c: 8.56e-3, T0: 14.58, Tm: 34.61}
+      pEA: {form: quadratic, c: 5.99e-3, T0: 13.56, Tm: 38.29}
+      MDR: {form: briere,    c: 7.86e-5, T0: 11.36, Tm: 39.17}
+      lf:  {form: quadratic, c: 1.48e-1, T0: 9.16,  Tm: 37.73}
+      b:   {form: briere,    c: 8.49e-4, T0: 17.05, Tm: 35.83}
+      c:   {form: briere,    c: 4.91e-4, T0: 12.22, Tm: 37.46}
+      PDR: {form: briere,    c: 6.65e-5, T0: 10.68, Tm: 45.90}
+
+care_and_testing:
+  p_seek_care_dengue:
+    value: 0.70
+    source: assumption
+    note: "65% of symptomatic Flu Near You reporters did not seek care (Baltrusaitis et al. 2018); dengue is more severe, so a higher value is used."
+  p_seek_care_ofi:
+    value: 0.45
+    source: assumption
+  p_tested_given_care_dengue:
+    value: 0.65
+    source: assumption
+  p_tested_given_care_ofi_base:
+    value: 0.08
+    source: assumption
+  p_tested_given_care_ofi_season_boost:
+    value: 0.35
+    source: assumption
+    note: "Testing of febrile patients rises with dengue awareness during the season."
+  private_facility_share:
+    value: 0.78
+    source: "Mutsuddy et al. 2019 (private facilities treated 78% of reported cases, 2013-2017)"
+  test_sensitivity_profile:
+    value: elisa
+    source: "choice: elisa (default; consistent with 0.84 overall NS1 RDT sensitivity in Dhaka, Suzuki et al. 2019) or rdt_kikuti2019 (lower field values, for the sensitivity sweep)"
+  ns1_sensitivity_by_illness_day:
+    value: {1: 0.90, 2: 0.87, 3: 0.84, 4: 0.70, 5: 0.52, 6: 0.52, 7: 0.52}
+    source: "ELISA anchors: days 1-3 0.90 to 0.84 (Hunsperger et al. 2016, J Infect Dis, doi:10.1093/infdis/jiw103, abstract); >3 days 0.70 (Hang et al. 2009); days 4-8 0.522 (Duong et al. 2011). Day 2 interpolated (assumption). Consistent with 0.84 overall for an NS1 RDT in Dhaka (Suzuki et al. 2019). See research_notes/.../parameter_verification.md 2d"
+  igm_sensitivity_by_illness_day:
+    value: {1: 0.05, 2: 0.23, 3: 0.41, 4: 0.62, 5: 0.84, 6: 0.84, 7: 0.84}
+    source: "ELISA anchors: days 1-3 0.05 to 0.41 (Hunsperger et al. 2016, abstract); days 4-8 0.836 (Pal et al. 2015). Days 2 and 4 interpolated (assumption). See parameter_verification.md 2d"
+  ns1_sensitivity_rdt_kikuti2019:
+    value: {1: 0.432, 2: 0.432, 3: 0.339, 4: 0.500, 5: 0.167, 6: 0.167, 7: 0.167}
+    source: "Alternative for sensitivity sweeps (not used by default): Kikuti et al. 2019, PLoS One 14:e0213301, Tables 2-3 (stored sera; small n on days 4-7)"
+  igm_sensitivity_rdt_kikuti2019:
+    value: {1: 0.064, 2: 0.064, 3: 0.125, 4: 0.313, 5: 0.267, 6: 0.267, 7: 0.267}
+    source: "Alternative for sensitivity sweeps (not used by default): Kikuti et al. 2019, Tables 2-3"
+  ns1_specificity:
+    value: 0.98
+    source: "Kikuti et al. 2019, PLoS One 14:e0213301 (0.982); Suzuki et al. 2019, Dhaka (0.990)"
+  igm_specificity:
+    value: 0.95
+    source: "assumption (unverified; febrile-patient studies report 0.88-0.96, Kikuti et al. 2019 gives 0.963); cross-reactivity with other flaviviruses"
+  p_combo_test:
+    value: 0.30
+    source: assumption
+    note: "Share tested with both NS1 and IgM."
+  test_day_mean_dengue:
+    value: 3.0
+    source: assumption
+    note: "Illness day at testing; NS1 is usually ordered in the first days of fever."
+  p_admit:
+    value: {no_warning_signs: 0.30, warning_signs: 0.75, severe: 0.95}
+    source: "assumption; Low et al. 2011 report 46.4% hospitalisation among dengue cases"
+  p_dghs_reports_admission:
+    value: 0.65
+    source: "Prothom Alo (English), 22 Sep 2026, four Dhaka hospitals: DGHS counted 7,038 of 10,668 admissions (about 66%), https://en.prothomalo.com/bangladesh/tarjg9blv4; Haider N et al. Int J Infect Dis 2023;136:1-4, https://doi.org/10.1016/j.ijid.2023.08.026; sensitivity range 0.55-0.75"
+  admission_delay_days_mean:
+    value: 5.0
+    source: "Prattay KMR et al. PLoS Negl Trop Dis 2022 (336 dengue inpatients, Dhaka 2019): mean onset-to-admission 5 days, SD 2.44, range 0-15, https://doi.org/10.1371/journal.pntd.0010297"
+    note: "Not read by synthetic/denguesim/people.py (admission day is derived from defervescence/test day), so this value currently has no effect on the data."
+  dghs_report_delay_days_max:
+    value: 2
+    source: assumption
+  cfr_admitted_severe:
+    value: 0.06
+    source: "assumption chosen so that deaths per reported admission are about 0.4-0.6% (DGHS 2023-2025: 0.53%, 0.57%, 0.40%)"
+  covid_care_factor_2020:
+    value: 0.25
+    source: "assumption; 2020 had only 1,405 reported cases during COVID-19"
+
+clinical:
+  severity_given_symptomatic_dengue:
+    value: {severe: 0.03, warning_signs: 0.14}
+    source: "assumption between community and outpatient figures: severe 5.7% of outpatient dengue (Nguyen et al. 2017), 6-10.5% of adult primary-care dengue (Low et al. 2011), about 20% of Bangladeshi inpatients (BMC Infect Dis 2025)"
+  severity_age_multiplier:
+    value: {"0-4": 1.6, "5-14": 1.2, "15-29": 0.9, "30-44": 1.0, "45-59": 1.2, "60+": 1.7}
+    source: "assumption; case fatality rose about 30% per decade of age in 2023 (Asaduzzaman et al. 2025)"
+  defervescence_day_probs:
+    value: {3: 0.15, 4: 0.30, 5: 0.30, 6: 0.15, 7: 0.10}
+    source: "WHO 2009: critical phase around defervescence, usually days 3-7"
+  fever_temp_mean_c:
+    value: {dengue: 38.6, ofi: 38.2}
+    source: "Low et al. 2011 report median 38.3 vs 38.0 C at first visit; peak values assumed slightly higher"
+  symptom_prevalence:
+    source: "Low et al. 2011, PLoS NTD 5:e1191 (dengue vs OFI); TOSSE and CORIZA from Gregory CJ et al. Am J Trop Med Hyg 2010;82(5):922-929, Table 2 (cough 38% vs 62%, nasal congestion 35% vs 59%), https://doi.org/10.4269/ajtmh.2010.09-0552, lowered slightly for the first 72 h; CONJUNTVIT/PETEQUIA_N/DOR_COSTAS are assumptions"
+    value:
+      CEFALEIA:    {dengue: 0.800, ofi: 0.687}
+      MIALGIA:     {dengue: 0.692, ofi: 0.637}
+      ARTRALGIA:   {dengue: 0.608, ofi: 0.426}
+      DOR_RETRO:   {dengue: 0.260, ofi: 0.159}
+      EXANTEMA:    {dengue: 0.096, ofi: 0.036}
+      NAUSEA:      {dengue: 0.500, ofi: 0.289}
+      VOMITO:      {dengue: 0.164, ofi: 0.084}
+      ANOREXIA:    {dengue: 0.812, ofi: 0.599}
+      DIARREIA:    {dengue: 0.148, ofi: 0.093}
+      SANGRAMENTO: {dengue: 0.052, ofi: 0.0176}
+      DOR_ABDOM:   {dengue: 0.116, ofi: 0.147}
+      LETARGIA:    {dengue: 0.592, ofi: 0.517}
+      DOR_COSTAS:  {dengue: 0.35,  ofi: 0.25}
+      CONJUNTVIT:  {dengue: 0.10,  ofi: 0.08}
+      PETEQUIA_N:  {dengue: 0.08,  ofi: 0.02}
+      TOSSE:       {dengue: 0.35,  ofi: 0.55}
+      CORIZA:      {dengue: 0.30,  ofi: 0.50}
+  rash_late_multiplier:
+    value: 2.5
+    source: "Daumas et al. 2013: rash discriminates on days 4-7 rather than days 0-3 (multiplier is an assumption)"
+  dengue_age_symptom_multiplier:
+    source: "Low et al. 2011 age table (ratio of band prevalence to overall prevalence)"
+    value:
+      MIALGIA:     {"15-29": 1.03, "30-44": 1.10, "45-59": 0.84, "60+": 0.76}
+      ARTRALGIA:   {"15-29": 1.07, "30-44": 1.14, "45-59": 0.76, "60+": 0.74}
+      DOR_RETRO:   {"15-29": 1.73, "30-44": 1.06, "45-59": 0.53, "60+": 0.40}
+      SANGRAMENTO: {"15-29": 1.58, "30-44": 1.39, "45-59": 0.44, "60+": 0.10}
+  ofi_types:
+    source: "enteric and lepto/rickettsial shares from Das P et al. PLoS One 2022;17(9):e0273902, Table 2 (enteric 69/690 = 10%; Rickettsia 8.8% + leptospirosis 1.7%), https://doi.org/10.1371/journal.pone.0273902; LaRocque RC et al. Emerg Infect Dis 2005;11(5):766-769, https://wwwnc.cdc.gov/eid/article/11/5/04-1212_article (inpatient outbreak context only); other shares, fever_days and season months are assumptions"
+    value:
+      ofi_respiratory:        {share: 0.42, fever_days: [2, 5],  season_peak_months: [6, 7, 8, 12, 1]}
+      ofi_enteric:            {share: 0.11, fever_days: [5, 12], season_peak_months: [4, 5, 6, 7, 8]}
+      ofi_undifferentiated:   {share: 0.25, fever_days: [2, 6],  season_peak_months: []}
+      ofi_lepto_rickettsial:  {share: 0.10, fever_days: [4, 9],  season_peak_months: [7, 8, 9]}
+      ofi_chikungunya:        {share: 0.04, fever_days: [2, 5],  season_peak_months: [6, 7, 8]}
+      ofi_uti_other:          {share: 0.07, fever_days: [2, 6],  season_peak_months: []}
+  ofi_symptom_multipliers:
+    source: assumption
+    value:
+      ofi_respiratory:       {TOSSE: 1.7, CORIZA: 1.8, NAUSEA: 0.7, VOMITO: 0.7}
+      ofi_enteric:           {DOR_ABDOM: 2.2, DIARREIA: 2.0, ANOREXIA: 1.2, TOSSE: 0.6, CORIZA: 0.5}
+      ofi_lepto_rickettsial: {MIALGIA: 1.4, CONJUNTVIT: 3.5, CEFALEIA: 1.2}
+      ofi_chikungunya:       {ARTRALGIA: 2.1, EXANTEMA: 8.0, MIALGIA: 1.2}
+      ofi_uti_other:         {DOR_ABDOM: 1.5, DOR_COSTAS: 1.6, TOSSE: 0.5}
+  ofi_incidence_per_person_year:
+    value: 0.30
+    source: assumption
+  warning_sign_symptoms:
+    value: [DOR_ABDOM_INTENSA, VOMITO_PERSIST, SANGRAMENTO_MUCOSA, LETARGIA_INTENSA]
+    source: "WHO 2009 warning signs that a lay person can report"
+  pregnancy_point_prevalence_women_15_49:
+    value: 0.05
+    source: "assumption from a crude birth rate of about 18 per 1,000; verify with BDHS 2022"
+  case_age_distribution:
+    source: "assumption shaped like DGHS age bands of reported cases (adults 15-44 dominate); replace with DGHS splits"
+    value: {"0-4": 0.04, "5-14": 0.13, "15-29": 0.37, "30-44": 0.25, "45-59": 0.14, "60+": 0.07}
+  ofi_age_distribution:
+    source: "assumption (children over-represented among fevers)"
+    value: {"0-4": 0.14, "5-14": 0.20, "15-29": 0.27, "30-44": 0.19, "45-59": 0.12, "60+": 0.08}
+  male_share_dengue_cases:
+    value: 0.62
+    source: "DGHS dashboard 2026: men were 62% of cases with sex recorded (70,804 of 114,006)"
+  male_share_ofi:
+    value: 0.51
+    source: assumption
+  travel_14d_base:
+    value: 0.06
+    source: assumption
+  travel_14d_eid_boost:
+    value: 0.25
+    source: "assumption; Eid travel out of Dhaka spread chikungunya nationally (Mahmud et al. 2021)"
+  imported_share_given_travel:
+    value: 0.5
+    source: assumption
+
+reporting:
+  facility_participation:
+    value: 0.15
+    source: assumption
+    note: "Share of diagnostic centres and hospitals that submit their febrile test records."
+  patient_consent:
+    value: 0.80
+    source: assumption
+  smartphone_share_patients:
+    value: 0.50
+    source: "household smartphone access, not individual ownership; GSMA Mobile Gender Gap Report 2024 (adult smartphone ownership 40% men, 22% women), https://www.thedailystar.net/business/news/women-still-lag-mobile-ownership-internet-adoption-3613001; BBS ICT Use and Access Survey FY2024-25 Q1 (70.1% of households use a smartphone), https://thefinancialexpress.com.bd/sci-tech/internet-users-on-rise-bbs; sweep 0.30-0.70"
+    note: "Patients without a smartphone get staff-assisted entry. Mean over patients; varies by SES and sex (below)."
+  smartphone_female_log_odds_ratio:
+    value: -1.139
+    source: "log(0.32): adjusted odds ratio of smartphone ownership for women vs men in rural Bangladesh, Rashed et al. 2025, ACM COMPASS, doi:10.1145/3715335.3735463, Table 6 (verified 27 Oct 2026). Individual ownership applied to household access is an assumption; sweep 0 to log(0.32)"
+  smartphone_ses_log_odds_ratio:
+    value: 0.5
+    source: "assumption (no Bangladeshi estimate per SD of neighbourhood SES found); per SD of the geography SES field; 0 removes the gradient; sweep 0-1"
+  patient_self_completion:
+    value: 0.65
+    source: assumption
+  citizen_uptake:
+    value: 0.004
+    source: "assumption; Guardians of Health converted 13.2% of downloads (Leal Neto et al. 2020)"
+  citizen_household_multiplier:
+    value: 2.5
+    source: assumption
+    note: "An enrolled citizen can report a febrile household member."
+  citizen_report_given_ill:
+    value: 0.6
+    source: assumption
+  citizen_effort_ses_coefficient:
+    value: 0.6
+    source: "assumption; citizen reporting effort follows neighbourhood income (Padilla-Pozo et al. 2024)"
+  breeding_reports_per_citizen_per_week:
+    value: 0.025
+    source: assumption
+  diary_response_day1:
+    value: 0.90
+    source: assumption
+  diary_daily_decay:
+    value: 0.06
+    source: "assumption; Mosquito Alert median participation 12 days (Palmer et al. 2017), 60-69% churn in Guardians of Health"
+  diary_response_staff_assisted:
+    value: 0.45
+    source: assumption
+    note: "Phone follow-up by facility staff."
+  thermometer_share:
+    value: 0.45
+    source: assumption
+  self_report_false_positive:
+    value: 0.04
+    source: assumption
+  self_report_false_negative:
+    value: 0.25
+    source: "Nguyen AV et al. Emerg Infect Dis 2010;16(11):1710-1717: self-reported fever sensitivity 75% (2,873 ED patients), https://doi.org/10.3201/eid1611.100703; sweep 0.10-0.30"
+  self_report_rash_bleeding_miss:
+    value: 0.35
+    source: assumption
+  gps_noise_m:
+    value: {gps: 25, address_geocode: 180, map_pick: 90}
+    source: assumption
+  reported_location_choice:
+    source: assumption
+    value:
+      patient: {home: 0.50, workplace_school: 0.15, suspected_infection_site: 0.35}
+      citizen_case: {home: 0.70, workplace_school: 0.10, suspected_infection_site: 0.20}
+  infection_site_recall_accuracy:
+    value: 0.55
+    source: assumption
+    note: "Probability that a stated 'suspected infection site' is the true site."
+  report_delay_days_citizen:
+    value: {mean: 1.5}
+    source: assumption
+  staff_entry_delay_days:
+    value: {mean: 0.7}
+    source: assumption
+
+adversary:
+  spam_share_of_citizen_reports:
+    value: 0.12
+    source: "assumption; 28.2% of Guardians of Health reports were spam (Leal Neto et al. 2020); swept 0-0.3"
+  sybil_campaigns_per_city_year:
+    value: 1.5
+    source: assumption
+  sybil_accounts:
+    value: [10, 40]
+    source: "assumption; sized to cross a 10-report threshold"
+  sybil_radius_m:
+    value: 300
+    source: assumption
+  sybil_duration_days:
+    value: [1, 3]
+    source: assumption

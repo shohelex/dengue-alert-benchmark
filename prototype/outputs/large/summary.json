@@ -1,0 +1,537 @@
+{
+  "run_dir": "data/synthetic/large",
+  "reports": 1170098,
+  "privacy_utility": [
+    {
+      "epsilon_geo_per_m": 0.002,
+      "mean_displacement_m": 1000.0,
+      "k": 1,
+      "epsilon_counts": NaN,
+      "hotspot_jaccard": 0.2260061919504644,
+      "share_within_50m": 0.004808907360085367,
+      "cells_published": 1985
+    },
+    {
+      "epsilon_geo_per_m": 0.002,
+      "mean_displacement_m": 1000.0,
+      "k": 5,
+      "epsilon_counts": 1.0,
+      "hotspot_jaccard": 0.24921135646687698,
+      "share_within_50m": 0.004808907360085367,
+      "cells_published": 721
+    },
+    {
+      "epsilon_geo_per_m": 0.002,
+      "mean_displacement_m": 1000.0,
+      "k": 10,
+      "epsilon_counts": 0.5,
+      "hotspot_jaccard": 0.18562874251497005,
+      "share_within_50m": 0.004808907360085367,
+      "cells_published": 405
+    },
+    {
+      "epsilon_geo_per_m": 0.005,
+      "mean_displacement_m": 400.0,
+      "k": 1,
+      "epsilon_counts": NaN,
+      "hotspot_jaccard": 0.370242214532872,
+      "share_within_50m": 0.026564825475274494,
+      "cells_published": 1985
+    },
+    {
+      "epsilon_geo_per_m": 0.005,
+      "mean_displacement_m": 400.0,
+      "k": 5,
+      "epsilon_counts": 1.0,
+      "hotspot_jaccard": 0.3469387755102041,
+      "share_within_50m": 0.026564825475274494,
+      "cells_published": 687
+    },
+    {
+      "epsilon_geo_per_m": 0.005,
+      "mean_displacement_m": 400.0,
+      "k": 10,
+      "epsilon_counts": 0.5,
+      "hotspot_jaccard": 0.2571428571428571,
+      "share_within_50m": 0.026564825475274494,
+      "cells_published": 400
+    },
+    {
+      "epsilon_geo_per_m": 0.01,
+      "mean_displacement_m": 200.0,
+      "k": 1,
+      "epsilon_counts": NaN,
+      "hotspot_jaccard": 0.49433962264150944,
+      "share_within_50m": 0.0900915447474095,
+      "cells_published": 1985
+    },
+    {
+      "epsilon_geo_per_m": 0.01,
+      "mean_displacement_m": 200.0,
+      "k": 5,
+      "epsilon_counts": 1.0,
+      "hotspot_jaccard": 0.32441471571906355,
+      "share_within_50m": 0.0900915447474095,
+      "cells_published": 669
+    },
+    {
+      "epsilon_geo_per_m": 0.01,
+      "mean_displacement_m": 200.0,
+      "k": 10,
+      "epsilon_counts": 0.5,
+      "hotspot_jaccard": 0.24921135646687698,
+      "share_within_50m": 0.0900915447474095,
+      "cells_published": 396
+    },
+    {
+      "epsilon_geo_per_m": 0.02,
+      "mean_displacement_m": 100.0,
+      "k": 1,
+      "epsilon_counts": NaN,
+      "hotspot_jaccard": 0.6708860759493671,
+      "share_within_50m": 0.2654867877902895,
+      "cells_published": 1985
+    },
+    {
+      "epsilon_geo_per_m": 0.02,
+      "mean_displacement_m": 100.0,
+      "k": 5,
+      "epsilon_counts": 1.0,
+      "hotspot_jaccard": 0.38461538461538464,
+      "share_within_50m": 0.2654867877902895,
+      "cells_published": 627
+    },
+    {
+      "epsilon_geo_per_m": 0.02,
+      "mean_displacement_m": 100.0,
+      "k": 10,
+      "epsilon_counts": 0.5,
+      "hotspot_jaccard": 0.2571428571428571,
+      "share_within_50m": 0.2654867877902895,
+      "cells_published": 372
+    },
+    {
+      "epsilon_geo_per_m": 0.05,
+      "mean_displacement_m": 40.0,
+      "k": 1,
+      "epsilon_counts": NaN,
+      "hotspot_jaccard": 0.8418604651162791,
+      "share_within_50m": 0.7142034764539047,
+      "cells_published": 1985
+    },
+    {
+      "epsilon_geo_per_m": 0.05,
+      "mean_displacement_m": 40.0,
+      "k": 5,
+      "epsilon_counts": 1.0,
+      "hotspot_jaccard": 0.3797909407665505,
+      "share_within_50m": 0.7142034764539047,
+      "cells_published": 652
+    },
+    {
+      "epsilon_geo_per_m": 0.05,
+      "mean_displacement_m": 40.0,
+      "k": 10,
+      "epsilon_counts": 0.5,
+      "hotspot_jaccard": 0.2857142857142857,
+      "share_within_50m": 0.7142034764539047,
+      "cells_published": 389
+    }
+  ],
+  "heatmap_hotspot_jaccard_vs_truth": {
+    "raw_count": 0.15451895043731778,
+    "rate_per_10k": 0.2611464968152866,
+    "smoothed_rate": 0.36551724137931035
+  },
+  "alert_benchmark": [
+    {
+      "detector": "ears_c1",
+      "size": 10,
+      "sensitivity": 0.4875,
+      "median_delay": 2.0,
+      "false_positive_rate": 0.058888888888888886,
+      "ppv": 0.1759027777777778
+    },
+    {
+      "detector": "ears_c1",
+      "size": 25,
+      "sensitivity": 0.5458333333333333,
+      "median_delay": 2.0,
+      "false_positive_rate": 0.05638888888888889,
+      "ppv": 0.21305555555555555
+    },
+    {
+      "detector": "ears_c1",
+      "size": 50,
+      "sensitivity": 0.6041666666666666,
+      "median_delay": 1.0,
+      "false_positive_rate": 0.056666666666666664,
+      "ppv": 0.2426388888888889
+    },
+    {
+      "detector": "ears_c2",
+      "size": 10,
+      "sensitivity": 0.5041666666666667,
+      "median_delay": 2.0,
+      "false_positive_rate": 0.09657407407407408,
+      "ppv": 0.16420711233211233
+    },
+    {
+      "detector": "ears_c2",
+      "size": 25,
+      "sensitivity": 0.5625,
+      "median_delay": 2.0,
+      "false_positive_rate": 0.0936111111111111,
+      "ppv": 0.21639830077330077
+    },
+    {
+      "detector": "ears_c2",
+      "size": 50,
+      "sensitivity": 0.7,
+      "median_delay": 1.0,
+      "false_positive_rate": 0.09074074074074075,
+      "ppv": 0.2912248168498168
+    },
+    {
+      "detector": "ears_c3",
+      "size": 10,
+      "sensitivity": 0.6666666666666666,
+      "median_delay": 1.0,
+      "false_positive_rate": 0.2548148148148148,
+      "ppv": 0.17998396784582046
+    },
+    {
+      "detector": "ears_c3",
+      "size": 25,
+      "sensitivity": 0.7125,
+      "median_delay": 1.0,
+      "false_positive_rate": 0.2524074074074074,
+      "ppv": 0.21379057649930386
+    },
+    {
+      "detector": "ears_c3",
+      "size": 50,
+      "sensitivity": 0.8166666666666667,
+      "median_delay": 1.0,
+      "false_positive_rate": 0.2375,
+      "ppv": 0.2758828012176798
+    },
+    {
+      "detector": "farrington_like",
+      "size": 10,
+      "sensitivity": 0.0125,
+      "median_delay": 2.0,
+      "false_positive_rate": 0.0017592592592592592,
+      "ppv": 0.0125
+    },
+    {
+      "detector": "farrington_like",
+      "size": 25,
+      "sensitivity": 0.03333333333333333,
+      "median_delay": 2.5,
+      "false_positive_rate": 0.0012962962962962963,
+      "ppv": 0.03333333333333333
+    },
+    {
+      "detector": "farrington_like",
+      "size": 50,
+      "sensitivity": 0.08333333333333333,
+      "median_delay": 2.0,
+      "false_positive_rate": 0.001388888888888889,
+      "ppv": 0.07777777777777778
+    },
+    {
+      "detector": "fixed_count_10",
+      "size": 10,
+      "sensitivity": 1.0,
+      "median_delay": 0.0,
+      "false_positive_rate": 0.9915740740740742,
+      "ppv": 0.13551766860590392
+    },
+    {
+      "detector": "fixed_count_10",
+      "size": 25,
+      "sensitivity": 1.0,
+      "median_delay": 0.0,
+      "false_positive_rate": 0.9910185185185185,
+      "ppv": 0.13573437387775622
+    },
+    {
+      "detector": "fixed_count_10",
+      "size": 50,
+      "sensitivity": 1.0,
+      "median_delay": 0.0,
+      "false_positive_rate": 0.9912037037037037,
+      "ppv": 0.13556446617108384
+    },
+    {
+      "detector": "historical_limits",
+      "size": 10,
+      "sensitivity": 0.24166666666666667,
+      "median_delay": 3.0,
+      "false_positive_rate": 0.02722222222222222,
+      "ppv": 0.15277777777777776
+    },
+    {
+      "detector": "historical_limits",
+      "size": 25,
+      "sensitivity": 0.3625,
+      "median_delay": 2.0,
+      "false_positive_rate": 0.026296296296296297,
+      "ppv": 0.24493055555555554
+    },
+    {
+      "detector": "historical_limits",
+      "size": 50,
+      "sensitivity": 0.5,
+      "median_delay": 1.0,
+      "false_positive_rate": 0.026574074074074076,
+      "ppv": 0.3467311507936508
+    },
+    {
+      "detector": "nb_percentile_90",
+      "size": 10,
+      "sensitivity": 0.42083333333333334,
+      "median_delay": 2.0,
+      "false_positive_rate": 0.05768518518518519,
+      "ppv": 0.15944444444444444
+    },
+    {
+      "detector": "nb_percentile_90",
+      "size": 25,
+      "sensitivity": 0.5583333333333333,
+      "median_delay": 2.0,
+      "false_positive_rate": 0.05731481481481482,
+      "ppv": 0.23038690476190476
+    },
+    {
+      "detector": "nb_percentile_90",
+      "size": 50,
+      "sensitivity": 0.6083333333333333,
+      "median_delay": 1.0,
+      "false_positive_rate": 0.056666666666666664,
+      "ppv": 0.3062169312169312
+    },
+    {
+      "detector": "rate_5_per_100k",
+      "size": 10,
+      "sensitivity": 0.7208333333333333,
+      "median_delay": 0.0,
+      "false_positive_rate": 0.377037037037037,
+      "ppv": 0.16450768500688998
+    },
+    {
+      "detector": "rate_5_per_100k",
+      "size": 25,
+      "sensitivity": 0.775,
+      "median_delay": 0.5,
+      "false_positive_rate": 0.37907407407407406,
+      "ppv": 0.1887665829627988
+    },
+    {
+      "detector": "rate_5_per_100k",
+      "size": 50,
+      "sensitivity": 0.9041666666666667,
+      "median_delay": 1.0,
+      "false_positive_rate": 0.3777777777777778,
+      "ppv": 0.23206022586367492
+    }
+  ],
+  "forecast_backtest": {
+    "train": [
+      "2019-01-01",
+      "2023-12-01"
+    ],
+    "scores": [
+      {
+        "model": "climatology",
+        "mae": 271.65277777777777,
+        "wis": 191.48962500000002,
+        "coverage_90": 0.6979166666666666,
+        "n": 288
+      },
+      {
+        "model": "glm_nb",
+        "mae": 1276.6145833333333,
+        "wis": 802.8755555555556,
+        "coverage_90": 0.59375,
+        "n": 288
+      },
+      {
+        "model": "ensemble",
+        "mae": 1455.4620190126009,
+        "wis": 822.983690200325,
+        "coverage_90": 0.6701388888888888,
+        "n": 288
+      },
+      {
+        "model": "gbm_quantile",
+        "mae": 1634.3281863897398,
+        "wis": 884.983642369351,
+        "coverage_90": 0.8680555555555556,
+        "n": 288
+      },
+      {
+        "model": "seasonal_naive",
+        "mae": 4776.843750000002,
+        "wis": 4262.168210526596,
+        "coverage_90": 0.3993055555555556,
+        "n": 288
+      }
+    ]
+  },
+  "forecast_december_2027": [
+    {
+      "city": "barishal",
+      "q05": 0.0,
+      "q50": 31.0,
+      "q95": 203.0
+    },
+    {
+      "city": "chattogram",
+      "q05": 1.0,
+      "q50": 187.0,
+      "q95": 1740.0
+    },
+    {
+      "city": "cumilla",
+      "q05": 0.0,
+      "q50": 11.0,
+      "q95": 130.0
+    },
+    {
+      "city": "dhaka_north",
+      "q05": 0.0,
+      "q50": 299.0,
+      "q95": 2139.0
+    },
+    {
+      "city": "dhaka_south",
+      "q05": 1.0,
+      "q50": 240.0,
+      "q95": 1915.0
+    },
+    {
+      "city": "gazipur",
+      "q05": 0.0,
+      "q50": 65.0,
+      "q95": 707.0
+    },
+    {
+      "city": "khulna",
+      "q05": 0.0,
+      "q50": 9.0,
+      "q95": 71.0
+    },
+    {
+      "city": "mymensingh",
+      "q05": 0.0,
+      "q50": 7.0,
+      "q95": 73.0
+    },
+    {
+      "city": "narayanganj",
+      "q05": 0.0,
+      "q50": 28.0,
+      "q95": 196.0
+    },
+    {
+      "city": "rajshahi",
+      "q05": 0.0,
+      "q50": 5.0,
+      "q95": 91.0
+    },
+    {
+      "city": "rangpur",
+      "q05": 0.0,
+      "q50": 5.0,
+      "q95": 107.0
+    },
+    {
+      "city": "sylhet",
+      "q05": 0.0,
+      "q50": 10.0,
+      "q95": 82.0
+    }
+  ],
+  "trust": {
+    "flagged": 628,
+    "precision": 1.0,
+    "recall_all_fakes": 0.10620666328428885,
+    "recall_sybil": 1.0,
+    "recall_random_spam": 0.0,
+    "false_flag_rate_genuine": 0.0
+  },
+  "triage": {
+    "split": "temporal: train < 2025, test = 2025",
+    "logistic": {
+      "n": 54577,
+      "prevalence": 0.24935412353189074,
+      "auroc": 0.8232162787014674,
+      "auprc": 0.6045219384936672,
+      "brier": 0.1382180678781294,
+      "calibration_intercept": -0.19149126423227525,
+      "calibration_slope": 1.0328708421626591
+    },
+    "gradient_boosting": {
+      "n": 54577,
+      "prevalence": 0.24935412353189074,
+      "auroc": 0.8330026357231778,
+      "auprc": 0.6233015864399742,
+      "brier": 0.1343807451103116,
+      "calibration_intercept": -0.19978002370618542,
+      "calibration_slope": 1.0428052354854471
+    },
+    "citizen_transfer_logistic": {
+      "n": 280390,
+      "prevalence": 0.049598773137415744,
+      "auroc": 0.8894170567229923,
+      "auprc": 0.3572043164216295,
+      "brier": 0.0671084049903275,
+      "calibration_intercept": -1.5416248269517812,
+      "calibration_slope": 1.4933020986367724
+    },
+    "citizen_transfer_gradient_boosting": {
+      "n": 280390,
+      "prevalence": 0.049598773137415744,
+      "auroc": 0.9008356505884982,
+      "auprc": 0.3806997513470231,
+      "brier": 0.06359281334062457,
+      "calibration_intercept": -1.5268123552481216,
+      "calibration_slope": 1.456415205004405
+    },
+    "points": {
+      "age_15-29": 4,
+      "age_45-59": 4,
+      "age_30-44": 4,
+      "SANGRAMENTO_MUCOSA": 3,
+      "age_60+": 3,
+      "EXANTEMA": 2,
+      "NAUSEA": 2,
+      "DOR_ABDOM_INTENSA": 2,
+      "age_5-14": 2,
+      "VOMITO_PERSIST": 2,
+      "DOR_RETRO": 2,
+      "VOMITO": 2,
+      "PETEQUIA_N": 2,
+      "SANGRAMENTO": 2,
+      "ANOREXIA": 2,
+      "male": 1,
+      "moy_cos": 1,
+      "LETARGIA_INTENSA": 1,
+      "DOR_COSTAS": 1,
+      "DIARREIA": 1,
+      "CEFALEIA": 1,
+      "ARTRALGIA": 1,
+      "MIALGIA": 0,
+      "travel_14d": 0,
+      "CONJUNTVIT": 0,
+      "LETARGIA": 0,
+      "illness_day": 0,
+      "DOR_ABDOM": -2,
+      "moy_sin": -3,
+      "CORIZA": -4,
+      "TOSSE": -4
+    }
+  }
+}

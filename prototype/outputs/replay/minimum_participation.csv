@@ -1,0 +1,13 @@
+scenario,level,comparator,minimum_participation_with_ci_above_zero
+as_notified,city,hospital,
+as_notified,city,notified,
+as_notified,zones,hospital,0.1
+as_notified,zones,notified,
+prompt_1_3d,city,hospital,
+prompt_1_3d,city,notified,
+prompt_1_3d,zones,hospital,0.1
+prompt_1_3d,zones,notified,
+slow_3_7d,city,hospital,
+slow_3_7d,city,notified,
+slow_3_7d,zones,hospital,0.1
+slow_3_7d,zones,notified,

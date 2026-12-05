@@ -1,0 +1,87 @@
+cities:
+  dhaka_north:  {name: "Dhaka North",  division: Dhaka,      group: greater_dhaka, population_fallback: 5979537, centroid_fallback: [23.80, 90.40]}
+  dhaka_south:  {name: "Dhaka South",  division: Dhaka,      group: greater_dhaka, population_fallback: 4299345, centroid_fallback: [23.72, 90.41]}
+  gazipur:      {name: "Gazipur",      division: Dhaka,      group: greater_dhaka, population_fallback: 2674697, centroid_fallback: [24.00, 90.42]}
+  narayanganj:  {name: "Narayanganj",  division: Dhaka,      group: greater_dhaka, population_fallback: 967951,  centroid_fallback: [23.62, 90.50]}
+  chattogram:   {name: "Chattogram",   division: Chattogram, group: chattogram,    population_fallback: 3227246, centroid_fallback: [22.34, 91.82]}
+  cumilla:      {name: "Cumilla",      division: Chattogram, group: cumilla,       population_fallback: 439414,  centroid_fallback: [23.46, 91.18]}
+  khulna:       {name: "Khulna",       division: Khulna,     group: khulna,        population_fallback: 718735,  centroid_fallback: [22.82, 89.55]}
+  rajshahi:     {name: "Rajshahi",     division: Rajshahi,   group: rajshahi,      population_fallback: 552791,  centroid_fallback: [24.37, 88.60]}
+  sylhet:       {name: "Sylhet",       division: Sylhet,     group: sylhet,        population_fallback: 532426,  centroid_fallback: [24.90, 91.87]}
+  barishal:     {name: "Barishal",     division: Barishal,   group: barishal,      population_fallback: 419484,  centroid_fallback: [22.70, 90.37]}
+  rangpur:      {name: "Rangpur",      division: Rangpur,    group: rangpur,       population_fallback: 708384,  centroid_fallback: [25.75, 89.25]}
+  mymensingh:   {name: "Mymensingh",   division: Mymensingh, group: mymensingh,    population_fallback: 577000,  centroid_fallback: [24.75, 90.41]}
+
+allocation:
+  dhaka_city_share_fallback: {2019: 0.51, 2020: 0.67, 2021: 0.83, 2022: 0.63, 2023: 0.34, 2024: 0.35, 2025: 0.25}
+  urban_relative_risk: 2.0
+  city_year_multiplier:
+    barishal: {2023: 2.0, 2024: 2.0, 2025: 2.0}
+  national_cases_fallback: {2019: 101354, 2020: 1405, 2021: 28429, 2022: 62382, 2023: 321179, 2024: 101214, 2025: 102861}
+  national_deaths_fallback: {2019: 179, 2020: 7, 2021: 105, 2022: 281, 2023: 1705, 2024: 575, 2025: 413}
+  bangladesh_population: 169800000
+  national_monthly_fallback:
+    2019: [38, 18, 17, 58, 193, 1884, 16253, 52636, 16856, 8143, 4011, 1247]
+    2020: [199, 45, 27, 25, 10, 20, 23, 68, 47, 163, 545, 233]
+    2021: [32, 9, 13, 3, 43, 272, 2286, 7698, 7841, 5458, 3567, 1207]
+    2022: [126, 20, 20, 23, 163, 737, 1571, 3521, 9911, 21932, 19334, 5024]
+    2023: [566, 166, 111, 143, 1036, 5956, 43854, 71976, 79598, 67769, 40716, 9288]
+    2024: [1055, 339, 311, 504, 644, 798, 2669, 6521, 18097, 30879, 29652, 9745]
+    2025: [1161, 374, 336, 701, 1773, 5949, 10684, 10496, 15862, 22520, 24535, 8464]
+
+eid_dates:
+  - 2019-06-05
+  - 2019-08-12
+  - 2020-05-25
+  - 2020-08-01
+  - 2021-05-14
+  - 2021-07-21
+  - 2022-05-03
+  - 2022-07-10
+  - 2023-04-22
+  - 2023-06-29
+  - 2024-04-11
+  - 2024-06-17
+  - 2025-03-31
+  - 2025-06-07
+
+travel_destinations:
+  Dhaka: 10
+  Chattogram: 6
+  "Cox's Bazar": 4
+  Barishal: 4
+  Barguna: 3
+  Patuakhali: 3
+  Bhola: 2
+  Pirojpur: 2
+  Khulna: 3
+  Jashore: 3
+  Bagerhat: 2
+  Satkhira: 2
+  Cumilla: 3
+  Noakhali: 3
+  Feni: 2
+  Chandpur: 2
+  Gazipur: 3
+  Narayanganj: 3
+  Munshiganj: 2
+  Manikganj: 2
+  Tangail: 3
+  Mymensingh: 3
+  Kishoreganj: 2
+  Faridpur: 2
+  Madaripur: 2
+  Gopalganj: 1
+  Rajshahi: 3
+  Bogura: 3
+  Pabna: 2
+  Sirajganj: 2
+  Rangpur: 2
+  Dinajpur: 2
+  Sylhet: 3
+  Moulvibazar: 2
+  Habiganj: 2
+  Sunamganj: 1
+  Rangamati: 1
+  Bandarban: 1
+  Khagrachhari: 1

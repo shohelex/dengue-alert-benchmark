@@ -1,0 +1,333 @@
+{
+  "series": {
+    "first": "2010-01",
+    "last": "2026-09",
+    "dashboard_updated": "2026-10-19"
+  },
+  "runs": {
+    "backtest_2024_2025": {
+      "train": [
+        "2019-01",
+        "2023-12"
+      ],
+      "horizons": 24,
+      "scores": [
+        {
+          "model": "climatology",
+          "mae": 5806.521,
+          "wis": 3557.359,
+          "coverage_90": 0.5,
+          "n": 24
+        },
+        {
+          "model": "gbm_quantile",
+          "mae": 11201.395,
+          "wis": 6429.31,
+          "coverage_90": 1.0,
+          "n": 24
+        },
+        {
+          "model": "ensemble",
+          "mae": 17047.063,
+          "wis": 10285.189,
+          "coverage_90": 1.0,
+          "n": 24
+        },
+        {
+          "model": "ensemble_with_chronos",
+          "mae": 13070.873,
+          "wis": 10562.516,
+          "coverage_90": 1.0,
+          "n": 24
+        },
+        {
+          "model": "chronos",
+          "mae": 8386.641,
+          "wis": 13536.15,
+          "coverage_90": 1.0,
+          "n": 24
+        },
+        {
+          "model": "glm_nb",
+          "mae": 28321.417,
+          "wis": 18088.43,
+          "coverage_90": 0.25,
+          "n": 24
+        },
+        {
+          "model": "seasonal_naive",
+          "mae": 241925.719,
+          "wis": 170821.461,
+          "coverage_90": 0.75,
+          "n": 24
+        }
+      ]
+    },
+    "backtest_2025_2026": {
+      "train": [
+        "2020-10",
+        "2025-09"
+      ],
+      "horizons": 12,
+      "scores": [
+        {
+          "model": "ensemble",
+          "mae": 3377.208,
+          "wis": 1998.167,
+          "coverage_90": 1.0,
+          "n": 12
+        },
+        {
+          "model": "glm_nb",
+          "mae": 4139.917,
+          "wis": 2220.603,
+          "coverage_90": 0.75,
+          "n": 12
+        },
+        {
+          "model": "ensemble_with_chronos",
+          "mae": 4349.892,
+          "wis": 2416.244,
+          "coverage_90": 1.0,
+          "n": 12
+        },
+        {
+          "model": "climatology",
+          "mae": 4594.417,
+          "wis": 2502.028,
+          "coverage_90": 0.75,
+          "n": 12
+        },
+        {
+          "model": "gbm_quantile",
+          "mae": 4596.225,
+          "wis": 2548.328,
+          "coverage_90": 0.917,
+          "n": 12
+        },
+        {
+          "model": "chronos",
+          "mae": 7427.348,
+          "wis": 4204.67,
+          "coverage_90": 0.75,
+          "n": 12
+        },
+        {
+          "model": "seasonal_naive",
+          "mae": 12875.598,
+          "wis": 9076.766,
+          "coverage_90": 1.0,
+          "n": 12
+        }
+      ]
+    },
+    "prospective": {
+      "train": [
+        "2021-10",
+        "2026-09"
+      ],
+      "horizons": 15,
+      "december_2027": [
+        {
+          "model": "seasonal_naive",
+          "q05": 1902.0,
+          "q25": 9164.0,
+          "q50": 14480.0,
+          "q75": 26654.0,
+          "q95": 130163.0
+        },
+        {
+          "model": "climatology",
+          "q05": 8528.0,
+          "q25": 8784.0,
+          "q50": 9104.0,
+          "q75": 9425.0,
+          "q95": 9681.0
+        },
+        {
+          "model": "glm_nb",
+          "q05": 1200.0,
+          "q25": 5182.0,
+          "q50": 11168.0,
+          "q75": 20752.0,
+          "q95": 42023.0
+        },
+        {
+          "model": "gbm_quantile",
+          "q05": 3654.0,
+          "q25": 9575.0,
+          "q50": 13597.0,
+          "q75": 16413.0,
+          "q95": 18630.0
+        },
+        {
+          "model": "chronos",
+          "q05": 2493.0,
+          "q25": 5845.0,
+          "q50": 12996.0,
+          "q75": 27687.0,
+          "q95": 58242.0
+        },
+        {
+          "model": "ensemble",
+          "q05": 2427.0,
+          "q25": 7378.0,
+          "q50": 12383.0,
+          "q75": 18582.0,
+          "q95": 30327.0
+        },
+        {
+          "model": "ensemble_with_chronos",
+          "q05": 2449.0,
+          "q25": 6867.0,
+          "q50": 12587.0,
+          "q75": 21617.0,
+          "q95": 39632.0
+        }
+      ],
+      "peak_month_2027_median": {
+        "chronos": {
+          "month": "2027-10",
+          "q50": 74459
+        },
+        "climatology": {
+          "month": "2027-11",
+          "q50": 27094
+        },
+        "ensemble": {
+          "month": "2027-11",
+          "q50": 26077
+        },
+        "ensemble_with_chronos": {
+          "month": "2027-10",
+          "q50": 41915
+        },
+        "gbm_quantile": {
+          "month": "2027-11",
+          "q50": 25708
+        },
+        "glm_nb": {
+          "month": "2027-09",
+          "q50": 31032
+        },
+        "seasonal_naive": {
+          "month": "2027-09",
+          "q50": 46627
+        }
+      },
+      "total_2027_median_sum": {
+        "chronos": 267609.0,
+        "climatology": 106748.0,
+        "ensemble": 112832.0,
+        "ensemble_with_chronos": 164424.0,
+        "gbm_quantile": 114390.0,
+        "glm_nb": 111274.0,
+        "seasonal_naive": 184620.0
+      }
+    },
+    "prospective_full": {
+      "train": [
+        "2012-01",
+        "2026-09"
+      ],
+      "horizons": 15,
+      "december_2027": [
+        {
+          "model": "seasonal_naive",
+          "q05": 1229.0,
+          "q25": 6461.0,
+          "q50": 14960.0,
+          "q75": 85229.0,
+          "q95": 383292.0
+        },
+        {
+          "model": "climatology",
+          "q05": 46.0,
+          "q25": 140.0,
+          "q50": 750.0,
+          "q75": 5884.0,
+          "q95": 9494.0
+        },
+        {
+          "model": "glm_nb",
+          "q05": 65.0,
+          "q25": 1100.0,
+          "q50": 4151.0,
+          "q75": 10927.0,
+          "q95": 29464.0
+        },
+        {
+          "model": "gbm_quantile",
+          "q05": 6030.0,
+          "q25": 8004.0,
+          "q50": 11232.0,
+          "q75": 17225.0,
+          "q95": 25765.0
+        },
+        {
+          "model": "chronos",
+          "q05": 2493.0,
+          "q25": 5845.0,
+          "q50": 12996.0,
+          "q75": 27687.0,
+          "q95": 58242.0
+        },
+        {
+          "model": "ensemble",
+          "q05": 3048.0,
+          "q25": 4552.0,
+          "q50": 7691.0,
+          "q75": 14076.0,
+          "q95": 27615.0
+        },
+        {
+          "model": "ensemble_with_chronos",
+          "q05": 2863.0,
+          "q25": 4983.0,
+          "q50": 9459.0,
+          "q75": 18613.0,
+          "q95": 37824.0
+        }
+      ],
+      "peak_month_2027_median": {
+        "chronos": {
+          "month": "2027-10",
+          "q50": 74459
+        },
+        "climatology": {
+          "month": "2027-09",
+          "q50": 7841
+        },
+        "ensemble": {
+          "month": "2027-09",
+          "q50": 23811
+        },
+        "ensemble_with_chronos": {
+          "month": "2027-10",
+          "q50": 36507
+        },
+        "gbm_quantile": {
+          "month": "2027-08",
+          "q50": 26559
+        },
+        "glm_nb": {
+          "month": "2027-09",
+          "q50": 24191
+        },
+        "seasonal_naive": {
+          "month": "2027-09",
+          "q50": 83233
+        }
+      },
+      "total_2027_median_sum": {
+        "chronos": 267609.0,
+        "climatology": 20594.0,
+        "ensemble": 111091.0,
+        "ensemble_with_chronos": 163264.0,
+        "gbm_quantile": 145526.0,
+        "glm_nb": 76656.0,
+        "seasonal_naive": 253118.0
+      }
+    }
+  }
+}

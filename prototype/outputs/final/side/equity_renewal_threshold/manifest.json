@@ -1,0 +1,22 @@
+{
+  "status": "final (plan b1a682e): renewal",
+  "run_dir": "~/dengue_alerts_data/renewal",
+  "cities": [
+    "dhaka_north",
+    "dhaka_south",
+    "gazipur",
+    "narayanganj",
+    "chattogram",
+    "cumilla",
+    "khulna",
+    "rajshahi",
+    "sylhet",
+    "barishal",
+    "rangpur",
+    "mymensingh"
+  ],
+  "onset_rule": "realcheck.define_onset, method threshold, on true symptomatic onsets per cell-year (baseline 16 weeks, min 5)",
+  "gap_errors": "gap_se independent; gap_se_cell, gap_se_year, gap_se_cell_year clustered (equity.clustered_gap_se)",
+  "git_commit": "b1a682e",
+  "created": "2026-11-11 12:25:22"
+}

@@ -1,0 +1,1476 @@
+facility_id,city_key,name,category,lat,lon,sector,participates
+OSM-N2343353773,barishal,বরিশাল জেনারেল হাসপাতাল,hospital,22.7088499,90.3706234,private,False
+OSM-N3388662566,barishal,__চক্ষু হাসপাতাল,hospital,22.6731351,90.3399394,private,False
+OSM-N3733247146,barishal,আম্বিয়া হাসপাতাল,hospital,22.7071359,90.3607676,private,False
+OSM-N3733265504,barishal,অ্যাপোলো হাসপাতাল ও ডায়াগনস্টিক সেন্টার,hospital,22.7007191,90.3698466,private,False
+OSM-N3733265506,barishal,মেডিনোভা,hospital,22.7033784,90.372358,private,False
+OSM-N3877621426,barishal,নগর মাতৃসদন,clinic,22.7136116,90.3614736,private,False
+OSM-N3877633938,barishal,ইসলামিয়া হাসপাতাল,hospital,22.6885158,90.3703661,private,False
+OSM-N5511800740,barishal,Barisal Heart Foundation,hospital,22.6975803,90.3589848,private,False
+OSM-N5901149597,barishal,Police Line Hospiotal,hospital,22.695062,90.3650366,private,False
+OSM-N6338178085,barishal,,hospital,22.7034469,90.3701678,private,False
+OSM-N9777029442,barishal,Medinova Clinic,clinic,22.6849013,90.360228,private,False
+OSM-N9777029446,barishal,Kanika Pathology Clinic,clinic,22.6849438,90.3603501,private,False
+OSM-N9777029479,barishal,Life City Scan Center,clinic,22.6868678,90.3653098,private,True
+OSM-N10047992154,barishal,SBMCH CCU,hospital,22.6869902,90.3621675,private,False
+OSM-N13564032601,barishal,Popular diagnostic center,hospital,22.6927683,90.3619416,private,True
+OSM-W438185893,barishal,Nirupon Hospital,hospital,22.694008,90.3539138,private,False
+OSM-W529858847,barishal,C R P Barisal,hospital,22.6800843,90.34998,private,False
+OSM-W586940254,barishal,,hospital,22.7082348,90.370546,private,False
+OSM-N842543448,chattogram,Chittagong Medical College Hospital,hospital,22.3593346,91.830657,public,False
+OSM-N1329007641,chattogram,Chittagong Medical College,hospital,22.3601025,91.8315438,public,False
+OSM-N1848616382,chattogram,Chittagong Metropolitan Hospital,hospital,22.3589378,91.8234566,private,False
+OSM-N1848622264,chattogram,Metropolitan Clinic,hospital,22.3593393,91.8237587,private,True
+OSM-N1848622265,chattogram,Royal Hospital,hospital,22.3593154,91.824298,private,True
+OSM-N1848622267,chattogram,Bell View Diagonistics,hospital,22.3593299,91.8240608,private,False
+OSM-N1962572816,chattogram,General Hospital,hospital,22.3412045,91.8381286,public,True
+OSM-N1963093210,chattogram,"Centre Point Hospital , OS",hospital,22.3437812,91.833969,private,False
+OSM-N2208594272,chattogram,Treatment Hospital,hospital,22.3618983,91.8297433,private,False
+OSM-N2208595895,chattogram,Holy Health Hospital,hospital,22.361853,91.8304008,private,False
+OSM-N2208720875,chattogram,Surjer Hasi Clinic,hospital,22.3614315,91.8136016,private,False
+OSM-N2208720876,chattogram,Lions Charitable Eye Hospital,hospital,22.3612206,91.8160556,private,False
+OSM-N2208720877,chattogram,Imperial Hospital,hospital,22.3591808,91.7953144,private,False
+OSM-N2208720878,chattogram,Banghabondhu Memorial Hospital,hospital,22.3615287,91.7976924,private,False
+OSM-N2208720880,chattogram,Holy Crescent Hospital,hospital,22.3620181,91.8093557,private,False
+OSM-N2208720882,chattogram,Chittagong diabetic and general Hospital,hospital,22.3617825,91.8024561,public,False
+OSM-N2208720892,chattogram,USTC Medical College Hospital,hospital,22.3617211,91.7981771,public,False
+OSM-N2209597818,chattogram,Medical Square,hospital,22.3942639,91.868978,private,False
+OSM-N2209597822,chattogram,Chittagong Medical College,hospital,22.3606051,91.8303823,public,True
+OSM-N2209597836,chattogram,"Modern Diagnostic Center,OS",hospital,22.3674084,91.8430813,private,True
+OSM-N2209597842,chattogram,Marie Stopes Clinic,hospital,22.3591836,91.826521,private,False
+OSM-N2209597857,chattogram,labaid diagnostic center,hospital,22.3588273,91.8251425,private,False
+OSM-N2209597865,chattogram,Popular Diagnostic Center,hospital,22.3609104,91.8317715,private,False
+OSM-N2209597869,chattogram,Metro diagnostic center,hospital,22.3583034,91.8254633,private,False
+OSM-N2209597873,chattogram,Chittagong Shishu Hospital,hospital,22.3610907,91.8312057,private,False
+OSM-N2209597874,chattogram,লাইফ সেভ ব্লাড ব্যাংক,hospital,22.3603935,91.8282626,private,False
+OSM-N2210140266,chattogram,"Medical square ,OS",doctors,22.3942344,91.8689875,private,True
+OSM-N2211572832,chattogram,"Jemison redcrescent maternity hospital,Anderkilla",hospital,22.3424373,91.8374508,private,False
+OSM-N2211572833,chattogram,"Jemison redcrescent maternity hospital,Anderkilla",hospital,22.3424373,91.8374507,private,False
+OSM-N2214704493,chattogram,Health Home Private Clinic,hospital,22.3604532,91.8337379,private,False
+OSM-N2214704495,chattogram,Mirror Hospital Limited.,hospital,22.3602062,91.833258,private,False
+OSM-N2214704496,chattogram,"Mohila O Sishu Hospital,OS",hospital,22.3602835,91.8338829,private,False
+OSM-N2214704498,chattogram,Surgiscope hospital unit 1 OS,hospital,22.3604793,91.8335431,private,True
+OSM-N2215964066,chattogram,Woodland Diagnostic Center,clinic,22.3596287,91.8351042,private,True
+OSM-N2216627192,chattogram,Surgiscope Hospital unit 2,hospital,22.3597999,91.8374698,private,False
+OSM-N2216631278,chattogram,Doctor's hospital(OS),hospital,22.3651894,91.8339336,private,False
+OSM-N2216636912,chattogram,CSCR storke unit,hospital,22.3631377,91.8305255,private,False
+OSM-N2216658624,chattogram,Checkup Diagnostic Centre,hospital,22.3614483,91.8289753,private,True
+OSM-N2324541010,chattogram,Niramoy Clinic,hospital,22.3624485,91.8346561,private,False
+OSM-N2333045235,chattogram,Police Lines Hospital,hospital,22.3524869,91.8202101,private,False
+OSM-N2339088931,chattogram,Menon Hospital,hospital,22.3313997,91.8320131,private,False
+OSM-N2340250459,chattogram,Nawabi,hospital,22.3277277,91.8114567,private,True
+OSM-N2342005239,chattogram,Ekushe Hospital,hospital,22.3661028,91.833482,private,False
+OSM-N2408686614,chattogram,Agrabad Eye Hospital,hospital,22.3288889,91.8027234,private,False
+OSM-N2571053072,chattogram,Ma Moni Hospital,hospital,22.3596798,91.8349368,private,False
+OSM-N2571177730,chattogram,Doctors Lab Diagnostic Center,diagnostic (name match only),22.3609057,91.8298633,private,False
+OSM-N2577035693,chattogram,Orin Dental Care,hospital,22.3602517,91.8524369,private,False
+OSM-N2580458163,chattogram,Sensive Diagnostics Center,hospital,22.3461643,91.8339182,private,False
+OSM-N2580474812,chattogram,Bellevue Diagnostic Center,hospital,22.3446545,91.8340144,private,False
+OSM-N2580477465,chattogram,Lab one diagnostic center,hospital,22.3446669,91.8335531,private,False
+OSM-N2585719362,chattogram,Bangladesh Diabetic Foot Saving Centre,hospital,22.3439671,91.8329767,private,False
+OSM-N4326699884,chattogram,The Prime Lab,clinic,22.3581817,91.7860176,private,True
+OSM-N4372209895,chattogram,,hospital,22.3582562,91.8249135,private,False
+OSM-N4634235837,chattogram,,hospital,22.3227283,91.8070098,private,False
+OSM-N4635158151,chattogram,চট্টগ্রাম বন্দর হাসপাতাল,hospital,22.3134448,91.7964792,private,False
+OSM-N4641633020,chattogram,Memon-2,hospital,22.3331232,91.8334685,private,False
+OSM-N4684480190,chattogram,,hospital,22.4015361,91.8060306,private,False
+OSM-N5019275482,chattogram,Eye infarmary and training complex,hospital,22.3604419,91.7959434,private,False
+OSM-N5031604362,chattogram,"Ekushey Hospital,Mirzapul(OS)",hospital,22.3660705,91.8334146,private,False
+OSM-N5035017557,chattogram,People's Hospital,hospital,22.3596954,91.8365026,private,False
+OSM-N5038139968,chattogram,Sensive,doctors,22.3450865,91.8342056,private,False
+OSM-N5105441222,chattogram,,hospital,22.2841804,91.7881054,private,False
+OSM-N5153037006,chattogram,Navy Hospital Gate নেভি হাসপাতালের গেট,hospital,22.2830266,91.7849173,private,False
+OSM-N5175493391,chattogram,Desh medical Services,hospital,22.3538962,91.8287313,private,False
+OSM-N5659936057,chattogram,Turna Medical Hall,hospital,22.2426174,91.8192665,private,True
+OSM-N5719903277,chattogram,Medical Center,hospital,22.2675091,91.8005781,private,False
+OSM-N5826768588,chattogram,,hospital,22.4015493,91.8073258,private,False
+OSM-N5897044085,chattogram,"Momota Clinic & Hospital, M. A Aziz Rd, Chattogram",hospital,22.2832985,91.7837238,private,False
+OSM-N5897044288,chattogram,,hospital,22.2845152,91.7847485,private,False
+OSM-N6055027885,chattogram,Max Hospital,hospital,22.355143,91.8253382,private,False
+OSM-N6056491685,chattogram,,hospital,22.3609439,91.8312669,private,False
+OSM-N6132039506,chattogram,Gunners Medical Facility,clinic,22.3316317,91.7793962,private,True
+OSM-N6134171853,chattogram,"Chattogram Port Hospital, Port Colony Rd, Chattogram",hospital,22.3136296,91.7962054,private,False
+OSM-N6134476643,chattogram,Mother and Child Care Hospital,hospital,22.329116,91.792022,private,False
+OSM-N6336673602,chattogram,"Cantonment Board General Hospital, Tiger Rd, Chattogram",hospital,22.4088862,91.8165062,public,False
+OSM-N6533811093,chattogram,Belle Vue Hospital ( under construction),hospital,22.3635279,91.830503,private,False
+OSM-N7432208299,chattogram,Delta Health Care Chattogram Ltd,hospital,22.3646754,91.834121,private,False
+OSM-N9601138193,chattogram,Jahangir Dental,clinic,22.3589673,91.8257291,private,False
+OSM-N9601138196,chattogram,Creative Dental,clinic,22.3591342,91.8264175,private,False
+OSM-N9601138198,chattogram,Meristop Clinic,clinic,22.3596146,91.8270804,private,False
+OSM-N9601138199,chattogram,Premier Hospital,hospital,22.3600101,91.8277582,private,False
+OSM-N9601138205,chattogram,Central Lab,clinic,22.3607873,91.8297078,private,False
+OSM-N9811246432,chattogram,Safe Maternity Hospital,hospital,22.3691273,91.84916,private,False
+OSM-N9811572337,chattogram,Epic Health Care,clinic,22.3426852,91.8359883,private,False
+OSM-N9845671541,chattogram,Centre Point Hospital (Pvt) Limited,hospital,22.3436573,91.8341368,private,True
+OSM-N9855627399,chattogram,Police Line Hospital,hospital,22.352365,91.8197571,private,False
+OSM-N11118498436,chattogram,Mamata Clinic,hospital,22.3534105,91.8162452,private,False
+OSM-N11187723390,chattogram,"Alhajj Mostofa-Hakim Maternity Hospital, Mostafahakim maternity hospital, Mostafa Hakim Road, Chattogram",hospital,22.373585,91.7716073,private,False
+OSM-N11217361512,chattogram,,hospital,22.3362775,91.7703873,private,True
+OSM-N11219268455,chattogram,"Hijama Center Chittagong,Medical Center, Zakir Hossain Road, A.K khan Gate, Pahartali, Chattogram",clinic,22.362403,91.7826029,private,False
+OSM-N11219276572,chattogram,"Al Amin Hospital (Pvt.) Limited, Zakir Hossain Rd, Chattogram",hospital,22.3627003,91.7840196,private,False
+OSM-N11247450210,chattogram,Surgicare Hospital Ltd.,hospital,22.3600956,91.7918281,private,False
+OSM-N11247536648,chattogram,"Green shifa health care & diagnostic, PC road soraipara moor, Chattogram",diagnostic (name match only),22.349013,91.786035,private,False
+OSM-N11250344988,chattogram,"Professor (Dr.) Rawshon Morshed, Plot 9/A, Lane-2, Block-G, Halisahar Housing Estate, Chattogram",doctors,22.3335234,91.7887703,private,False
+OSM-N11254347225,chattogram,"Royal Community Eye Hospital & Phaco Centre., Rd No 5, Chattogram",hospital,22.329179,91.7889967,private,False
+OSM-N11264430099,chattogram,"Turkey Medical Services, Port Connecting Rd, Chattogram",laboratory,22.3401684,91.7886269,private,False
+OSM-N11266005071,chattogram,"Mother And Child Care Hospital, Plot No 2 and 3, 2nd - 5th Floor M.K Plaza, Chattogram",hospital,22.3291756,91.7922182,private,False
+OSM-N11266008573,chattogram,KR Dental Care,hospital,22.329011,91.7919411,private,False
+OSM-N11270919362,chattogram,"South Point Hospital, Agrabad Access Rd, Westseite der Zila-Polizeilinie, Chotopool, Chattogram",hospital,22.3297887,91.7939882,private,False
+OSM-N11280711647,chattogram,"Islami Bank Hospital, Sheikh Mujib Rd, Chattogram",hospital,22.3224712,91.8119539,private,False
+OSM-N11282712159,chattogram,"Homeopathy Chamber (Dr. Masud Hossain), Halishahar Rd, Chattogram",doctors,22.3294109,91.8056422,private,True
+OSM-N11290754051,chattogram,"CGD Railway Hospital Port, Port Colony Rd, Chattogram",hospital,22.3167837,91.7917886,private,False
+OSM-N11330662008,chattogram,"MEDISAVE PATHOLOGY LAB Hospital, Dhaka Trunk Rd, Chattogram",hospital,22.3426436,91.8038078,private,False
+OSM-N11330701314,chattogram,"Surjer Hashi Clinic, Unnamed Road, Chattogram",clinic,22.3370039,91.8014409,private,False
+OSM-N11332434871,chattogram,"Nursing Court Kaderiya Medical Center, Dhaka Trunk Road, Chattogram",clinic,22.3416723,91.8060023,private,False
+OSM-N11353414812,chattogram,"Midpoint Hospital and Maternity Center Ltd., Midpoint Hospital, Pathantuli Rd, Chattogram",hospital,22.3333897,91.816776,private,False
+OSM-N11368079047,chattogram,"Bumrungrad International Hospital Referral Office-Chattagram, Agrabad C/A, Chattogram",hospital,22.3271065,91.8142573,private,False
+OSM-N11380787914,chattogram,"Konika Homeo Clinic, Commerce College Road, Chattogram",clinic,22.3274292,91.8172521,private,False
+OSM-N11382900428,chattogram,"Chittagong Port Hospital Colony, Port Hospital, Chattogram",hospital,22.31376,91.7966021,private,False
+OSM-N11383026889,chattogram,"Radiology unit port hospital, Port Hospital, Port Colony Rd, Chattogram",hospital,22.3142904,91.7957483,private,True
+OSM-N11383102269,chattogram,"Bangladesh Railway Hospital, Port Colony Rd, Chattogram",hospital,22.3136427,91.7955131,private,False
+OSM-N11385027263,chattogram,"ICDDR, B Tuberculosis Diagnosis and Treatment Centre, Shop-06, Shardar Plaza, Bandartila, Chattogram",hospital,22.2874899,91.7837339,private,False
+OSM-N11393320918,chattogram,"City Corporation Bandartila Matrisadan Hospital, Ward No 39, Chattogram",hospital,22.2866634,91.7840475,private,False
+OSM-N11395436409,chattogram,"CMH Chittagong Hospital, CEPZ, Chattogram",hospital,22.2833913,91.7796067,private,True
+OSM-N11411562922,chattogram,"City General Hospital and Diagnostic Center, Kazi Goli, Chattogram",hospital,22.2763729,91.7860019,public,False
+OSM-N11436487446,chattogram,"Chittagong Diabetic General Hospital, Zakir Hossain Road, Khulsi, Chattogram",hospital,22.3612728,91.8024665,public,False
+OSM-N11436616576,chattogram,"SAHIC Sub-Center and Integrated Pre-School for Hearing Impaired Children,Zakir Hossain Rd,Chattogram",hospital,22.361246,91.8019704,private,False
+OSM-N11436618008,chattogram,"Lios eye hospital gate, Zakir Hossain Rd, Chattogram",hospital,22.3616928,91.8160227,private,False
+OSM-N11475745396,chattogram,"Shajinaz Hospital Limited, Arefin Nagar, Bayezid Link Road, Bayazid Bostami Rd, Chattogram",hospital,22.3862627,91.8065472,private,True
+OSM-N11485025008,chattogram,"Diabetic Hospital Oxygen Branch, Oxygen Mor, Hathazari Rd, Chattogram",hospital,22.3948726,91.8202602,private,False
+OSM-N11502530519,chattogram,"Doctor Beni Madhob Shorma, Doctor, Chattogram - Rangamati-Khagrachari Highway, Chattogram",doctors,22.4212871,91.8198713,private,True
+OSM-N11507855061,chattogram,"Miyaji Harvanga Clinic, Chattogram - Rangamati-Khagrachari Highway, Chattogram",clinic,22.4350699,91.8201032,private,True
+OSM-N11586111226,chattogram,"Chottogram Daiabetic General Hospital, Oxyzen, Rangamati-Khagrachari Highway, Chattogram",hospital,22.3948162,91.8210643,public,False
+OSM-N11715668496,chattogram,"Chamber Of Dr. Mozammel Hossain, Kathgor Bazar, Chattogram",doctors,22.2588684,91.7918489,private,False
+OSM-N11715812516,chattogram,"Medicare Hospital, Bongobondhu Avenue, Oxygen - Kuwaish Rd, Chattogram",hospital,22.3960244,91.8244642,private,False
+OSM-N11729756836,chattogram,"Dr lalit kumar dutta house Hospital, Strand Road, Chattogram",hospital,22.330737,91.8311254,private,True
+OSM-N11734367599,chattogram,"Karnaphuli EPZ Hospital, M. A Aziz Rd, Chattogram",hospital,22.2717019,91.7880502,private,False
+OSM-N11734402699,chattogram,Karnaphuli EPZ Hospital,hospital,22.2603614,91.7915976,private,False
+OSM-N11734703670,chattogram,"Medical Squadron, BAF ZHR, BAF Rd, Chattogram",hospital,22.2618587,91.8144039,private,False
+OSM-N11734810295,chattogram,"Charu homeopathic, M. A Aziz Rd, Chattogram",hospital,22.2855798,91.7849076,private,False
+OSM-N11734830904,chattogram,"BN DY SICK BAY Hospital, Dockyard Rd , Chattogram",hospital,22.2862468,91.7899499,private,False
+OSM-N11734861285,chattogram,"Tanisa Beauty Parlour, M. A Aziz Road, Chattogram",clinic,22.2866996,91.7843226,private,False
+OSM-N11740194200,chattogram,"Eye Hospital KIDS CORNER, Foys Lake Approach Rd, Chattogram",hospital,22.3602638,91.7957447,private,False
+OSM-N11760023132,chattogram,"AIG Hospitals Bangladesh, Enayet Bazar Rd, Chattogram",hospital,22.3406203,91.8289538,private,False
+OSM-N11760030162,chattogram,"Adhyapak (Dr.) A.M.M. Shariful Alam, S.S. Khaled Road,East Par Of Askar Dighi,Jamal Khan,Chattogram",doctors,22.3482334,91.8317251,private,False
+OSM-N11760043229,chattogram,"Railway Bokkho Badhy Hospital, Bangladesh Railway Hospital, C.R.B. Rd, Chattogram",hospital,22.342153,91.8232184,private,False
+OSM-N11765160020,chattogram,"Asian Specialized Hospital LTD, O.R. Nizam Rd, Chattogram",hospital,22.3585709,91.8237919,private,False
+OSM-N11765168494,chattogram,"Niruponi Pathology Laboratory, CDA Ave, Chattogram",doctors,22.3526017,91.82226,private,False
+OSM-N11765182850,chattogram,"Yashoda Hospitals Medical Information Centre, Yasmeen Palace, Jubilee Rd, Chattogram",hospital,22.3393228,91.8285391,private,False
+OSM-N11768042048,chattogram,"Professor Dr. Mohammad Shafiul Hasan, O.R. Nizam Road, G.E.C Circle, Chattogram",doctors,22.3593615,91.8235797,private,True
+OSM-N11768044126,chattogram,"Otolaryngologist and Head Neck surgeon Doctor, O R Nizam Road , O.R. Nizam Rd, Chattogram",doctors,22.3593154,91.822848,private,False
+OSM-N11768081519,chattogram,"Chittagong Health Point Hospital, O.R. Nizam Rd, Chattogram",hospital,22.3595061,91.8265097,private,False
+OSM-N11768108948,chattogram,"DR. MD. SHAFIQUL ISLAM CHEMBER Hospital, O.R. Nizam Rd, Chattogram",hospital,22.359086,91.8259595,private,False
+OSM-N11768108949,chattogram,"Blue View Healthcare Ltd, O.R. Nizam Rd, Chattogram",doctors,22.3593274,91.823921,private,False
+OSM-N11768108950,chattogram,"Dr.Md. Nur Hossen Bhuiyan(Shahin), O.R. Nizam Rd, Chattogram",doctors,22.3593834,91.8230491,private,False
+OSM-N11768109961,chattogram,"Saul Heart Center, Heart hospital, O.R. Nizam Rd, Chattogram",hospital,22.3591964,91.8261974,private,False
+OSM-N11774694349,chattogram,"Chevron Specialized Hospital, O.R. Nizam Rd, Chattogram",hospital,22.3634249,91.8301804,private,False
+OSM-N11774809470,chattogram,"Fortes Cardiac Hospital, Nizam Road, Panchlaish, Muradpur, Chattogram",hospital,22.3635368,91.8301051,private,False
+OSM-N11774809597,chattogram,"Bangkok Hospital Office Chattogram, Level 05, YAKUB TRADE CENTER, Chattogram",hospital,22.3647269,91.8250511,private,True
+OSM-N11774810745,chattogram,"Yashoda Hospitals Information Center Chittagong, Sugandha Residential Area, Chattogram",hospital,22.3643224,91.8315011,private,False
+OSM-N11777236737,chattogram,"Chittagong Union Hospital Private Limited, Mirzapul Rd, Chattogram",hospital,22.3679667,91.8332027,private,False
+OSM-N11779809634,chattogram,"Middle Bakalia Mother And Childwellfare Center., Sathish Babu Ln, Chattogram",hospital,22.3494963,91.8532648,private,False
+OSM-N11779822758,chattogram,"Ayesha Homeo Treatment Center, Karnaphuli City Garden, Next to New Bridge, Chattogram",doctors,22.3323839,91.8521044,private,False
+OSM-N11786158751,chattogram,"M.K. Chowdhury (Milon)Doctor, Alkoron Road, Chattogram",doctors,22.3305203,91.8338886,private,False
+OSM-N11800784720,chattogram,"Chayapath Maternal and Child Health Services Clinic, Hamjarbag Rd, Hathazari, Chattogram",clinic,22.3769438,91.8311777,private,False
+OSM-N11993717810,chattogram,Bahaddar Hat Eye Hospital,hospital,22.3684294,91.8470764,private,False
+OSM-N11993741635,chattogram,Safe Ideal Health Care ltd,hospital,22.3653687,91.8495852,private,False
+OSM-N11994128019,chattogram,Treatment Eye Hospital,hospital,22.3610451,91.8305138,private,False
+OSM-N11994195184,chattogram,Epic Health Care,hospital,22.360895,91.8304574,private,False
+OSM-N11997217733,chattogram,Dr.Md.Mizanur Rahman,doctors,22.3600901,91.8330015,private,False
+OSM-N11997569246,chattogram,Hill View Clinic (Pvt) Ltd,clinic,22.3594303,91.8332711,private,False
+OSM-N11997576500,chattogram,Ma-Moni Hospital,hospital,22.3595543,91.8329881,private,False
+OSM-N11997576501,chattogram,Patient Cure Hospital,hospital,22.3598414,91.8332617,private,False
+OSM-N11997591735,chattogram,Dr M A Mukit,doctors,22.3596486,91.8365196,private,False
+OSM-N13434315000,chattogram,Lin Nissa Fertility Center,clinic,22.3601439,91.827983,private,False
+OSM-N13760191456,chattogram,Cstc hospital,hospital,22.3619762,91.8297807,private,False
+OSM-N13760191457,chattogram,Asporia treatment healthcare,hospital,22.3620221,91.8298424,private,True
+OSM-N13760191458,chattogram,Childcare hospital,hospital,22.3620754,91.8298759,private,True
+OSM-N13760196939,chattogram,Chittagong Medical Emergency,clinic,22.3595044,91.8323167,private,False
+OSM-W212430510,chattogram,CSCR,hospital,22.3599899,91.8276,private,False
+OSM-W250921114,chattogram,Chittagong Kidney Center,hospital,22.3613156,91.8019854,private,False
+OSM-W250943035,chattogram,Premiere Hospital & Sheba Diagnostic,hospital,22.3600456,91.8277248,private,False
+OSM-W250956194,chattogram,Ibne Sina,doctors,22.362552,91.8364926,private,False
+OSM-W252855506,chattogram,Chittagong Maa-O-Shishu Hospital,hospital,22.322738,91.806234,private,False
+OSM-W252855893,chattogram,Chittagong Ma O Shishu Haspatal,hospital,22.3225551,91.8064047,private,False
+OSM-W514716815,chattogram,Mamata Maternal Hospital,hospital,22.3533931,91.816213,private,True
+OSM-W514945774,chattogram,Sergioscope 01,hospital,22.3604675,91.8335445,private,False
+OSM-W516032709,chattogram,Parkview Hospital,hospital,22.363292,91.8357646,private,False
+OSM-W1321637745,chattogram,Southern Medical College Hospital,hospital,22.3731754,91.8040304,public,False
+OSM-W1464577310,chattogram,Lin Nissa Fertility Center,clinic,22.360126,91.8279294,private,False
+OSM-N2333164533,cumilla,Comilla General Hospital,hospital,23.4553504,91.1816815,public,False
+OSM-N2333164534,cumilla,Comilla Medical College Hospital,hospital,23.4515975,91.2022664,public,False
+OSM-N2492654592,cumilla,CD PATH,hospital,23.4619904,91.1793856,private,False
+OSM-N2509564908,cumilla,Midland Hospital,hospital,23.4585048,91.1806023,private,False
+OSM-N4476251493,cumilla,,clinic,23.4528899,91.1790459,private,False
+OSM-N5216272719,cumilla,New hospital,hospital,23.4500891,91.1870837,private,False
+OSM-N5348955670,cumilla,LMRF Hospital,hospital,23.4507178,91.1993928,private,False
+OSM-N6120545702,cumilla,Comilla General Hospital,hospital,23.4555423,91.1809715,public,True
+OSM-N6120563185,cumilla,Hamdard Laboratories Waqf Bangladesh,laboratory,23.4597279,91.1806037,private,False
+OSM-N6180167165,cumilla,Medicare General Hospit,hospital,23.465034,91.1754017,private,True
+OSM-N6180203268,cumilla,Comilla Meghna General Hospital কুমিল্লা মেঘনা জেনারেল হাসপাতালে,hospital,23.4651151,91.1751603,public,False
+OSM-N11915974959,cumilla,কুমিল্লা ইসলামিয়া হসপিটাল Cumilla Islamia Hospital,clinic,23.4495481,91.1837532,private,False
+OSM-N12196648723,cumilla,Gomoti Hospital,hospital,23.4592156,91.1779089,private,False
+OSM-N12247544795,cumilla,নগর স্বাস্থ্য কেন্দ্র ৩,hospital,23.4804627,91.1760767,private,False
+OSM-W262527490,cumilla,Moinamoti medical college & hospital,hospital,23.4642922,91.1764503,public,False
+OSM-W549106168,cumilla,Comilla Medical Center,laboratory,23.4578234,91.1799936,private,False
+OSM-W1355134420,cumilla,কুমিল্লা মেডিকেল কলেজ হাসপাতাল,hospital,23.4522483,91.2023473,private,False
+OSM-N266877864,dhaka_north,উত্তরা আধুনিক মেডিকেল কলেজ ও হাসপাতাল,hospital,23.8747993,90.396733,private,True
+OSM-N266885101,dhaka_north,Uttara Cresent,hospital,23.867307,90.3966708,private,False
+OSM-N1496128734,dhaka_north,আমেরিকান সুপারস্পেসটিটি হাসপাতাল,hospital,23.8704897,90.4035461,private,True
+OSM-N2320394258,dhaka_north,Samorita Hospital,hospital,23.7523917,90.3853287,private,False
+OSM-N2343354456,dhaka_north,Lab Aid Hospital,hospital,23.7940859,90.4128239,private,False
+OSM-N2697236496,dhaka_north,Uttara Community Hospital,hospital,23.8691562,90.4041091,private,False
+OSM-N2877319781,dhaka_north,MARKS HOSPITAL,hospital,23.7989706,90.3865056,private,False
+OSM-N2895202033,dhaka_north,East West Medical College and Hospital,hospital,23.8941807,90.3766464,public,False
+OSM-N2993160472,dhaka_north,Life Care,hospital,23.780555,90.4101087,private,False
+OSM-N2993197559,dhaka_north,National Institute of Diseases of the Chest & Hospital,hospital,23.7762603,90.4087339,private,False
+OSM-N3003562592,dhaka_north,Al Razi Hospital (Ext),hospital,23.7592083,90.3900863,private,False
+OSM-N3003715875,dhaka_north,Al Fateh Diagnostics,hospital,23.7586584,90.3903864,private,False
+OSM-N3094144781,dhaka_north,Dentist Doctor Chamber,doctors,23.7888325,90.3518804,private,False
+OSM-N3283392703,dhaka_north,,hospital,23.7735858,90.410826,private,False
+OSM-N3283392704,dhaka_north,TB Hospital,hospital,23.7739208,90.4099113,private,False
+OSM-N3321172255,dhaka_north,Urban Primary Health Care Center,hospital,23.7454685,90.3625365,private,False
+OSM-N3332706410,dhaka_north,Success Diagnostic and Dental Clinic,diagnostic (name match only),23.7508944,90.3618553,private,False
+OSM-N3449915775,dhaka_north,The Child Care Center,doctors,23.7612442,90.3840083,private,False
+OSM-N3450283986,dhaka_north,National Institute of Traumatology & Orthopaedic Rehabilitation (NITOR),hospital,23.7735111,90.3695891,private,False
+OSM-N3525355760,dhaka_north,,clinic,23.7539055,90.4073563,private,False
+OSM-N3732390817,dhaka_north,Al-Helal Hospital,hospital,23.8027632,90.370642,private,False
+OSM-N3734803537,dhaka_north,radda,hospital,23.8075588,90.3696927,private,False
+OSM-N3734921272,dhaka_north,,hospital,23.8682156,90.3940639,private,False
+OSM-N3740064551,dhaka_north,Eye hospital,hospital,23.8166526,90.3674582,private,False
+OSM-N3781601257,dhaka_north,Sarkar Homeo Hall,clinic,23.8097529,90.3700373,private,False
+OSM-N3781657800,dhaka_north,Government Outdoor Dispensary (GOD),hospital,23.8191076,90.3805302,public,False
+OSM-N3788786313,dhaka_north,Songkramok Badhi Hospital,hospital,23.7740437,90.4052251,private,False
+OSM-N3804558630,dhaka_north,Radda Plan Joint Project,clinic,23.8200415,90.3792059,private,False
+OSM-N3810805552,dhaka_north,মেরী স্টোপস ক্লিনিক,clinic,23.8137565,90.3725727,private,True
+OSM-N3810811190,dhaka_north,Adiba Consultation Centre,doctors,23.8074569,90.379076,private,False
+OSM-N3810926785,dhaka_north,অ্যাপোলো ডেন্টাল ক্লিনিক এন্ড মেডিকেল কেয়ার,clinic,23.8103509,90.3752682,private,False
+OSM-N3810938213,dhaka_north,তারা মেডিকেল সেন্টার,hospital,23.8151865,90.371355,private,False
+OSM-N3838505002,dhaka_north,Mohila Medical,clinic,23.8583466,90.40072,private,False
+OSM-N3907717965,dhaka_north,Uttara Cresent Hospital,hospital,23.8668616,90.3955096,private,True
+OSM-N4009071642,dhaka_north,Poribar Porikolpona Clinic,clinic,23.7666477,90.4208934,private,True
+OSM-N4009224695,dhaka_north,Urban Primary health care service delivery project,clinic,23.7534772,90.4077845,private,False
+OSM-N4071736584,dhaka_north,Nagar sastha kendra,clinic,23.7568749,90.4112625,private,False
+OSM-N4072767821,dhaka_north,Islamia Homeo Hall,clinic,23.7578791,90.4115199,private,False
+OSM-N4072806515,dhaka_north,Jenious Dental Care,clinic,23.7557868,90.4113389,private,False
+OSM-N4077212339,dhaka_north,Nagor Health Care 2,hospital,23.7514278,90.4047963,private,False
+OSM-N4077212341,dhaka_north,Nari Maitree,hospital,23.7512263,90.4048592,private,False
+OSM-N4077579338,dhaka_north,,doctors,23.7510439,90.4036285,private,False
+OSM-N4077580349,dhaka_north,Homeo Datobyo Chikitshaloy,doctors,23.7511113,90.4093668,private,False
+OSM-N4077592687,dhaka_north,Moner Bikash,doctors,23.7504182,90.4090153,private,False
+OSM-N4206412116,dhaka_north,Medinova Hospital,hospital,23.8065469,90.3674517,private,False
+OSM-N4322832177,dhaka_north,Active Social welfare Society Health Clinic(একটিভ সোশাল ওয়েলফেয়ার সোসাইটি হেলথ ক্লিনিক),clinic,23.8174321,90.3683611,private,False
+OSM-N4322832178,dhaka_north,Adorsho Dental Care(আদর্শ ডেন্টাল কেয়ার),clinic,23.8171764,90.3682997,private,False
+OSM-N4322832184,dhaka_north,Akumunnessa Eye Clinic(আকুমুন্নেসা আই ক্লিনিক),hospital,23.8182452,90.3660545,private,False
+OSM-N4322832701,dhaka_north,BRAC (nurse)(ব্রাক (নার্স)),clinic,23.8196625,90.3673124,private,False
+OSM-N4322832726,dhaka_north,Dental and Maxilofacial Surgeon,doctors,23.81683,90.3676413,private,False
+OSM-N4322832732,dhaka_north,Dr. Md. Abdur Rashid Khan,doctors,23.8201674,90.3774895,private,False
+OSM-N4322832751,dhaka_north,Hamdord Laboratory and Health Centre,clinic,23.8166549,90.3661683,private,False
+OSM-N4322832759,dhaka_north,Holy Dental Clinic,doctors,23.8203969,90.3669809,private,False
+OSM-N4322832764,dhaka_north,ইসলামী ব্যাংক হাসপাতাল,hospital,23.8195104,90.3654856,private,False
+OSM-N4322832996,dhaka_north,Maa Dental Care(মা ডেন্টাল কেয়ার),clinic,23.8167519,90.3665074,private,False
+OSM-N4322833030,dhaka_north,PDAP Clinic(পি ডি এ পি ক্লিনিক),clinic,23.8172101,90.3663515,private,True
+OSM-N4322833038,dhaka_north,Popular Dental Care(পপুলার ডেন্টাল কেয়ার),clinic,23.8206017,90.3711189,private,True
+OSM-N4322833413,dhaka_north,The salvation army(দি সালভেসান আর্মি),clinic,23.8185467,90.3678749,private,False
+OSM-N4322833416,dhaka_north,,clinic,23.8189086,90.3655472,private,False
+OSM-N4322833430,dhaka_north,ফিজিওথেরাপি সেন্টার,hospital,23.8177023,90.3663789,private,False
+OSM-N4322833432,dhaka_north,shakti foundation(শক্তি ফাউন্ডেশন),clinic,23.8167588,90.366731,private,False
+OSM-N4322833433,dhaka_north,shishu Hospital(শিশু হাসপাতাল),hospital,23.8212392,90.3730252,private,False
+OSM-N4331663674,dhaka_north,BRAC Metarnity Centre(ব্রাক মেটারনিটি সেন্টার),hospital,23.8173443,90.3732098,private,False
+OSM-N4331663684,dhaka_north,Dr. Priyanka Aziz Chamber(ডাঃ প্রিয়াংকা আজিজ চেম্বার),hospital,23.8155046,90.3740054,private,False
+OSM-N4331663790,dhaka_north,Friends Dental Care(ফ্রেন্ডস ডেন্টাল কেয়ার),clinic,23.8166086,90.3726022,private,False
+OSM-N4331663794,dhaka_north,Icddrb field office(আই সি ডি ডি আর বি ফিল্ড অফিস),clinic,23.8173688,90.3739716,private,False
+OSM-N4331663803,dhaka_north,Layla dental clinic(লায়লা ডেন্টাল ক্লিনিক),clinic,23.8211953,90.3651331,private,False
+OSM-N4348283298,dhaka_north,,clinic,23.7660616,90.3694902,private,False
+OSM-N4381969649,dhaka_north,Rafa Medical Service and Cancer Home,clinic,23.780488,90.4078897,private,False
+OSM-N4381970989,dhaka_north,Reliance Medical Service,clinic,23.7805382,90.407903,private,False
+OSM-N4382062783,dhaka_north,DOCTORS Diagnostic Center,clinic,23.7800716,90.4075416,private,True
+OSM-N4407994596,dhaka_north,Dr Ainul Islam Khan Chamber(ড আইনুল ইসলাম চেম্বার),hospital,23.823019,90.3688928,private,False
+OSM-N4407994598,dhaka_north,Dr Nighat Rahman Chamber(ড নিঘাত রহমান),hospital,23.8228712,90.3689304,private,False
+OSM-N4407994599,dhaka_north,Dr Sayeda Dil Afroz Chamber(ড সায়েদা দিল আফরোজ),hospital,23.8230876,90.368862,private,True
+OSM-N4407994610,dhaka_north,Fatema nursing home(ফাতেমা নার্সিং হোম),clinic,23.8165263,90.3670085,private,False
+OSM-N4407994660,dhaka_north,Monoara Dental Care(মনোআরা ডেন্টাল কেয়ার),clinic,23.8285519,90.3679193,private,False
+OSM-N4407994673,dhaka_north,Oral Dental Care(ওরাল ডেন্টাল কেয়ার),clinic,23.8282386,90.3680954,private,True
+OSM-N4407994680,dhaka_north,Popular Medicine Corner (পপুলার মেডিসিন কর্নার),hospital,23.8268842,90.3662785,private,False
+OSM-N4407994683,dhaka_north,Rabeya Maternity(রাবেয়া ম্যাটারনিটি),hospital,23.8265626,90.3648013,private,False
+OSM-N4407994807,dhaka_north,Shishir Medical Hall(শিশির মেডিক্যাল হল),hospital,23.8228939,90.368929,private,False
+OSM-N4410495892,dhaka_north,Ayesha Memorial Hospital,hospital,23.77499,90.3951924,private,False
+OSM-N4432181527,dhaka_north,Alok health Care(আলোক হেলথ কেয়ার),hospital,23.8234676,90.3640549,private,True
+OSM-N4432181532,dhaka_north,Anwara Nursing Home(আনোয়ারা নার্সিং হোম),hospital,23.8264832,90.3627322,private,False
+OSM-N4432181536,dhaka_north,Asia Health Care and Diagonistic Centre(এসিয়া হেলথ কেয়ার অ্যান্ড ডায়াগনিস্টিক সেন্টার),hospital,23.8243032,90.3635259,private,False
+OSM-N4432181553,dhaka_north,Brac Maternity Centre(ব্র্যাক মেটার্নিটি সেন্টার),hospital,23.8277311,90.3700976,private,False
+OSM-N4432181559,dhaka_north,Chowdury Doctors Chamber(চৌধুরী ডক্টরস চেম্বার),hospital,23.8231799,90.3640021,private,False
+OSM-N4432181561,dhaka_north,Cosmic Health And Dental Care(কসমিক হেলথ এন্ড ডেন্টাল কেয়ার),clinic,23.8252045,90.3655817,private,False
+OSM-N4432181565,dhaka_north,Dentist Square(ডেন্টিস্ট স্কয়ার),clinic,23.8242689,90.3633351,private,False
+OSM-N4432181569,dhaka_north,ডক্টরস কেয়ার ডায়াগনস্টিক সেন্টার,diagnostic (name match only),23.8265457,90.3707604,private,False
+OSM-N4432181587,dhaka_north,Gonoshasthaya Nagar Hospital mirpur (গণস্বাস্থ্য নগর হাসপাতাল ২ মিরপুর),clinic,23.8218002,90.3639301,private,False
+OSM-N4432181693,dhaka_north,Hope Bangladesh Matri Seba Dan Kendro(হোপ বাংলাদেশ মাতৃসেবাদান কেন্দ্র),clinic,23.827728,90.3582017,private,False
+OSM-N4432181714,dhaka_north,Khandakar Chamber(খন্দকার চেম্বার),hospital,23.8278871,90.3588367,private,False
+OSM-N4432181723,dhaka_north,M I Dental Care(এম আই ডেন্টাল কেয়ার),clinic,23.8233215,90.364036,private,False
+OSM-N4432181734,dhaka_north,Medic Health Care Ltd.(মেডিক হেলথ কেয়ার লি:),clinic,23.8278582,90.3615085,private,False
+OSM-N4432181760,dhaka_north,Pallabi Dental Clinic(পল্লবী ডেন্টাল ক্লিনিক),clinic,23.8229753,90.364094,private,True
+OSM-N4432181774,dhaka_north,Regent Hospital Ltd(রিজেন্ট হসপিটাল লিমিটেড),hospital,23.8277468,90.3638623,private,False
+OSM-N4432181793,dhaka_north,Shishu Niramoy,hospital,23.8228059,90.3576258,private,False
+OSM-N4432181805,dhaka_north,Tania Hafij (Mukta) Chamber(তানিয়া হাফিজ (মুক্তা) চেম্বার),clinic,23.8221997,90.3624154,private,True
+OSM-N4466306092,dhaka_north,,clinic,23.7623127,90.4142018,private,True
+OSM-N4466319793,dhaka_north,,clinic,23.7627644,90.4136022,private,False
+OSM-N4486444918,dhaka_north,"Ibn Sina Diagnostic & Consultation Center, Building-1",hospital,23.7831714,90.4257155,private,False
+OSM-N4515439399,dhaka_north,জাতীয় মানসিক স্বাস্থ্য ইনস্টিটিউট এন্ড হসপিটাল,hospital,23.7723586,90.368105,private,False
+OSM-N4524681189,dhaka_north,,hospital,23.7625162,90.3654004,private,False
+OSM-N4528529076,dhaka_north,"Kriya, Drug Rehabilitation Center",clinic,23.7614978,90.3714352,private,False
+OSM-N4531545620,dhaka_north,Mother Care Hospital,hospital,23.756797,90.3744592,private,False
+OSM-N4532130990,dhaka_north,,hospital,23.8276494,90.3680317,private,False
+OSM-N4579879715,dhaka_north,Popular Diagnostic Center Ltd Unit-2,hospital,23.8095357,90.3681201,private,False
+OSM-N4580049596,dhaka_north,DGLab,clinic,23.8110252,90.3676969,private,False
+OSM-N4608145191,dhaka_north,,clinic,23.8689119,90.3966587,private,False
+OSM-N4608145192,dhaka_north,Ashiyan Medical College Hospital,hospital,23.8351199,90.4535587,public,False
+OSM-N4693618889,dhaka_north,,doctors,23.8154573,90.3656396,private,False
+OSM-N4743672022,dhaka_north,,doctors,23.8651532,90.4017406,private,False
+OSM-N4759888421,dhaka_north,,clinic,23.7490226,90.4042074,private,False
+OSM-N4795033621,dhaka_north,,doctors,23.7681518,90.3673537,private,False
+OSM-N4845545530,dhaka_north,banani dental,clinic,23.7929125,90.4031379,private,True
+OSM-N4845546824,dhaka_north,banani dental,clinic,23.7929493,90.4030588,private,False
+OSM-N4859599670,dhaka_north,Al Sami Hospital,hospital,23.7803831,90.4261229,private,False
+OSM-N4929887711,dhaka_north,Institute Of Cardio-Vascular Diseaqses,hospital,23.7703672,90.3694314,private,False
+OSM-N4965399321,dhaka_north,,hospital,23.762968,90.4031825,private,False
+OSM-N4976689759,dhaka_north,Homeo Research And treatment Center (হোমিও রিসার্চ এন্ড ট্রিটমেন্ট সেন্টার),doctors,23.7725421,90.3476607,private,True
+OSM-N4976689760,dhaka_north,Maa Medical Hall (মা মেডিকেল হল),doctors,23.7727777,90.3480434,private,False
+OSM-N4976689761,dhaka_north,Dr. khaja Habib Salim (ডা: খাজা হাবিব সেলিম),doctors,23.772817,90.3486872,private,False
+OSM-N4976689763,dhaka_north,"Shreshtha Chikitsha Niketan Homeopathy (শ্রেষ্ঠ চিকিৎসা নিকেতন, হোমিও বিভাগ)",doctors,23.7699638,90.3523903,private,False
+OSM-N4976689766,dhaka_north,ওয়েলকেয়ার হসপিটাল লিমিটেড,hospital,23.7699696,90.3552318,private,True
+OSM-N4976689769,dhaka_north,কেয়া'স ফিজিও কেয়ার,doctors,23.7715558,90.3521655,private,False
+OSM-N4976689771,dhaka_north,,hospital,23.7713555,90.354832,private,False
+OSM-N5033788421,dhaka_north,জাতীয় চক্ষুবিজ্ঞান ইনস্টিটিউট এবং হাসপাতাল,hospital,23.7745887,90.3695602,private,False
+OSM-N5202601996,dhaka_north,B.I.H.S General Hospital,hospital,23.7822731,90.3527245,public,False
+OSM-N5216177321,dhaka_north,কুয়েত বাংলাদেশ মৈত্রী সরকারি হাসপাতাল,hospital,23.870968,90.4035774,private,False
+OSM-N5245106622,dhaka_north,,clinic,23.7643692,90.3835478,private,False
+OSM-N5251894529,dhaka_north,Priority,clinic,23.7778756,90.4163421,private,False
+OSM-N5252017826,dhaka_north,Impulse Hospital,hospital,23.7678394,90.3988245,private,False
+OSM-N5342132622,dhaka_north,শহীদ সোহরাওয়ার্দী মেডিক্যাল কলেজ হাসপাতাল,hospital,23.7687483,90.3695214,private,False
+OSM-N5354210824,dhaka_north,,clinic,23.7822441,90.3938227,private,False
+OSM-N5389794811,dhaka_north,Opsonin Group,centre,23.7474573,90.3983398,private,False
+OSM-N5494022722,dhaka_north,Swapna Pharmacy,hospital,23.7581754,90.3669772,private,True
+OSM-N5592844082,dhaka_north,Dental Clinic,clinic,23.776874,90.4269148,private,False
+OSM-N5592844083,dhaka_north,,clinic,23.7768857,90.4268353,private,False
+OSM-N5622153821,dhaka_north,Korail Medical Center,clinic,23.7825329,90.4079222,private,True
+OSM-N5622153880,dhaka_north,Brac neuro developmental disability center,clinic,23.7864536,90.4121795,private,False
+OSM-N5622154291,dhaka_north,Korail community health care,clinic,23.7857848,90.4119944,private,False
+OSM-N5622154509,dhaka_north,Shanta Diginotic,clinic,23.7837241,90.4098079,private,False
+OSM-N5622155062,dhaka_north,Shanta Diagnostic,clinic,23.7837241,90.4098079,private,False
+OSM-N5622155086,dhaka_north,Sabiha Dental Clinic,clinic,23.7849703,90.4104402,private,False
+OSM-N5622157048,dhaka_north,Brac Maternity Center,clinic,23.7850486,90.4113597,private,False
+OSM-N5685674279,dhaka_north,,hospital,23.8293526,90.3790002,private,False
+OSM-N5727930573,dhaka_north,Ark Hospital,hospital,23.868349,90.4137186,private,False
+OSM-N5993759301,dhaka_north,Labaid Limited (Diagnostic),diagnostic (name match only),23.7736588,90.4259165,private,False
+OSM-N6019475585,dhaka_north,ঢাকা লাইফ কেয়ার হসপিটাল (ব্রেন এন্ড লাইফ কেয়ার হসপিটাল এন্ড ডায়াগনষ্টিক সেন্টার),clinic,23.7644136,90.3907513,private,False
+OSM-N6900248773,dhaka_north,Shopna Medical Hall,laboratory,23.7753176,90.3575824,private,False
+OSM-N6900248775,dhaka_north,Bismillah Medical Hall,laboratory,23.7754266,90.3575448,private,False
+OSM-N6900248777,dhaka_north,Sojib Homeo Hall,clinic,23.7746247,90.3576439,private,False
+OSM-N6900268887,dhaka_north,Delowar Pharma,laboratory,23.7750583,90.3530947,private,False
+OSM-N6900268892,dhaka_north,Takwa Dental care and Pharmacy,laboratory,23.7753826,90.350834,private,False
+OSM-N6900268900,dhaka_north,Rajib Homeo,laboratory,23.7736325,90.3577083,private,False
+OSM-N6900268911,dhaka_north,General Dental Surgery 1/A/2,laboratory,23.7730728,90.3591887,private,False
+OSM-N6900268916,dhaka_north,Surjer Hasi Clinic,clinic,23.7718135,90.3581325,private,False
+OSM-N6900268919,dhaka_north,Padakhep,hospital,23.7722231,90.3548513,private,False
+OSM-N6900268931,dhaka_north,Aitam Metarnity and General Hospital,hospital,23.7695239,90.3580595,public,True
+OSM-N6900268939,dhaka_north,Uk Physiotherapy and Rehabilitation Center,hospital,23.7689862,90.3562826,private,False
+OSM-N6900268944,dhaka_north,Bangladesh Eye care and Faco Center,hospital,23.7691218,90.3588456,private,True
+OSM-N6900268950,dhaka_north,The cure Physiotherapy and Peralysis Rehabilitation Center,clinic,23.7695341,90.3591285,private,True
+OSM-N6900268952,dhaka_north,Lucky Dental Clinic,clinic,23.7702805,90.3594511,private,False
+OSM-N6900268965,dhaka_north,Munni X-Ray,laboratory,23.7741022,90.3650097,private,False
+OSM-N6900268970,dhaka_north,DPRC Hospital & Diagnostic Lab,hospital,23.7745901,90.3638347,private,False
+OSM-N6900268973,dhaka_north,Dhaka Central International Nursing College & Institute,hospital,23.7736635,90.3621912,private,True
+OSM-N6900268974,dhaka_north,Dhaka Central Consultation & Diagnostic Center,laboratory,23.7736531,90.3621414,private,False
+OSM-N6900268976,dhaka_north,Shamoly Eye Hospital,hospital,23.7736377,90.3620238,private,False
+OSM-N6900268977,dhaka_north,Dhaka Central Diagnostic & Imaging Center,laboratory,23.7733709,90.3617701,private,True
+OSM-N6900268980,dhaka_north,Dhaka Central International Medical College & Hospital,hospital,23.7736172,90.3615435,public,False
+OSM-N6900268982,dhaka_north,Tek Care Hospital & Digital Diagnostic Center,laboratory,23.7757638,90.364753,private,True
+OSM-N6900268986,dhaka_north,Sefa General Hospital & Diagnostic Center,laboratory,23.7738929,90.3648673,public,False
+OSM-N6900268988,dhaka_north,২৫০ শয্যা বিশিষ্ট যক্ষা হাসপাতাল,hospital,23.77419,90.3681746,private,True
+OSM-N6900268989,dhaka_north,Dhaka Shushu (Children) Hospital,hospital,23.7731471,90.3684336,private,False
+OSM-N6900268991,dhaka_north,National Institute Of Traumtology & Orthopedic Rehabilitation,hospital,23.7736685,90.3695731,private,False
+OSM-N6900268992,dhaka_north,The ENT And Head-Neck Cancer Hospital And Institute,hospital,23.776005,90.3686927,private,True
+OSM-N6900268993,dhaka_north,Sotota Medical Center,clinic,23.7781758,90.3695214,private,True
+OSM-N6900268994,dhaka_north,Monira General Hospital,clinic,23.7790679,90.3684377,public,False
+OSM-N6900268998,dhaka_north,ন্যাশনাল ইনস্টিটিউট অব নিউরো সায়েন্সেস ও হাসপাতাল,hospital,23.7761556,90.3710228,private,False
+OSM-N6900269000,dhaka_north,Trauma Surgical,clinic,23.7726837,90.3668296,private,False
+OSM-N6900269001,dhaka_north,Analysis Physiotherapy Hospital,clinic,23.772816,90.3668833,private,False
+OSM-N6900269007,dhaka_north,Popular Diagnostic Centre Limited,clinic,23.7718689,90.3675357,private,False
+OSM-N6900269009,dhaka_north,National Institute of Kidney Diseases & Urology,hospital,23.7715607,90.3686505,private,False
+OSM-N6900269010,dhaka_north,National Institute of Mental Health and Hospital,hospital,23.7723046,90.3683022,private,False
+OSM-N6900269011,dhaka_north,National medical Institute of Cardiovascular Diseases &Hospital,hospital,23.7704767,90.3692776,private,False
+OSM-N6900269014,dhaka_north,Shahid Sohrawardy Medical College and Hospital,hospital,23.7691814,90.3713444,public,False
+OSM-N6900269015,dhaka_north,National Center For Prevention Of Rheumatic Heart Diseases,hospital,23.7683618,90.370751,private,False
+OSM-N6900269017,dhaka_north,Jamuna General Hospital,clinic,23.7682851,90.36888,public,False
+OSM-N6900269018,dhaka_north,Prime Hospital,clinic,23.7682315,90.3689035,private,False
+OSM-N6900269019,dhaka_north,Royal Multispecialist Hospital &Diagnostic Centre,clinic,23.7682851,90.3689035,private,False
+OSM-N6900269020,dhaka_north,Dhaka Healthcare Hospital,clinic,23.7682744,90.3688098,private,False
+OSM-N6900269026,dhaka_north,Care Medical College Hospital Ltd,hospital,23.7688984,90.3686892,public,False
+OSM-N6900269031,dhaka_north,College gate Diagnostic Center,clinic,23.7691361,90.3682725,private,False
+OSM-N6900269049,dhaka_north,Victoria Healthcare,clinic,23.7708146,90.3679317,private,True
+OSM-N6900269064,dhaka_north,Ibad Medical Lab,clinic,23.7700781,90.3669053,private,False
+OSM-N6900269065,dhaka_north,Royal Multispecialist Hospital &Diagnostic Centre,diagnostic (name match only),23.7700247,90.366252,private,True
+OSM-N6900269073,dhaka_north,Clinicbari Eye Care,clinic,23.7734515,90.3554671,private,False
+OSM-N6900269074,dhaka_north,Sigma Medical Services,clinic,23.772583,90.36693,private,False
+OSM-N6900269075,dhaka_north,Apon Homio Care,laboratory,23.7752925,90.358279,private,False
+OSM-N6902628616,dhaka_north,Bangladesh Modern Homio Hall,doctors,23.7577308,90.370709,private,False
+OSM-N6902628625,dhaka_north,Community Oncology Center,clinic,23.7576046,90.3690388,private,False
+OSM-N6902628626,dhaka_north,Diabetic Care & Advice,doctors,23.7572904,90.3678105,private,False
+OSM-N6902628635,dhaka_north,Sopna Pharmacy,hospital,23.7582144,90.3669855,private,True
+OSM-N6902628639,dhaka_north,Health Square,doctors,23.7588744,90.3662244,private,False
+OSM-N6902628655,dhaka_north,Azad Swakalpa dental,laboratory,23.763327,90.359095,private,False
+OSM-N6902628659,dhaka_north,Dr Md Rezaul Karim,clinic,23.7635729,90.3593863,private,False
+OSM-N6902628662,dhaka_north,Khandakar Doctors Corner and Pharmacy,doctors,23.7645022,90.3609603,private,False
+OSM-N6902628666,dhaka_north,Pranti Dental Care,laboratory,23.7657658,90.3608395,private,False
+OSM-N6902628669,dhaka_north,Shebika General Hospital,clinic,23.7731502,90.3650944,public,False
+OSM-N6902628670,dhaka_north,Elite Clinic,clinic,23.7716038,90.3656753,private,False
+OSM-N6902628672,dhaka_north,Janasheba Nursing Home & Diagnostic Centre,clinic,23.7713423,90.3648609,private,False
+OSM-N6902628674,dhaka_north,Physiotherapi Orthopedic and Rehabilitation,clinic,23.7715641,90.366216,private,False
+OSM-N6902628675,dhaka_north,National Healthcare,clinic,23.7721774,90.366877,private,True
+OSM-N6902628676,dhaka_north,Moon Diagnostic Center,clinic,23.7710937,90.3673116,private,False
+OSM-N6902628678,dhaka_north,Shandhi Diagnostic Center,clinic,23.7705867,90.3672029,private,True
+OSM-N6902628679,dhaka_north,Dr Mohammad Osman,doctors,23.7705171,90.3674202,private,False
+OSM-N6902628681,dhaka_north,Ar Rafiyu General Hospital,clinic,23.7696424,90.3666758,public,True
+OSM-N6902628682,dhaka_north,National Diagnostic Complex Specialist Consultant Center,clinic,23.7693937,90.3667499,private,False
+OSM-N6902628683,dhaka_north,,clinic,23.7679755,90.367089,private,True
+OSM-N6902628684,dhaka_north,Infertility Care and Research Centre (ICRC),clinic,23.7680359,90.3672761,private,True
+OSM-N6902632988,dhaka_north,BDM Hospital,clinic,23.7682547,90.3679923,private,False
+OSM-N6902632990,dhaka_north,Dhaka Institute Of Medical Technology,clinic,23.7684568,90.3684338,private,False
+OSM-N6902633001,dhaka_north,Popular Facio Dental Clinic,clinic,23.768055,90.3620364,private,False
+OSM-N6902633016,dhaka_north,Sujon Homeo Clinic,clinic,23.7620671,90.362944,private,False
+OSM-N6902633029,dhaka_north,Dhaka General Hospital,hospital,23.7675674,90.3673494,public,False
+OSM-N6902633030,dhaka_north,Mononiramoy,hospital,23.7681233,90.3668804,private,False
+OSM-N6902633031,dhaka_north,Health Point Diagnostic,clinic,23.768112,90.3668557,private,False
+OSM-N6902633032,dhaka_north,Thikana Madakashakti O Monorog Clinic,clinic,23.7693062,90.3672004,private,False
+OSM-N6902633033,dhaka_north,Nabab Sirajuddaula Manasik and Madakasakta Hospital,clinic,23.7699484,90.3676436,private,False
+OSM-N6902633034,dhaka_north,Mediprime Orthopedic & Trauma Consultant Center,clinic,23.7698244,90.3677421,private,False
+OSM-N6902633037,dhaka_north,Unique Medical Centre,clinic,23.7700317,90.3677791,private,False
+OSM-N6902633038,dhaka_north,Sarwars Dental Clinic,clinic,23.7698469,90.3673259,private,False
+OSM-N6902633040,dhaka_north,Vital Diagnostic Consultant Center,clinic,23.769559,90.3671144,private,False
+OSM-N6902633041,dhaka_north,Zenith Medical Services,clinic,23.7697568,90.3669872,private,False
+OSM-N6902633042,dhaka_north,Jayeeta Nir Medical Center,clinic,23.770711,90.3667329,private,False
+OSM-N6902633044,dhaka_north,Al Markajul Islami Hospital,hospital,23.7708738,90.3666821,private,False
+OSM-N6902633045,dhaka_north,Makka Madina General Hospital,clinic,23.7711531,90.3666312,public,False
+OSM-N6902633046,dhaka_north,Advance Healthcare For Women,clinic,23.7770014,90.3646591,private,True
+OSM-N6902633048,dhaka_north,Center For Kidney Disease & Urology Hospital,hospital,23.7770792,90.3648574,private,False
+OSM-N6908669759,dhaka_north,"Al Shefa Medicine Centre, Dr Nazmul Islam",doctors,23.7607741,90.3571552,private,False
+OSM-N6908669765,dhaka_north,Doctors Care,doctors,23.760952,90.3570654,private,False
+OSM-N6908669784,dhaka_north,Dhaka Diagnostic Center,clinic,23.7571837,90.3619179,private,False
+OSM-N6908693911,dhaka_north,Ahammed Pharma,hospital,23.7590131,90.3647365,private,False
+OSM-N6908693915,dhaka_north,Nagar Sastho Kendro,hospital,23.7607539,90.3632972,private,False
+OSM-N6908693916,dhaka_north,Islam's Homio & Harbal Care,doctors,23.7613032,90.3624027,private,False
+OSM-N6908693927,dhaka_north,Adorsha Homio Reacher Complex,doctors,23.7600679,90.3653804,private,False
+OSM-N6908693929,dhaka_north,Modern Harbal Group,doctors,23.761955,90.3658156,private,False
+OSM-N6908693954,dhaka_north,Bhola Pharmacy,doctors,23.7719606,90.3461082,private,False
+OSM-N6908693958,dhaka_north,Akon Medical Hall,doctors,23.771962,90.347085,private,True
+OSM-N6908693963,dhaka_north,First Point Diagnostic Centre,laboratory,23.7712018,90.3457695,private,False
+OSM-N6908693966,dhaka_north,Sheba Pharmacy,doctors,23.7715568,90.3459494,private,False
+OSM-N6908693970,dhaka_north,Lokhipur Pharmacy,doctors,23.7706152,90.3455301,private,False
+OSM-N6908693979,dhaka_north,Help pharma health Care Center,doctors,23.7700819,90.3497866,private,False
+OSM-N6908693981,dhaka_north,Khan Medical Corner,doctors,23.7700503,90.3507084,private,True
+OSM-N6908693985,dhaka_north,Bismillah Pharmacy,doctors,23.7703889,90.350974,private,False
+OSM-N6908693989,dhaka_north,Phgeo Therapist Centre,laboratory,23.7710041,90.3536472,private,False
+OSM-N6968431036,dhaka_north,Dr Mohammad Kamrujjaman (Ontu),doctors,23.7554846,90.3698452,private,False
+OSM-N6968431066,dhaka_north,Nagar Sastha Kendra,clinic,23.7516088,90.360352,private,False
+OSM-N6968431079,dhaka_north,Bangladesh Specialised Dental Clinic,laboratory,23.7629379,90.3567682,private,False
+OSM-N6968431080,dhaka_north,Pro.D. AKM Khairul Islam,clinic,23.7640576,90.3564436,private,False
+OSM-N6968431081,dhaka_north,Sayed Dental Care,laboratory,23.7642267,90.3565858,private,False
+OSM-N6968431082,dhaka_north,Perfect Dental care,laboratory,23.7653322,90.3561903,private,False
+OSM-N6968440888,dhaka_north,Dr.Md.Najim Uddin,clinic,23.7631355,90.35478,private,False
+OSM-N6968440889,dhaka_north,Pro.Dr.Md. Mohsin Kawser,clinic,23.7624384,90.3554266,private,False
+OSM-N6968440892,dhaka_north,Shishu Shastho Kendro,clinic,23.7650097,90.3544283,private,False
+OSM-N6968440895,dhaka_north,Mom's Care,clinic,23.765838,90.3569521,private,False
+OSM-N6968440897,dhaka_north,Dr.Labonno Dental Care,laboratory,23.765968,90.3569022,private,True
+OSM-N6968440898,dhaka_north,Maa Life Care,clinic,23.7662354,90.3580087,private,True
+OSM-N6968440903,dhaka_north,Dr.Md.Iqbal Hamid,clinic,23.7666636,90.358059,private,False
+OSM-N6968440923,dhaka_north,Japan City Dental,clinic,23.7659391,90.3587636,private,False
+OSM-N6968440924,dhaka_north,Cheri Dental Clinic,laboratory,23.7655383,90.3588224,private,False
+OSM-N6968440928,dhaka_north,Shubo Pharma,doctors,23.7675358,90.3534575,private,False
+OSM-N6968440937,dhaka_north,Medicine Gallery,doctors,23.7646182,90.3532091,private,True
+OSM-N6968440941,dhaka_north,New Nashema Medical Hall,doctors,23.7646418,90.3516211,private,False
+OSM-N6968440945,dhaka_north,Momotaj Madical Central,doctors,23.763458,90.3514387,private,False
+OSM-N6968440954,dhaka_north,Rumpa Medical Corner,doctors,23.7639972,90.3475588,private,True
+OSM-N6988056352,dhaka_north,ল্যাব এইড হসপিটাল লিমিটেড,hospital,23.7537554,90.4152783,private,False
+OSM-N6988106648,dhaka_north,আইসিডিডিআরবি যক্ষ্মা নির্ণয় ও চিকিৎসা কেন্দ্র,hospital,23.7579478,90.4173443,private,True
+OSM-N7049881463,dhaka_north,CPC,hospital,23.840309,90.3571635,private,False
+OSM-N7132442285,dhaka_north,,clinic,23.8166648,90.3647679,private,False
+OSM-N7283917085,dhaka_north,Alok Healthcare,hospital,23.7943396,90.3533419,private,False
+OSM-N7285685332,dhaka_north,Digilab Medical Services Limited,clinic,23.7662764,90.4218973,private,False
+OSM-N7292502556,dhaka_north,Dogma Hospital Limited,clinic,23.7874682,90.4255434,private,False
+OSM-N7312606213,dhaka_north,Badda General Hospital,hospital,23.7844845,90.425671,public,False
+OSM-N7312606269,dhaka_north,Sun Health Care Diagnostic and Consultation Center,clinic,23.7834751,90.425988,private,False
+OSM-N7312606282,dhaka_north,"Ibn Sina Diagnostic and Consultation Center, building-2",diagnostic (name match only),23.7837487,90.4256946,private,False
+OSM-N7326575926,dhaka_north,AIMS Hospital,hospital,23.7733799,90.4258623,private,False
+OSM-N7430172581,dhaka_north,Ashkona Medical Center,hospital,23.8548229,90.4154493,private,True
+OSM-N7434014211,dhaka_north,KC Hospital,hospital,23.8607043,90.4229603,private,False
+OSM-N7448989549,dhaka_north,Uttara Central Hospital,hospital,23.8575609,90.4021776,private,False
+OSM-N7449003277,dhaka_north,মক্কা চক্ষু হাসপাতাল,hospital,23.8560463,90.4030896,private,False
+OSM-N7449015061,dhaka_north,Jahan Ara Clinic,hospital,23.8554418,90.4039789,private,False
+OSM-N7458985654,dhaka_north,উত্তরখান জেনারেল হাসপাতাল,hospital,23.8686911,90.4261015,private,False
+OSM-N7856365822,dhaka_north,Popular Diagnostic Center Ltd.,clinic,23.7882314,90.4251382,private,False
+OSM-N8234544940,dhaka_north,Dr Elias Bhuiyan,doctors,23.8094614,90.3747166,private,False
+OSM-N8234545041,dhaka_north,Barakah Homio Centre,doctors,23.8092748,90.3766669,private,False
+OSM-N8244931863,dhaka_north,Unique Pain & Paralysis Centre,hospital,23.8182925,90.3657785,private,False
+OSM-N8340578498,dhaka_north,Dr Suja Uddin Ahmed,doctors,23.8093686,90.372406,private,False
+OSM-N8356460312,dhaka_north,Mirpur Eye Hospital,hospital,23.8093239,90.3681971,private,False
+OSM-N8363086015,dhaka_north,Al Hera Diagnostic Pvt. Ltd,clinic,23.8093315,90.368216,private,False
+OSM-N8389287314,dhaka_north,Dr Z H Basunia,doctors,23.8194003,90.3649288,private,False
+OSM-N8406878312,dhaka_north,Save on Healthcare,hospital,23.8067582,90.3712722,private,False
+OSM-N8435759426,dhaka_north,Tooth Fairy,hospital,23.8128942,90.4302238,private,False
+OSM-N8490734440,dhaka_north,Tahir Homeopathy Health Care,doctors,23.7981428,90.3533448,private,False
+OSM-N8880370087,dhaka_north,Banggobondu Community Clinic/Autisom Centre,clinic,23.7864509,90.4121591,private,False
+OSM-N8880372948,dhaka_north,MomotWorldwide Hospice Palliative Care Alliance (WHPCA),clinic,23.7836038,90.4094727,private,False
+OSM-N8880485547,dhaka_north,DEPP Innovation Lab Bangladesh,laboratory,23.7829238,90.4104796,private,False
+OSM-N8883020732,dhaka_north,Bismillah Homeo Complex,doctors,23.785982,90.4114485,private,False
+OSM-N9579204110,dhaka_north,National Heart Foundation Research ন্যাশনাল হার্ট ফাউন্ডেশন হসপিটাল,hospital,23.7887947,90.3534827,private,False
+OSM-N9589904057,dhaka_north,Alif Homeo Hall,doctors,23.8070902,90.3698993,private,False
+OSM-N9592439277,dhaka_north,Saik Digital Diagnostic Lab,clinic,23.7993093,90.3547914,private,False
+OSM-N9592505558,dhaka_north,Medinet Health Care,clinic,23.7993593,90.3548709,private,True
+OSM-N9599455994,dhaka_north,Homeopathy Pharmacy,doctors,23.80936,90.3704859,private,False
+OSM-N9611393565,dhaka_north,Bangladesh Eye Hospital,hospital,23.8014947,90.3544083,private,False
+OSM-N9621161925,dhaka_north,Tetlark Petwell Clinic,clinic,23.7723826,90.3646697,private,False
+OSM-N9623365111,dhaka_north,Lubana General Hospital & Uttara Cardiac Center,hospital,23.8703294,90.3906771,public,False
+OSM-N9725597132,dhaka_north,National Institute of Laboratory Medicine & Referral Centre,hospital,23.7772349,90.3678033,private,False
+OSM-N9809075811,dhaka_north,Reversal,doctors,23.8468437,90.3876906,private,False
+OSM-N9811086912,dhaka_north,PC LAB,clinic,23.8002712,90.3562897,private,False
+OSM-N10765482520,dhaka_north,NHN Gulshan Shasthoseba Kendra,hospital,23.7900785,90.4197359,private,False
+OSM-N11734260558,dhaka_north,Aesthetic amd Baby Care,doctors,23.8236209,90.3536407,private,False
+OSM-N11888938176,dhaka_north,Ruonagar Central Hospital and Diagnoatics Center,hospital,23.8170644,90.3561061,private,True
+OSM-N11928209106,dhaka_north,Brain and Mind Hospital,hospital,23.7607196,90.3892703,private,False
+OSM-N11932386948,dhaka_north,IMT Physiotheraphy Centre,doctors,23.8169457,90.3663818,private,True
+OSM-N11932388164,dhaka_north,My Dentist Point,doctors,23.8093558,90.3684446,private,False
+OSM-N11932388209,dhaka_north,Crescent Specialized Dental Service,doctors,23.8091984,90.3681876,private,False
+OSM-N11932393023,dhaka_north,Hearing Care Centre,doctors,23.809143,90.3682155,private,False
+OSM-N11932406800,dhaka_north,Mars Hearing & Health,doctors,23.8093981,90.3686296,private,False
+OSM-N11932721053,dhaka_north,Talha Health Care,doctors,23.8122844,90.4245592,private,True
+OSM-N11936872273,dhaka_north,Universal Medical College Hospital Ltd.,hospital,23.7762029,90.3957478,public,False
+OSM-N11937409164,dhaka_north,General Health Care,doctors,23.8060452,90.3520891,private,False
+OSM-N11939542170,dhaka_north,National Center for Hearing and Speech for Children (SAHIC),hospital,23.777347,90.3996036,private,True
+OSM-N11939914491,dhaka_north,Islami Bank Hospital,hospital,23.8187856,90.3651344,private,True
+OSM-N11939931417,dhaka_north,Metro Escape,clinic,23.8183322,90.3652733,private,False
+OSM-N11939966029,dhaka_north,Delta Health Care,hospital,23.8164663,90.3657761,private,False
+OSM-N11941532668,dhaka_north,Doctor's Chamber,doctors,23.7957117,90.3522237,private,False
+OSM-N11947042146,dhaka_north,DR. AZMAL HOSPITAL LTD.,hospital,23.8089826,90.3672254,private,False
+OSM-N11947045499,dhaka_north,AALOK HEALTHCARE,hospital,23.8090463,90.3674567,private,False
+OSM-N11947046270,dhaka_north,Unique pain and paralysis center,clinic,23.8182918,90.3657296,private,False
+OSM-N11947092835,dhaka_north,Twinkle dental center,clinic,23.8189912,90.3655418,private,False
+OSM-N11947106144,dhaka_north,Reza's dental care,clinic,23.8205836,90.3650978,private,True
+OSM-N11949225848,dhaka_north,Ideal Hearing Centre,doctors,23.8097761,90.3680649,private,True
+OSM-N11949232737,dhaka_north,Shono Bangladesh Hearing,doctors,23.8100927,90.3679796,private,False
+OSM-N11949302142,dhaka_north,Mery Stops,clinic,23.8105981,90.3677863,private,False
+OSM-N11949305051,dhaka_north,Novo Health Care,hospital,23.8146417,90.3663085,private,False
+OSM-N11949320549,dhaka_north,Princess Gallery,doctors,23.8100711,90.3680236,private,True
+OSM-N11949327413,dhaka_north,DigiLab,hospital,23.8116068,90.3675655,private,False
+OSM-N11949344440,dhaka_north,Community Dental Clinic,clinic,23.7875593,90.3883121,private,False
+OSM-N11949500300,dhaka_north,KBS Physiotherapy,doctors,23.7900108,90.3880066,private,False
+OSM-N11949518560,dhaka_north,Combind Care,hospital,23.7907491,90.3879195,private,False
+OSM-N11949518596,dhaka_north,Dr. Md Ashraful Alam,doctors,23.7918851,90.388097,private,False
+OSM-N11949523279,dhaka_north,Helal Health Diagnostic Center,clinic,23.7904834,90.3879473,private,False
+OSM-N11949530354,dhaka_north,Abid Hearing,doctors,23.7905464,90.3879361,private,False
+OSM-N11949532119,dhaka_north,Dr. Umme Noor Tahmina,doctors,23.7916455,90.3880888,private,False
+OSM-N11949532120,dhaka_north,Dr. Humayun Al Rahman,doctors,23.7916677,90.3881088,private,True
+OSM-N11949536021,dhaka_north,Dr. S M Abdul Khoyer,doctors,23.791486,90.3880298,private,False
+OSM-N11949536024,dhaka_north,Dr. Syed Asif Iqbal,doctors,23.7915704,90.3880963,private,False
+OSM-N11949551222,dhaka_north,Prof Dr Md Imdadul Haque,doctors,23.7905348,90.3879352,private,False
+OSM-N11949553821,dhaka_north,Dr. Ali Ashraf Jewel,doctors,23.7920663,90.3881007,private,False
+OSM-N11949553824,dhaka_north,Dr. Sajjad Hossain,doctors,23.7921387,90.3881155,private,False
+OSM-N11949554007,dhaka_north,Appolo Therapy Center,doctors,23.7904394,90.3879541,private,False
+OSM-N11949557438,dhaka_north,Dr. Sajeda Sultana,doctors,23.7917822,90.3880804,private,False
+OSM-N11949557693,dhaka_north,Dr. Saleh Uddin Ahmed,doctors,23.7915611,90.3880941,private,False
+OSM-N11949558333,dhaka_north,Digilab Medical Service,clinic,23.7918117,90.3880948,private,False
+OSM-N11949560526,dhaka_north,Dr. Meher Afroja,doctors,23.7917317,90.3880956,private,False
+OSM-N11949560880,dhaka_north,Habib ENT,clinic,23.7916112,90.3880842,private,False
+OSM-N11949565683,dhaka_north,Dr. Shamima Yasmin,doctors,23.7915489,90.3880978,private,False
+OSM-N11949565710,dhaka_north,Seba Dental Clinic,clinic,23.7915967,90.3880869,private,False
+OSM-N11949565711,dhaka_north,Dr. Md Yousuf,doctors,23.7916196,90.3881198,private,False
+OSM-N11949566940,dhaka_north,Hasan Dental Care,clinic,23.7919055,90.3880932,private,False
+OSM-N11949575814,dhaka_north,Dr. Md Abdul Mannan,doctors,23.791488,90.3880403,private,True
+OSM-N11949575817,dhaka_north,Dr. Selina Akter,doctors,23.7919317,90.3881182,private,True
+OSM-N11949575835,dhaka_north,Dr. Shamima Sharmin,doctors,23.7920376,90.3881012,private,False
+OSM-N11949576863,dhaka_north,Dr. Umme Salma,doctors,23.7920906,90.3880964,private,False
+OSM-N11949577823,dhaka_north,Dr. Anjana Chakrabarty,doctors,23.7915365,90.3881009,private,False
+OSM-N11949577824,dhaka_north,Dr. Md Saidur Rahman,doctors,23.7915791,90.388096,private,True
+OSM-N11949577825,dhaka_north,Dr. Masrur Sakib,doctors,23.7916815,90.3880846,private,False
+OSM-N11949581794,dhaka_north,Trust Diagnostic,clinic,23.7917005,90.3881016,private,False
+OSM-N11949581838,dhaka_north,Dr. Hasan Alamgir,doctors,23.7919395,90.3880885,private,False
+OSM-N11949582352,dhaka_north,Rainbow,clinic,23.7916258,90.3880804,private,False
+OSM-N11949582367,dhaka_north,Dr. Ruhul Amin,doctors,23.7921717,90.3881182,private,False
+OSM-N11949583074,dhaka_north,Dr. Khondakar Ehsanul Arefin,doctors,23.7919575,90.388107,private,False
+OSM-N11949584916,dhaka_north,Dr. Sadia Afrin Mahbuba,doctors,23.7918729,90.3880991,private,False
+OSM-N11949584917,dhaka_north,Dr. Md. Ajijur Rahman,doctors,23.7919113,90.3881081,private,False
+OSM-N11949585343,dhaka_north,Dr. Rokey Rahman,doctors,23.79194,90.3881039,private,False
+OSM-N11949586048,dhaka_north,Dr. Sahnaj Sigma,doctors,23.79175,90.3880888,private,False
+OSM-N11949587078,dhaka_north,NR Health Care,clinic,23.7920882,90.3881102,private,False
+OSM-N11949590108,dhaka_north,Dr. Mostafijur Rahman,doctors,23.7920162,90.3880991,private,False
+OSM-N11949590910,dhaka_north,Dr. Asif Iqbal,doctors,23.791922,90.3880943,private,False
+OSM-N11949591825,dhaka_north,Dr. Md Abdus Shahid Khan,doctors,23.7921246,90.3881139,private,False
+OSM-N11949596314,dhaka_north,Bhai Bhai Clinic,clinic,23.7925294,90.3880681,private,False
+OSM-N11949598495,dhaka_north,Dr. Afroja Begum,doctors,23.7921047,90.388115,private,False
+OSM-N11949599072,dhaka_north,Dr. Farjana Akter,doctors,23.791989,90.3881001,private,False
+OSM-N11949611434,dhaka_north,Dr. Abdul Mannan,doctors,23.7921129,90.388097,private,False
+OSM-N11950091175,dhaka_north,Dr. Umme Salma,doctors,23.7930781,90.388111,private,True
+OSM-N11950099974,dhaka_north,Inova Diagnostic,clinic,23.7931631,90.3881256,private,False
+OSM-N11950101849,dhaka_north,Health Aid Physio,clinic,23.7930808,90.3881652,private,True
+OSM-N11950122074,dhaka_north,Dr. Abdus Shahid,doctors,23.7931367,90.3881716,private,True
+OSM-N11950131198,dhaka_north,Health Physiotheraphy,clinic,23.7932343,90.3881276,private,False
+OSM-N11950132764,dhaka_north,Saad Dental,clinic,23.7935533,90.3882308,private,False
+OSM-N11950156296,dhaka_north,The Hearing Solution,doctors,23.7931506,90.3876302,private,False
+OSM-N11951698340,dhaka_north,Abeer General Hospital,hospital,23.7480291,90.398816,public,False
+OSM-N11951716571,dhaka_north,Memory Medical Centre,hospital,23.7477468,90.3999755,private,True
+OSM-N11957626014,dhaka_north,Fatema Ma o Shishu General Hospital,hospital,23.7849606,90.3673676,public,False
+OSM-N11957790373,dhaka_north,Square hospital Consultation and Diagnostic centre,hospital,23.7911092,90.4015599,private,False
+OSM-N11957892962,dhaka_north,laser treat,doctors,23.790885,90.403017,private,False
+OSM-N11957912761,dhaka_north,DHAKA DERMATOLOGY INSTITUTE,doctors,23.7908338,90.4030583,private,False
+OSM-N11957949949,dhaka_north,MALAYSIA CLINIC,clinic,23.7908189,90.4038556,private,True
+OSM-N11962958198,dhaka_north,BANGKOK HOSPITAL,hospital,23.79072,90.4041559,private,False
+OSM-N11962962247,dhaka_north,BIO-XIN,doctors,23.7906696,90.4046357,private,False
+OSM-N11963009730,dhaka_north,Anwar khan modern diagnostic center,clinic,23.7906122,90.4052548,private,False
+OSM-N11963085149,dhaka_north,AESTHETICA,doctors,23.7905579,90.4081563,private,True
+OSM-N11978997959,dhaka_north,Mohammadpur Swasthoseba Kendra,hospital,23.7632521,90.3615787,private,True
+OSM-N11986069245,dhaka_north,Medihome Hospital,hospital,23.79111,90.3660515,private,False
+OSM-N11991576879,dhaka_north,BMI Hospital and Diagnostics Center,diagnostic (name match only),23.8088807,90.3622907,private,False
+OSM-N11992109571,dhaka_north,Sara Medical Center,clinic,23.7901964,90.4102668,private,True
+OSM-N11992122209,dhaka_north,Dr Misbahul Alam Khan,doctors,23.790153,90.4100156,private,False
+OSM-N11993425026,dhaka_north,Monira General Hospitl,hospital,23.7792818,90.3682136,private,False
+OSM-N11994731835,dhaka_north,Green Specialized Hospital (Pvt. Ltd.),hospital,23.7869415,90.3774781,private,False
+OSM-N11994837925,dhaka_north,Child Aid Diagnostics & Consultant,clinic,23.7920788,90.3748501,private,False
+OSM-N11997699250,dhaka_north,SP Hospital,hospital,23.7666102,90.3584819,private,True
+OSM-N11997829804,dhaka_north,Al Chemi Medical center,clinic,23.7671267,90.3583615,private,False
+OSM-N12009432533,dhaka_north,Retina Glaucoma Center & Superspecialty Eye Hospital,hospital,23.7517521,90.3861532,private,False
+OSM-N12014805277,dhaka_north,"Al-Noor Eye Hospital, Hospita",hospital,23.7538137,90.3657717,private,False
+OSM-N12022698666,dhaka_north,Al Noor Eye Hospital ( Permanent Building ),hospital,23.7520448,90.3580386,private,False
+OSM-N12033300797,dhaka_north,"Health Fair Bangladesh, Hospital",hospital,23.7493456,90.4082094,private,False
+OSM-N12056911932,dhaka_north,Ispahani Islamia Eye Institute and Hospital,hospital,23.7584613,90.3850061,private,True
+OSM-N12056962174,dhaka_north,EverCare Hospital Dhaka,hospital,23.810188,90.4313553,private,False
+OSM-N12056962192,dhaka_north,National Institute of Diseases of the Chest & Hospital,hospital,23.7758365,90.4092852,private,True
+OSM-N12056962193,dhaka_north,jaitiyo jolatonko protiroth o niyotnron kendro,hospital,23.7757493,90.4057842,private,False
+OSM-N12057002486,dhaka_north,United Hospital Limited,hospital,23.8048569,90.4155845,private,False
+OSM-N12057002487,dhaka_north,Oreo DentalSergery,hospital,23.780205,90.4063999,private,False
+OSM-N12079837859,dhaka_north,City Dental College & General Hospital,hospital,23.8355134,90.4184541,public,True
+OSM-N12082606288,dhaka_north,"Millennium Orthopaedic Hospital, Hospital",hospital,23.8615334,90.4004707,private,True
+OSM-N12082606820,dhaka_north,Popular Diagnostic Centre,doctors,23.8610835,90.4005824,private,False
+OSM-N12086867999,dhaka_north,"RMC Hospital, Hospital",hospital,23.8698332,90.3997857,private,False
+OSM-N12177906487,dhaka_north,King Abdul Aziz Programme,clinic,23.8280775,90.3797706,private,False
+OSM-N12196751278,dhaka_north,Brac Clinic,clinic,23.8175969,90.3733865,private,False
+OSM-N12196803239,dhaka_north,Radda HmSfp centre,clinic,23.8118078,90.3485806,private,False
+OSM-N12198821913,dhaka_north,Alo Clinic,clinic,23.8285129,90.3569145,private,False
+OSM-N12216061701,dhaka_north,Mirpur general hospital,hospital,23.8207664,90.367299,public,True
+OSM-N12223966401,dhaka_north,Surovi maternity general hospital,hospital,23.8285385,90.3920902,public,False
+OSM-N12278512822,dhaka_north,Uttara General Hospital,hospital,23.8853396,90.3900633,public,False
+OSM-N12278513242,dhaka_north,Uttara Lake View Specialized Hospital (Pvt.) LTD,hospital,23.8784371,90.3940547,private,False
+OSM-N12285156896,dhaka_north,"Atlas Hospital Ltd., Hospital",hospital,23.891996,90.387713,private,False
+OSM-N12387673201,dhaka_north,Health point diagnostic center,clinic,23.8221089,90.3930218,private,False
+OSM-N12387673202,dhaka_north,Ecb specialized Eye hospital,hospital,23.822045,90.3930214,private,False
+OSM-N12387678901,dhaka_north,Lab in diagnostic center,clinic,23.8244584,90.3939749,private,False
+OSM-N12497863699,dhaka_north,"Paramount Hospital And Diagnostic Center, Hospital",hospital,23.7664643,90.3480626,private,False
+OSM-N12500465956,dhaka_north,"Bangladesh Spine And Orthopaedic Hospital -BSOH, General hospital",hospital,23.7780669,90.360447,public,False
+OSM-N12500514538,dhaka_north,"MONONIRAMOY Psychiatric Hospital, Hospital",hospital,23.7781845,90.3602135,private,True
+OSM-N12500524041,dhaka_north,"Islamia Mental Hospital, Hospital",hospital,23.7722725,90.3667623,private,False
+OSM-N12500524042,dhaka_north,"Dhaka Trauma Center And Specialised Orthopedic Hospital, Hospital",hospital,23.7737593,90.3662741,private,False
+OSM-N12500525024,dhaka_north,"Bangladesh Trauma Specialized Hospital, Hospital",hospital,23.7695992,90.3676276,private,True
+OSM-N12500528342,dhaka_north,"Ashiq spelalista Hospital, Hospital",hospital,23.7729342,90.3670524,private,False
+OSM-N12500528723,dhaka_north,"Remedy Care Hospital Limited, Hospital",hospital,23.768438,90.3686407,private,False
+OSM-N12514058862,dhaka_north,"Lalmatia Shishu Hospital, Hospital",hospital,23.7805645,90.3592268,private,True
+OSM-N12514065177,dhaka_north,Bangladesh Shishu Hospital And Institute,hospital,23.7728827,90.3693256,private,False
+OSM-N12518126187,dhaka_north,"Bangladesh Institute of Dermatology STD And AIDS, Hospital",hospital,23.7840522,90.3518566,private,False
+OSM-N12809436001,dhaka_north,OGSB HOSPITAL ওজিএসবি হাসপাতাল,hospital,23.808181,90.3821496,private,False
+OSM-N12823844802,dhaka_north,Zara health care hospital diagnostic center জারা হেলথ কেয়ার হাসপাতাল ও ডায়াগনস্টিক সেন্টার,hospital,23.8248106,90.368771,private,False
+OSM-N13085544660,dhaka_north,PHC Medical and Dental Clinic,clinic,23.7849601,90.3587307,private,False
+OSM-N13148938934,dhaka_north,International Organization of Migrarion (IOM),clinic,23.7984012,90.4161215,private,False
+OSM-N13251980765,dhaka_north,"Sorkari Bohi:Bivagio Dispensary, Government hospital",hospital,23.7882071,90.3470998,public,True
+OSM-N13257858561,dhaka_north,"Dr. A R Khan Hospital, Hospital",hospital,23.7890918,90.341372,private,False
+OSM-N13258020399,dhaka_north,"National Heart Foundation, Heart Hospital",hospital,23.7885153,90.3536692,private,False
+OSM-N13260875280,dhaka_north,"Zakia memorial Hospital LTD, Hospital",hospital,23.7992345,90.3551563,private,False
+OSM-N13260925170,dhaka_north,"B.M. Hospital, Hospital",hospital,23.7975926,90.3540994,private,False
+OSM-N13260947910,dhaka_north,"Bushra Clinic, Hospital",hospital,23.7993511,90.355491,private,False
+OSM-N13260951322,dhaka_north,"SuperCare Hospital And Trauma Center, Hospital",hospital,23.7992472,90.3548049,private,False
+OSM-N13264812895,dhaka_north,"Combined Care Hospital LTD, Hospital",hospital,23.7911556,90.387635,private,False
+OSM-N13264860476,dhaka_north,"Homeopathic Charitable Hospital, Hospital",hospital,23.7993964,90.3819769,private,False
+OSM-N13264876696,dhaka_north,"National Healthcare Network, Ibrahim General Hospital, Hospital",hospital,23.8064718,90.367232,public,False
+OSM-N13266817855,dhaka_north,"FSCD Burn Unite Hospital, Hospital",hospital,23.8080055,90.3678648,private,False
+OSM-N13266847797,dhaka_north,"Dhaka Dental College And Hospital, Government hospital",hospital,23.7990528,90.3879243,public,False
+OSM-N13266859615,dhaka_north,"Newton maternity clinic, Hospital",hospital,23.7995461,90.3525702,private,False
+OSM-N13266865265,dhaka_north,"Radda MCH-FP Centre (Mirpur-10), Hospital",hospital,23.8073458,90.370032,private,True
+OSM-N13266871699,dhaka_north,"Government Outdoor Dispensary mirpur 10 (GPD), Hospital",hospital,23.8075607,90.370015,public,False
+OSM-N13294599001,dhaka_north,"Delta Health Care, Rampura Limited",clinic,23.7631641,90.42027,private,False
+OSM-N13312837594,dhaka_north,Shefa General Hospital & Diagnostic Centre,hospital,23.7726957,90.3647961,public,False
+OSM-N13798510101,dhaka_north,GUK EYE HOSPITAL,hospital,23.87369,90.388337,private,False
+OSM-N13813786616,dhaka_north,আলোক ডায়াগনোস্টিক সেন্টার,clinic,23.8097528,90.3677176,private,False
+OSM-N13849726001,dhaka_north,Dhaka Central International Medical College & Hospital (Building 02),hospital,23.773921,90.3617969,public,False
+OSM-N13952233846,dhaka_north,AMZ Hospital Ltd,hospital,23.7843016,90.4259855,private,False
+OSM-N13954370219,dhaka_north,BRB Hospital,hospital,23.7518688,90.385745,private,True
+OSM-N13955183042,dhaka_north,Monovubon Center,doctors,23.7585311,90.3731538,private,False
+OSM-N13958012476,dhaka_north,Ma o Shishu Hospital,hospital,23.8226944,90.3761804,private,False
+OSM-N13986125001,dhaka_north,Shaheed Monsur Ali medical college and hospital,hospital,23.8789362,90.3926639,public,True
+OSM-N14081458202,dhaka_north,Bangladesh Specialized Hospital,hospital,23.7764692,90.3628399,private,False
+OSM-N14120614180,dhaka_north,Chum Wellness,clinic,23.7673265,90.35718,private,False
+OSM-N14150090401,dhaka_north,পপুলার ডায়াগনস্টিক সেন্টার,hospital,23.7689902,90.3686924,private,False
+OSM-N14201598762,dhaka_north,Smile Scan CBCT & OPG Center,doctors,23.7751665,90.3648817,private,False
+OSM-N14208122401,dhaka_north,বেটার লাইফ হসপিটাল,hospital,23.7590444,90.4183168,private,False
+OSM-N14208132501,dhaka_north,"ইবনে সিনা ডায়াগনস্টিক ও পরামর্শ কেন্দ্র, মালিবাগ",hospital,23.7511783,90.413265,private,True
+OSM-N14259291966,dhaka_north,Dr Hasan Nazir Uddin,doctors,23.7560083,90.3631318,private,False
+OSM-N14264129366,dhaka_north,Baitush Sharaf Eye Car Center,doctors,23.7592264,90.3591132,private,False
+OSM-W23780888,dhaka_north,ইউনাইটেড হাসপাতাল,hospital,23.804696,90.4157346,private,True
+OSM-W24820900,dhaka_north,Z.H. Sikder W.M.C. General and Cardiac Hospital,hospital,23.7914561,90.4201115,private,False
+OSM-W35216687,dhaka_north,Bangladesh College of Physicians and Surgeons (BCPS),doctors,23.7771793,90.3988991,private,False
+OSM-W223102062,dhaka_north,Shomrita Pvt Hospital,hospital,23.7524666,90.3854037,private,False
+OSM-W235430646,dhaka_north,কুর্মিটোলা জেনারেল হাসপাতাল,hospital,23.8192874,90.409441,private,False
+OSM-W263804514,dhaka_north,Lions Eye Hospital,hospital,23.7794807,90.379412,private,False
+OSM-W263804515,dhaka_north,জাতীয় চক্ষুবিজ্ঞান ইনিস্টিটিউট এবং হাসপাতাল,hospital,23.7746644,90.3694924,private,True
+OSM-W295582366,dhaka_north,জাতীয় বক্ষব্যাধি ইনস্টিটিউট ও হাসপাতাল,hospital,23.7757792,90.4094519,private,False
+OSM-W296574025,dhaka_north,Al Razi Hospital Complex,hospital,23.759143,90.3901589,private,False
+OSM-W296574308,dhaka_north,Al RAzi Hospital Building,hospital,23.7590491,90.3902481,private,False
+OSM-W297679911,dhaka_north,ঢাকা শিশু হাসপাতাল,hospital,23.7729549,90.368611,private,False
+OSM-W302573049,dhaka_north,Bushra Dental Clinic,clinic,23.7657296,90.3644653,private,False
+OSM-W305109465,dhaka_north,National Institute of Traumatology and Orthopaedic Rehabilitation,hospital,23.7731098,90.3707808,private,False
+OSM-W305117870,dhaka_north,National Institute of Traumatology and Orthopaedic Rehabilitation,hospital,23.7731594,90.369551,private,False
+OSM-W305118924,dhaka_north,National Institute of Traumatology and Orthopaedic Rehabilitation,hospital,23.7727764,90.3700561,private,False
+OSM-W318738372,dhaka_north,Shefa Hospital & Diagnostic Center,diagnostic (name match only),23.7738955,90.3648961,private,False
+OSM-W318738388,dhaka_north,Shapla Clinic & Diagnostic Center,diagnostic (name match only),23.7741033,90.3650047,private,False
+OSM-W326136440,dhaka_north,Nagor Health Care,hospital,23.7534695,90.4078418,private,False
+OSM-W337808705,dhaka_north,SAHIC,hospital,23.7772189,90.3994446,private,False
+OSM-W367202089,dhaka_north,ইউনানি ও আয়ুর্বেদিক মেডিক্যাল কলেজ ও হাসপাতাল,hospital,23.8044657,90.3780544,private,False
+OSM-W369448879,dhaka_north,RADDA,hospital,23.8075221,90.3697612,private,False
+OSM-W369463848,dhaka_north,Mukti(Mental & Drug rehibility Clinic,clinic,23.7930869,90.4106076,private,False
+OSM-W369712205,dhaka_north,Aalok Diagnostic Center,hospital,23.8087428,90.3683503,private,False
+OSM-W369787789,dhaka_north,ইবনে সিনা মেডিকেল কলেজ হাসপাতাল,hospital,23.7783842,90.3622462,private,False
+OSM-W372785910,dhaka_north,Surjer Hasi Clinic,clinic,23.8185826,90.3806523,private,False
+OSM-W372982960,dhaka_north,Public Diagnostic Centre,diagnostic (name match only),23.8190458,90.3790932,private,False
+OSM-W375518677,dhaka_north,jaitiyo jolatonko protiroth o niyotnron kendro,hospital,23.7757454,90.405795,private,True
+OSM-W376344765,dhaka_north,মিরপুর পেইন ম্যানেজম্যান্ট সেন্টার,clinic,23.8088226,90.3735597,private,True
+OSM-W376353546,dhaka_north,জিএইচটি ওকেআইডি হেলথ্ ক্লিনিক,clinic,23.8148308,90.3732437,private,True
+OSM-W377084882,dhaka_north,RADDA Plan Joint Project,clinic,23.8223564,90.3789645,private,False
+OSM-W385519425,dhaka_north,E.P.I. Tikadan Kendro,clinic,23.7547384,90.4101811,private,False
+OSM-W385522746,dhaka_north,SMC Blue Star Center,clinic,23.7585449,90.4114337,private,False
+OSM-W437528582,dhaka_north,Popular Diagnostic Centre Limited,diagnostic (name match only),23.7718104,90.3674503,private,False
+OSM-W438590536,dhaka_north,SP Hospital and Diagonostic center,hospital,23.7667685,90.3582907,private,False
+OSM-W440389886,dhaka_north,Health Building,hospital,23.7799948,90.4089065,private,False
+OSM-W444013582,dhaka_north,Universal Medical College Hospital,hospital,23.7766135,90.3954331,public,False
+OSM-W445893440,dhaka_north,"Ibn Sina Diagnostic & Consultation Center, Mirpur",diagnostic (name match only),23.808258,90.3576215,private,False
+OSM-W454045462,dhaka_north,Noble Care Hospital,hospital,23.782462,90.3686482,private,False
+OSM-W455058361,dhaka_north,Selina General Hospital & Diagnostic Centre,diagnostic (name match only),23.7866505,90.348041,public,False
+OSM-W499849575,dhaka_north,Madani Hospital Ltd,hospital,23.7988258,90.4262197,private,False
+OSM-W502997496,dhaka_north,সম্মিলিত সামরিক হাসপাতাল,hospital,23.8142764,90.3980753,private,False
+OSM-W506157495,dhaka_north,Sara Hospital & Diagnostic Center,diagnostic (name match only),23.8278712,90.3766571,private,False
+OSM-W543532379,dhaka_north,ডেল্টা হাসপাতাল,hospital,23.7881376,90.3535528,private,False
+OSM-W583922313,dhaka_north,Bangladesh Probin Hospital,hospital,23.7782974,90.376696,private,False
+OSM-W586532712,dhaka_north,Baridhara General Hospital,hospital,23.8094501,90.4200912,public,False
+OSM-W974287986,dhaka_north,Evercare Hospital Dhaka,hospital,23.8101005,90.4316745,private,True
+OSM-W976597757,dhaka_north,আআহসানিয়া মিশন ক্যান্সার হাসপাতাল,hospital,23.8036569,90.3773322,private,False
+OSM-W1053906320,dhaka_north,Health Lab Ltd.,clinic,23.7940491,90.374714,private,False
+OSM-W1240697230,dhaka_north,CIty Hospital,hospital,23.7539787,90.3654836,private,False
+OSM-W1240697231,dhaka_north,Euro Bangla Heart Hospital,hospital,23.7535787,90.3673313,private,False
+OSM-W1240697232,dhaka_north,Al-Noor Eye Hospital,hospital,23.7538062,90.3657083,private,False
+OSM-W1242266125,dhaka_north,নবজাতক-শিশু ও জেনারেল হাসপাতাল,hospital,23.7554159,90.3675027,private,False
+OSM-W1301575734,dhaka_north,Marine Health Care,hospital,23.8307282,90.4291836,private,False
+OSM-W1530853738,dhaka_north,AMZ HOSPITAL LTD,hospital,23.7843021,90.4259871,private,False
+OSM-W1530967946,dhaka_north,Mother Care Hospital (Pvt) Ltd.,hospital,23.7568223,90.3745761,private,False
+OSM-N354463524,dhaka_south,পিজি হাসপাতাল,hospital,23.7391179,90.3955527,private,False
+OSM-N364419618,dhaka_south,Bangladesh Eye Hospital,hospital,23.7517453,90.3673701,private,True
+OSM-N364425541,dhaka_south,Gonoshastha Nagar Hospital,hospital,23.7434833,90.3825849,private,False
+OSM-N395065676,dhaka_south,National Hospital,hospital,23.7106526,90.4119161,private,False
+OSM-N655953887,dhaka_south,Sumona Clinic,clinic,23.7077814,90.4102261,private,False
+OSM-N871761335,dhaka_south,Ad-Din Women's Medical college & Hospital,hospital,23.7485032,90.4050678,public,False
+OSM-N877863211,dhaka_south,Holy Family Red Crescent Medical College and Hospital,hospital,23.746598,90.4027318,public,False
+OSM-N1271733441,dhaka_south,,hospital,23.705982,90.414386,private,False
+OSM-N1787174815,dhaka_south,Bangladesh Medical College Hospital,hospital,23.7501949,90.3697475,public,True
+OSM-N1787175313,dhaka_south,ইবনে সিনা হাসপাতাল,hospital,23.7515946,90.368919,private,False
+OSM-N1936362153,dhaka_south,Popular,hospital,23.7410137,90.4123483,private,False
+OSM-N2529403544,dhaka_south,,clinic,23.7166403,90.4026119,private,False
+OSM-N3006174850,dhaka_south,Institute of Nuclear Medicine,hospital,23.7391216,90.3942607,private,False
+OSM-N3006177812,dhaka_south,Cabin Block,hospital,23.7396737,90.3953693,private,False
+OSM-N3007611484,dhaka_south,Lab Aid Diagnostic,diagnostic (name match only),23.7476795,90.3806909,private,False
+OSM-N3015256422,dhaka_south,Free Friday Clinic,hospital,23.7302625,90.4072651,private,True
+OSM-N3296810615,dhaka_south,MSF Occupational Health Clinic,clinic,23.7377383,90.3682255,private,False
+OSM-N3296935663,dhaka_south,Amin Medical Center,doctors,23.7396232,90.3706222,private,False
+OSM-N3301113417,dhaka_south,Manobic Heath Center,hospital,23.7155564,90.3808215,private,False
+OSM-N3302172067,dhaka_south,Surjer Hasi Clinic,clinic,23.738603,90.364126,private,False
+OSM-N3314001918,dhaka_south,Riverside Hospital,hospital,23.7100254,90.3675051,private,False
+OSM-N3314098942,dhaka_south,Life & Care Hospital,hospital,23.7302739,90.3578648,private,True
+OSM-N3314137027,dhaka_south,ব্র্যাক প্রসব কেন্দ্র,clinic,23.7102091,90.3837699,private,False
+OSM-N3314152961,dhaka_south,সরকারি দিবাযত্ন কেন্দ্র,clinic,23.7137286,90.3712969,private,False
+OSM-N3315890011,dhaka_south,Ibn Sina Consultation & Diagonastic Center,doctors,23.7391347,90.3759437,private,False
+OSM-N3315890963,dhaka_south,Japan Bangladesh Friendship Hospital,hospital,23.7395453,90.3750454,private,False
+OSM-N3320927147,dhaka_south,Sikder Medical College Hospital,hospital,23.740944,90.3587459,public,False
+OSM-N3320955408,dhaka_south,Bangladesh Eye trust Hospital,hospital,23.7437864,90.3602519,private,True
+OSM-N3328121544,dhaka_south,Marie Stopes Clinic,clinic,23.7393008,90.3619785,private,False
+OSM-N3328127596,dhaka_south,BRAC Delivery Centre,clinic,23.7393899,90.3619675,private,False
+OSM-N3328858519,dhaka_south,Naz-E-Noor Hospital,hospital,23.7458503,90.3703427,private,False
+OSM-N3332768478,dhaka_south,CWAP Clinic,clinic,23.7354986,90.3649071,private,False
+OSM-N3363718947,dhaka_south,DiaLab Medical Services,doctors,23.720431,90.3857242,private,False
+OSM-N3391624665,dhaka_south,Nogor Shasto kendro,hospital,23.7307962,90.3673035,private,False
+OSM-N3473792183,dhaka_south,Puspit Nursing Home,hospital,23.7124024,90.3722885,private,False
+OSM-N3502993813,dhaka_south,মেরী স্টোপস স্বাস্থ্য কেন্দ্র,hospital,23.7141574,90.3625354,private,False
+OSM-N3528885127,dhaka_south,Aleya Islam General Hospital,hospital,23.7171694,90.3719977,public,False
+OSM-N3528909645,dhaka_south,Government Remeta Employee Hospital,hospital,23.7406532,90.3742506,public,True
+OSM-N3529068545,dhaka_south,Al-Ahsan Diagnostic Hospital,hospital,23.7184024,90.3727432,private,False
+OSM-N3529312405,dhaka_south,Marie Stopes,hospital,23.7177122,90.3680177,private,False
+OSM-N3529323293,dhaka_south,মেডিসিন্স সান্স ফ্রন্টিয়ার্স,hospital,23.7162141,90.3677164,private,False
+OSM-N3532321328,dhaka_south,,clinic,23.7014242,90.4258136,private,False
+OSM-N3532369416,dhaka_south,,clinic,23.7027782,90.4238899,private,False
+OSM-N3559086357,dhaka_south,জেনারেল মেডিক্যাল হসপিটাল,hospital,23.7383957,90.3877204,private,False
+OSM-N3671354272,dhaka_south,Meherun Homeo Pharmacy,hospital,23.7370732,90.3866517,private,False
+OSM-N3712960338,dhaka_south,,hospital,23.7451485,90.3992966,private,False
+OSM-N3731446676,dhaka_south,আল-বারাকাহ জেনারেল হাসপাতাল,hospital,23.7410273,90.4186838,private,False
+OSM-N3732776471,dhaka_south,প্রাইম ব্যাংক চক্ষু হাসপাতাল,hospital,23.7442514,90.3723242,private,False
+OSM-N3732862292,dhaka_south,Eden Multicare Hospital,hospital,23.74719,90.3704394,private,False
+OSM-N3734280310,dhaka_south,University Dental College and Hospital,hospital,23.7477633,90.4091274,private,False
+OSM-N3734289774,dhaka_south,,hospital,23.737429,90.4285859,private,False
+OSM-N3738885640,dhaka_south,ডাঃ সাখাওয়াত হোসেন,doctors,23.7489879,90.4268842,private,False
+OSM-N3741032771,dhaka_south,"Bangladesh Humiopathik Porishod, Dhaka Jila",hospital,23.711037,90.4242969,private,True
+OSM-N3744956568,dhaka_south,Aroggo niketon homio center,hospital,23.7035507,90.4247766,private,False
+OSM-N3744967700,dhaka_south,Delta Dygonestic & Health Service,hospital,23.7024645,90.4194307,private,False
+OSM-N3744969610,dhaka_south,Bangladesh Physiotherapy Center,clinic,23.7023843,90.4194612,private,False
+OSM-N3745279587,dhaka_south,Nagar Shastho Kendro,clinic,23.7014311,90.4286416,private,False
+OSM-N3797620952,dhaka_south,ইসলামী ব্যাংক কেন্দ্রীয় হাসপাতাল,hospital,23.7375744,90.4098236,private,False
+OSM-N3797662116,dhaka_south,বারডেম জেনারেল হাসপাতাল ২,hospital,23.7317089,90.4061085,private,False
+OSM-N4357401918,dhaka_south,,hospital,23.7552277,90.3800946,private,False
+OSM-N4361747694,dhaka_south,Modern Physiotherapy,hospital,23.7394982,90.3814159,private,False
+OSM-N4361797738,dhaka_south,Anowara Medical Services,clinic,23.7387354,90.3802682,private,False
+OSM-N4362992806,dhaka_south,Motojogot Center,doctors,23.7414725,90.383012,private,True
+OSM-N4363050365,dhaka_south,Advanced Laser Cosmetic and Skin Care Center,clinic,23.7414038,90.3830215,private,False
+OSM-N4364200985,dhaka_south,Medona Dental Clinic,clinic,23.7357309,90.3843013,private,False
+OSM-N4365984245,dhaka_south,,doctors,23.7505684,90.3681074,private,False
+OSM-N4381071794,dhaka_south,,hospital,23.7482183,90.4123789,private,False
+OSM-N4381094290,dhaka_south,,hospital,23.7481756,90.4123777,private,True
+OSM-N4381975631,dhaka_south,Family Dentist,hospital,23.743883,90.4160348,private,False
+OSM-N4388781962,dhaka_south,Nibedita General Hospital,hospital,23.7179419,90.4159896,public,False
+OSM-N4388841143,dhaka_south,বার্ডেম হাসপাতাল,hospital,23.7160002,90.4163756,private,False
+OSM-N4388870973,dhaka_south,Health Care,hospital,23.7194239,90.4165136,private,True
+OSM-N4389406404,dhaka_south,ইসলামি ব্যাংক হাসপাতাল ভবন ৫,hospital,23.7396681,90.4205869,private,True
+OSM-N4389421503,dhaka_south,প্যান প্যাসিফিক হাসপাতাল,hospital,23.7380452,90.4222603,private,False
+OSM-N4430828491,dhaka_south,,hospital,23.7474961,90.4010657,private,False
+OSM-N4436717701,dhaka_south,,clinic,23.7358126,90.4173008,private,False
+OSM-N4508575874,dhaka_south,Marie Stopes Clinic,clinic,23.7196262,90.376599,private,True
+OSM-N4509927854,dhaka_south,কুড়ারঘাট ৩২ শয্যা বিশিষ্ট হাসপাতাল,hospital,23.7177407,90.3770353,private,True
+OSM-N4518419989,dhaka_south,Anwar Khan Modern Medical College Hospital,hospital,23.745296,90.3819718,public,False
+OSM-N4518976289,dhaka_south,,clinic,23.7463756,90.385869,private,False
+OSM-N4527964655,dhaka_south,Asgar Ali Hospital,hospital,23.7078377,90.4236155,private,True
+OSM-N4533184589,dhaka_south,Green Life College,hospital,23.7461412,90.3854888,private,False
+OSM-N4555930590,dhaka_south,কবিরাজ ঘর,doctors,23.7463818,90.4323265,private,False
+OSM-N4561237386,dhaka_south,Green Life Medical College,hospital,23.7465544,90.3857644,public,True
+OSM-N4678674890,dhaka_south,,hospital,23.7523137,90.381317,private,False
+OSM-N4718786289,dhaka_south,,doctors,23.7503399,90.3695908,private,True
+OSM-N4839320530,dhaka_south,দীন মোহাম্মদ চক্ষু হাসপাতাল ও গবেষনা কেন্দ্র,hospital,23.7554384,90.3761021,private,False
+OSM-N4860602222,dhaka_south,,clinic,23.7498227,90.4203055,private,True
+OSM-N5209803187,dhaka_south,Ibn Sina Hospital (head office),hospital,23.7452371,90.3723768,private,False
+OSM-N5209803627,dhaka_south,,hospital,23.7463591,90.3722829,private,False
+OSM-N5298993124,dhaka_south,,hospital,23.7403579,90.3949575,private,False
+OSM-N5298993125,dhaka_south,,hospital,23.7403354,90.3949066,private,False
+OSM-N5298993126,dhaka_south,,hospital,23.7403639,90.395134,private,False
+OSM-N5299015622,dhaka_south,,hospital,23.7403507,90.3950205,private,False
+OSM-N5356283521,dhaka_south,A Mohammodia Medical Center,clinic,23.7337176,90.4160932,private,False
+OSM-N5636427978,dhaka_south,Sristy Madokasokti Punorbason Kendra,hospital,23.7115782,90.449399,private,False
+OSM-N6053977478,dhaka_south,Maula Buksh Sardar Datobbo Chokkhu Hospital,hospital,23.7034277,90.4152938,private,True
+OSM-N6517470807,dhaka_south,প্যান প্যাসিফিক হাসপাতাল,hospital,23.7382135,90.4220443,private,False
+OSM-N6517499159,dhaka_south,Railway General Hospital,hospital,23.736401,90.4235877,public,False
+OSM-N6661642890,dhaka_south,সেন্ট্রাল বাসাবো জেনারেল হাসপাতাল,hospital,23.7408209,90.4345623,private,False
+OSM-N6771369985,dhaka_south,,hospital,23.7446128,90.3710736,private,False
+OSM-N6771640277,dhaka_south,Bangladesh Eye Care Hospital,hospital,23.7389629,90.3744734,private,True
+OSM-N6796983601,dhaka_south,হিকমাহ চক্ষু হাসপাতাল,hospital,23.7487361,90.4223596,private,False
+OSM-N6906320136,dhaka_south,,hospital,23.7177972,90.4160213,private,False
+OSM-N6968431018,dhaka_south,IBN SINA HOSPITAL,hospital,23.7515285,90.3689752,private,False
+OSM-N6968431040,dhaka_south,Bangladesh ENT Hospital,hospital,23.7554874,90.3759965,private,False
+OSM-N6968431041,dhaka_south,Farabi General Hospital,clinic,23.7543571,90.3751354,public,False
+OSM-N6968431043,dhaka_south,Dental Solution,clinic,23.753098,90.3747474,private,False
+OSM-N7433554576,dhaka_south,Suborna Phermacy,hospital,23.7197592,90.4158603,private,False
+OSM-N7461158299,dhaka_south,Surjer Hashi Clinic,clinic,23.7075573,90.4223667,private,False
+OSM-N7539436885,dhaka_south,,hospital,23.7023917,90.4191119,private,True
+OSM-N7787635920,dhaka_south,দেশবাংলা হসপিটাল অ্যান্ড ডায়াগনোষ্টিক সেন্টার,hospital,23.7025742,90.4488605,private,False
+OSM-N8508787317,dhaka_south,,hospital,23.7103834,90.4247477,private,False
+OSM-N8860305337,dhaka_south,Farazy Hospital Ltd,hospital,23.7625549,90.4362531,private,False
+OSM-N9526532873,dhaka_south,Homio Chikitsalay,doctors,23.7081735,90.4176705,private,False
+OSM-N9526565755,dhaka_south,Dr. Edward Pallab Rozario,doctors,23.7069739,90.4179234,private,False
+OSM-N9528121566,dhaka_south,Al Maha Diagnostic Center & Medical Center,clinic,23.7336486,90.4156462,private,False
+OSM-N9528144386,dhaka_south,Best Diagnostic & Medical Center,clinic,23.7339946,90.4158501,private,True
+OSM-N9528956536,dhaka_south,Desh Diagnostic & Medical Centre,clinic,23.7334441,90.4154924,private,True
+OSM-N9528988918,dhaka_south,The Ideal Diagnostic & Medical,clinic,23.7340986,90.4158859,private,False
+OSM-N9528996422,dhaka_south,Bangladesh Diagnostic & Medical Centre,clinic,23.7325875,90.412971,private,False
+OSM-N9528997127,dhaka_south,Medi Care Diagnostic & Consultations Centre,clinic,23.7320559,90.4142554,private,False
+OSM-N9528998878,dhaka_south,Modern Diagnostic Centre Ltd,clinic,23.7324822,90.4150876,private,False
+OSM-N9528999625,dhaka_south,Euro Asia Diagnostic & Medical Centre,clinic,23.7323036,90.415065,private,False
+OSM-N9529535162,dhaka_south,Medicus Diagnostic & Medical Centre;Rahat Trade International,clinic,23.7348539,90.4171429,private,False
+OSM-N9529540775,dhaka_south,Asia Diagnostic & Medical Centre,clinic,23.7347592,90.4174311,private,True
+OSM-N9529695302,dhaka_south,Ras Health Care,clinic,23.7315753,90.4207383,private,False
+OSM-N9530788909,dhaka_south,,doctors,23.7336156,90.3839247,private,False
+OSM-N9576982058,dhaka_south,Old City Hearing Centre,doctors,23.7129946,90.4117257,private,False
+OSM-N9580169352,dhaka_south,Oboshorprapto Govt. Employees Hospital,hospital,23.7415663,90.3733623,public,False
+OSM-N9694573164,dhaka_south,Nogor Matresodon,clinic,23.7460554,90.4275864,private,False
+OSM-N9807712324,dhaka_south,Famous Specialized Hospital,hospital,23.7620245,90.4434471,private,False
+OSM-N9807891113,dhaka_south,Green View Clinic,clinic,23.7445424,90.3850047,private,False
+OSM-N9807913077,dhaka_south,B K Diagnostic,clinic,23.7477295,90.3858508,private,False
+OSM-N9807922690,dhaka_south,Dr. Shariful Alam,doctors,23.7431413,90.3844182,private,False
+OSM-N9807925200,dhaka_south,Thyroid Centre,clinic,23.7431621,90.3844252,private,False
+OSM-N9807941008,dhaka_south,Dream Imagine Center,laboratory,23.7454265,90.3850469,private,False
+OSM-N9807941366,dhaka_south,DG Lab,clinic,23.7476963,90.3858477,private,False
+OSM-N9807941372,dhaka_south,Dhanmondi Clinic,clinic,23.7486616,90.3864982,private,True
+OSM-N9807949855,dhaka_south,Dr. Md. Abu Hanif,doctors,23.7431544,90.384419,private,False
+OSM-N9807958176,dhaka_south,New Mukta Clinic,clinic,23.7432843,90.3844725,private,False
+OSM-N9807963937,dhaka_south,Comfort Doctors Chamber,doctors,23.749339,90.3864475,private,False
+OSM-N9808273615,dhaka_south,Advance Hospital Ltd.,hospital,23.7625463,90.436634,private,False
+OSM-N9811264415,dhaka_south,Bangladesh Eye Hospital,hospital,23.744582,90.4139698,private,False
+OSM-N9811265398,dhaka_south,Proshanti Hospital Limited,hospital,23.7436032,90.4153411,private,True
+OSM-N9811606429,dhaka_south,Unihealth Specialised Hospital,hospital,23.7503398,90.3870929,private,False
+OSM-N9838027497,dhaka_south,,hospital,23.7491439,90.4364975,private,False
+OSM-N11036812995,dhaka_south,Millennium Specialized Hospital Ltd,hospital,23.7025307,90.4175198,private,False
+OSM-N11067361245,dhaka_south,Vision Eye Hospital,hospital,23.7471253,90.385587,private,False
+OSM-N11097917006,dhaka_south,,hospital,23.7409807,90.4785129,private,False
+OSM-N11117416963,dhaka_south,Aichi Hospital,hospital,23.7410044,90.4784944,private,True
+OSM-N11204043265,dhaka_south,General Medical Hospital,hospital,23.7385617,90.3880144,private,False
+OSM-N11224272811,dhaka_south,Dr A G Khan,doctors,23.7373275,90.3868667,private,False
+OSM-N11282273768,dhaka_south,Vet-RX,hospital,23.7381223,90.3908269,private,False
+OSM-N11443840000,dhaka_south,A G Homeo Clinic,clinic,23.7384595,90.3910146,private,False
+OSM-N11716225063,dhaka_south,"Asia Digital Eye Hospital, South Jatrabari, West Side of Dholaipar Flyover Toll Plaza, Dhaka",hospital,23.7038555,90.4348529,private,False
+OSM-N11716250560,dhaka_south,"Al Bayt Hospital, Hospital, Dhaka - Mawa Hwy, Dhaka",hospital,23.7053274,90.4345381,private,False
+OSM-N11716297664,dhaka_south,"Medi Bangla General Hospital, Hospital, New Road, Dhaka",hospital,23.7056676,90.4323285,public,False
+OSM-N11722235514,dhaka_south,"Al-Hakim eye hospital and Phaco Center, Hospital, Haque Plaza, Dhaka",hospital,23.7070106,90.4345125,private,False
+OSM-N11726749096,dhaka_south,"Al Baraka Diagnostic Complex ltd, Hospital, Rahman Plaza, Shahid Faruk Sarak, Jatrabari, Dhaka",hospital,23.7098186,90.4331553,private,False
+OSM-N11726754389,dhaka_south,"Best One Hijama Center, Hospital, Samiullah Plaza, Sahid Faruq Sarak, Dhaka",hospital,23.710031,90.4332148,private,False
+OSM-N11730079486,dhaka_south,"Genome Hospital, Jurain Railgate, Haji Khorshed Ali Sarkar Road., Dhaka",hospital,23.6936732,90.4353274,private,False
+OSM-N11736860170,dhaka_south,Nagar Shashtho Kendro,clinic,23.7446374,90.4339015,private,False
+OSM-N11738254390,dhaka_south,Kimiya Homio Hall,clinic,23.7407675,90.4349223,private,False
+OSM-N11738254396,dhaka_south,Anima Homio Hall,clinic,23.7387355,90.4357232,private,False
+OSM-N11738449995,dhaka_south,Soiyod Homio Hall,clinic,23.7483677,90.4319433,private,False
+OSM-N11738450697,dhaka_south,M Pharma,clinic,23.7482121,90.4323568,private,False
+OSM-N11738450706,dhaka_south,Mita Homie Clinic,clinic,23.7483087,90.4316328,private,False
+OSM-N11738473233,dhaka_south,Barakah Homio Clinic,clinic,23.7482266,90.4333967,private,False
+OSM-N11739197702,dhaka_south,Shurjer Hashi Clinic,clinic,23.7403624,90.4323321,private,False
+OSM-N11739205620,dhaka_south,New Anamika Hospital And Diagnostic Centre,hospital,23.740338,90.4339855,private,False
+OSM-N11739206589,dhaka_south,Modern Herbal,clinic,23.7402015,90.4330039,private,False
+OSM-N11739206591,dhaka_south,Dipto Medicare,clinic,23.7402086,90.4329296,private,False
+OSM-N11740567176,dhaka_south,Safa Marwa Hospital Jatrabari,hospital,23.710802,90.4338354,private,False
+OSM-N11749914986,dhaka_south,"Meghna General Hospital, General hospital, Islampur Rd, Dhaka",hospital,23.7113791,90.4038418,public,True
+OSM-N11754803744,dhaka_south,Meghna Diagnostic Center,clinic,23.7505983,90.4248889,private,False
+OSM-N11760426124,dhaka_south,"Mousumi Akter Ruby, Doctor, Bania nagar Rd, Dhaka",doctors,23.7086966,90.4195047,private,False
+OSM-N11760464566,dhaka_south,"Asgar Ali Hospital , Dhaka",hospital,23.7085836,90.4229145,private,False
+OSM-N11765658450,dhaka_south,"Sir Salimullah Medical College Mitford Hospital, Government hospital, Mitford Rd, Dhaka",hospital,23.7112172,90.4013161,public,False
+OSM-N11765665645,dhaka_south,"Mitford Hospital Kheya Ghat, Mitford Rd, Dhaka",hospital,23.7100338,90.4016154,private,False
+OSM-N11765666261,dhaka_south,"Dhaka Mohanagar General Hospital, Babubazar Bridge, Dhaka",hospital,23.7140759,90.4051397,public,False
+OSM-N11775055028,dhaka_south,"LabAid Limited (Diagnostic), Hospital, Doyagonj New Rd, Dhaka",hospital,23.7103861,90.4245387,private,False
+OSM-N11775070385,dhaka_south,"PROFESSOR DR T.ISLAM SHAMIM EYE HOSPITAL, New Road, Dhaka",hospital,23.7100555,90.4257408,private,False
+OSM-N11801270751,dhaka_south,"Ahmed Specialized Hospital, Mazed Sardar Road, Nimtoli Ln, Dhaka",hospital,23.72368,90.4009727,private,False
+OSM-N11801300141,dhaka_south,"Royal Care & Surgical Hospital, Hussaini Dalan Rd, Dhaka",hospital,23.723547,90.3998041,private,False
+OSM-N11801306198,dhaka_south,"National Veterinary Hospital, Bangabazar Chakkar, Dhaka",hospital,23.722726,90.4052781,private,True
+OSM-N11801317395,dhaka_south,"Chowdhury General Hospital, Nazimuddin Rd, Dhaka",hospital,23.7232825,90.4003721,public,False
+OSM-N11818520411,dhaka_south,Azimpur Maternity Hospital,hospital,23.7246436,90.387829,private,True
+OSM-N11821795271,dhaka_south,"Burn & Plastic Surgery Unit, Hospital, Secretariate Road, Dhaka Medical College Hospital, Dhaka",hospital,23.7246554,90.3994902,public,False
+OSM-N11821823342,dhaka_south,"Dhaka Medical College Hospital, Government hospital, Secretariat Rd, Dhaka",hospital,23.7260307,90.3976561,public,False
+OSM-N11824640904,dhaka_south,"Popular Medical College, Road No. 2, Dhaka",hospital,23.7385647,90.3797506,public,False
+OSM-N11824655924,dhaka_south,Sandhani Eye Hospital,hospital,23.7345564,90.3864571,private,False
+OSM-N11828173441,dhaka_south,"Module General Hospital, Poribagh Rd Number 2, Dhaka",hospital,23.741501,90.3931104,public,False
+OSM-N11828175038,dhaka_south,"PG Hospital Dhaka, Bus Stop, Shahbagh Rd, Dhaka",hospital,23.739628,90.3958608,private,False
+OSM-N11828200183,dhaka_south,"BSMMU Outdoor 1 (Medicine), Hospital, BSMMU, Shahbagh Rd, Dhaka",hospital,23.7387404,90.3938152,public,False
+OSM-N11828230399,dhaka_south,"Bangladesh Endocrine Society (BES), Doctor, Sonargaon Road, Dhaka",doctors,23.7406157,90.3912661,private,False
+OSM-N11834658965,dhaka_south,"Unico Hospitals PLC, Green Rd, Dhaka",hospital,23.7442875,90.3849571,private,False
+OSM-N11834684953,dhaka_south,"Padma General Hospital, Sonargaon Road, Dhaka",hospital,23.7472254,90.3924748,public,False
+OSM-N11834701214,dhaka_south,"SIBL Foundation Hospital, Fattah Plaza, Panthapath, Dhaka",hospital,23.7506802,90.3872005,private,False
+OSM-N11834703012,dhaka_south,"Platinum Hospital Limited, Panthapath, Dhaka",hospital,23.7503909,90.3887485,private,False
+OSM-N11834727902,dhaka_south,"Mukul Dental Clinic, Hospital, Green Square Road, Dhaka",hospital,23.7425856,90.3844798,private,False
+OSM-N11834742028,dhaka_south,"Green Life Medical College Hospital, Bir Uttam Shafiullah Sarak, Green Rd, Dhaka",hospital,23.7465086,90.3858871,public,False
+OSM-N11834749924,dhaka_south,"Reliance General & Renal Hospital, Corner, Green Rd, Dhaka",hospital,23.7458217,90.3863444,private,False
+OSM-N11834760356,dhaka_south,"Labid hospital Dhanmondi, Hospital, Green Square Road, Dhaka",hospital,23.7421348,90.3846381,private,False
+OSM-N11876057705,dhaka_south,Oro Dental Clinic,clinic,23.7470635,90.4283867,private,False
+OSM-N11876057707,dhaka_south,Choudhury Dental And Implant Centre -2,clinic,23.7471849,90.4282871,private,False
+OSM-N11876057717,dhaka_south,Tilpapara Dental Care Point,clinic,23.747511,90.4286859,private,False
+OSM-N11876057719,dhaka_south,Physiotherapy Centre,clinic,23.7475066,90.4287786,private,False
+OSM-N11876057720,dhaka_south,Rasel Homio Hall,clinic,23.7469309,90.4282572,private,False
+OSM-N11876057737,dhaka_south,Dr. Sanaullah Dental,clinic,23.7476095,90.4300324,private,False
+OSM-N11876057747,dhaka_south,Sathi Pharmacy And Physiotherapy Centre,clinic,23.7472162,90.4303501,private,False
+OSM-N11876057750,dhaka_south,Puraton Haar Vanga Dokan-1,clinic,23.7477007,90.4301798,private,False
+OSM-N11876057756,dhaka_south,Puraton Haar Vanga Chikotshaloy,clinic,23.7476226,90.4300935,private,False
+OSM-N11878545353,dhaka_south,Shahriar Homio Hall,clinic,23.748425,90.433225,private,False
+OSM-N11878545361,dhaka_south,Laiba Dental Care,clinic,23.7491797,90.4329355,private,False
+OSM-N11878568275,dhaka_south,Rahmat Dental Care,clinic,23.7502255,90.432597,private,False
+OSM-N11878568285,dhaka_south,Shimanto Clinic,clinic,23.7513633,90.4324253,private,False
+OSM-N11878568297,dhaka_south,Jononi Dental Care,clinic,23.7517823,90.4323439,private,False
+OSM-N11878628169,dhaka_south,Apical Dental Surgery,clinic,23.7451886,90.4275626,private,True
+OSM-N11878628181,dhaka_south,Belvue Hospital,hospital,23.7449849,90.4266178,private,False
+OSM-N11878628182,dhaka_south,Monowara Hospital,hospital,23.7449622,90.426609,private,True
+OSM-N11885477019,dhaka_south,Jorpykur Oral And Dental Health Centre,clinic,23.7463273,90.426812,private,False
+OSM-N11885477022,dhaka_south,Royal Aid Hospital Ltd,hospital,23.7470314,90.4269107,private,False
+OSM-N11885477026,dhaka_south,Khilgaon Specialized Oral Dental And Implant Centre,clinic,23.7476953,90.426731,private,False
+OSM-N11915038617,dhaka_south,Jamuna Diagnostic Centre,clinic,23.7479125,90.4270166,private,True
+OSM-N11915100484,dhaka_south,Anamika Dental,clinic,23.7482481,90.4266781,private,False
+OSM-N11928192988,dhaka_south,"Apollo Hospital Information Center, Health consultant",hospital,23.7522205,90.38069,private,True
+OSM-N11940219673,dhaka_south,Care Diagnostics Centre,diagnostic (name match only),23.7517049,90.4224243,private,True
+OSM-N11951688104,dhaka_south,Holy Family Red Crescent Medical College Hospital,hospital,23.7467689,90.4031952,public,False
+OSM-N11953711611,dhaka_south,Shahbagh P.G. Hospital,hospital,23.738005,90.3970227,private,False
+OSM-N12002693645,dhaka_south,"Haji Shakhawat Anwara Eye Hospital, Private hospita",hospital,23.7364386,90.4086131,private,False
+OSM-N12002696339,dhaka_south,"SKN Health services, Hospital",hospital,23.7374781,90.4075688,private,False
+OSM-N12009447140,dhaka_south,Bangladesh ENT Hospital,hospital,23.7555416,90.3762006,private,False
+OSM-N12012260642,dhaka_south,"Neuro ICU, IBN SINA HOSPITAL",hospital,23.7516289,90.3683414,private,False
+OSM-N12012276822,dhaka_south,Bangladesh Medical College Hospital,hospital,23.7504102,90.3698921,public,False
+OSM-N12014800180,dhaka_south,Rainbow Heart Limited,hospital,23.7500283,90.3686964,private,False
+OSM-N12031141752,dhaka_south,"T&T Colony Clinic, Government hospital",hospital,23.7348891,90.4191969,public,False
+OSM-N12033287068,dhaka_south,Ad-Din Medical College Hospital ~ MaghBazar,hospital,23.7484001,90.4055951,public,False
+OSM-N12033292250,dhaka_south,"Malibag Dental Clinic, Hospital",hospital,23.7437936,90.41362,private,False
+OSM-N12033297988,dhaka_south,Ad-din Hospital,hospital,23.7488457,90.4052352,private,True
+OSM-N12033301617,dhaka_south,Aurora Specialized Hospital Ltd.,hospital,23.7393207,90.4105067,private,False
+OSM-N12039836012,dhaka_south,BNK Hospital Limited,hospital,23.7435196,90.4160757,private,False
+OSM-N12039837605,dhaka_south,"The Barakah General Hospital Limited,",hospital,23.740831,90.4192603,public,False
+OSM-N12039846875,dhaka_south,"Surya Hasi Vaccination Centre, Hospital",hospital,23.7467384,90.4097431,private,False
+OSM-N12041458864,dhaka_south,"Pan Pacific Hospital,Training & Research Institute Ltd",hospital,23.7384426,90.4220057,private,True
+OSM-N12043411274,dhaka_south,Bangladesh Bank Medical Center,clinic,23.7265294,90.4230504,private,False
+OSM-N12045840463,dhaka_south,"Urban Health Center, Hospital",hospital,23.7485728,90.4179434,private,False
+OSM-N12045849168,dhaka_south,"Naureen Medical Hall, Hospital",hospital,23.7488834,90.4179961,private,False
+OSM-N12045964910,dhaka_south,Khidmah Eye Hospital,hospital,23.7490817,90.4209318,private,True
+OSM-N12055114747,dhaka_south,Apollo Hospitals Information Centre,hospital,23.7398914,90.4276081,private,False
+OSM-N12055114749,dhaka_south,"Atish diponkor sarak, Hospital",hospital,23.737426,90.4288235,private,False
+OSM-N12055149772,dhaka_south,"Friends Care Hospital Ltd, Hospital",hospital,23.7306096,90.4287923,private,False
+OSM-N12055156667,dhaka_south,"Rowshan Ara Hospital, Hospital",hospital,23.729248,90.4305424,private,False
+OSM-N12056943177,dhaka_south,স্কয়ার হাসপাতাল,hospital,23.7530278,90.3817096,private,False
+OSM-N12056985340,dhaka_south,Mugda Medical College & Hospital,hospital,23.7324753,90.4300268,public,True
+OSM-N12057038789,dhaka_south,"ICDDRB, Kamalapur Field office",hospital,23.7155492,90.4314844,private,False
+OSM-N12057076841,dhaka_south,Al -Falah Genarel Hospital & Diagnostic Center,hospital,23.7219421,90.4289498,private,False
+OSM-N12057077123,dhaka_south,Monowara Orthopedic and General Hospital,hospital,23.7198337,90.428892,public,True
+OSM-N12057091932,dhaka_south,Al-Karim General Hospital limited,hospital,23.7131855,90.4306206,public,True
+OSM-N12438469002,dhaka_south,Salman Hospital and Diagnosis center,hospital,23.7043455,90.4462573,private,False
+OSM-N12666787705,dhaka_south,Dr. Lina's Skin & Aesthetics,doctors,23.7485932,90.3697246,private,False
+OSM-N12925755865,dhaka_south,Asgar Ali Hospital Emergency Department,hospital,23.7075503,90.4237621,private,False
+OSM-N13005939040,dhaka_south,Ad-din Barrister Rafiq-ul-haque Hospital,hospital,23.6951311,90.4327361,private,False
+OSM-N13006805480,dhaka_south,"Ad-din Berrister Rafiq-ul- Haque hospital,Jurain",hospital,23.6948662,90.4328301,private,True
+OSM-N13720464602,dhaka_south,Medicine and Dental OPD PG Hospital,hospital,23.738687,90.3936411,private,False
+OSM-N13720465401,dhaka_south,BMU Surgery OPD,hospital,23.7386957,90.3941414,private,False
+OSM-N13743283919,dhaka_south,"icddr,b diagnostic laboratories at Motijheel",clinic,23.7214115,90.4214759,private,False
+OSM-N13875153001,dhaka_south,"D Block, BMU",hospital,23.7391725,90.394678,private,False
+OSM-N13875345301,dhaka_south,A Block,hospital,23.7383415,90.3949413,private,True
+OSM-N14109866201,dhaka_south,Labaid Cancer Hospital,hospital,23.7456512,90.3853461,private,False
+OSM-N14138630769,dhaka_south,Dhaka Fertility Center,clinic,23.7521649,90.3850232,private,True
+OSM-N14162005001,dhaka_south,IBN SINA TRUST (supply chain management),hospital,23.7457587,90.3726937,private,True
+OSM-N14219792419,dhaka_south,,hospital,23.7215395,90.4244889,private,True
+OSM-N14231725903,dhaka_south,,clinic,23.742882,90.439137,private,False
+OSM-N14231726601,dhaka_south,,clinic,23.741376,90.435984,private,False
+OSM-N14245880957,dhaka_south,Nitor Hospital,clinic,23.7388202,90.375504,private,False
+OSM-N14246337224,dhaka_south,Liver Gastric Colorectal Specialized Hospital,hospital,23.7420536,90.3737812,private,True
+OSM-N14246337225,dhaka_south,Professor Dr. Md. Shahidur Rahman,doctors,23.742026,90.3738108,private,False
+OSM-N14247677134,dhaka_south,Women and Children's General Hospital,hospital,23.7456777,90.3721014,public,False
+OSM-N14247677161,dhaka_south,Justice Amin Ahmed Charity Clinic,clinic,23.7461693,90.3716901,private,False
+OSM-N14247677172,dhaka_south,IBN Sina Cancer Hospital,doctors,23.7462383,90.371076,private,False
+OSM-N14247677173,dhaka_south,Paediatric Pulmonologist - Dr. MS Khaled,doctors,23.7462727,90.3710519,private,False
+OSM-N14252416709,dhaka_south,Cancer Services and Research Center,doctors,23.7483458,90.3697048,private,False
+OSM-N14252772900,dhaka_south,Apollo Clinic,clinic,23.7493689,90.3690051,private,False
+OSM-N14252785301,dhaka_south,Dr Tamjeed Alam,doctors,23.7492424,90.3690985,private,False
+OSM-N14252785320,dhaka_south,Sikder Medical Hall,hospital,23.7504866,90.3682297,private,False
+OSM-N14252785325,dhaka_south,Dhaka Cancer and General Hospital,doctors,23.7508824,90.3684937,public,False
+OSM-N14252785346,dhaka_south,IBN Sina (Building 6),hospital,23.7516843,90.3678435,private,True
+OSM-N14252785351,dhaka_south,Akij Insaf Diagnostic and Consultation Center,hospital,23.7516043,90.3674196,private,False
+OSM-N14277555723,dhaka_south,Laster Medical Center,hospital,23.7381135,90.3770279,private,False
+OSM-W96797015,dhaka_south,BUET Health Complex,clinic,23.7279236,90.3924224,private,True
+OSM-W103973022,dhaka_south,Arafat General Hospital,hospital,23.7243302,90.3990943,public,False
+OSM-W234110229,dhaka_south,Diabetic Hospital,hospital,23.7219685,90.3990337,private,False
+OSM-W243376192,dhaka_south,Al arafat hospital,hospital,23.7121336,90.4013184,private,False
+OSM-W243376212,dhaka_south,Eastern diagnostic centre,diagnostic (name match only),23.7119798,90.402085,private,False
+OSM-W262506884,dhaka_south,Northern International Medical College & Hospital,hospital,23.7441625,90.3720419,public,False
+OSM-W262511010,dhaka_south,Japan Bangladesh Friendship Hospital,hospital,23.7395255,90.3750497,private,False
+OSM-W262513599,dhaka_south,IBN Sina Diagonistic and Imaging Centre,hospital,23.745292,90.3723976,private,False
+OSM-W262527470,dhaka_south,Medinova Medical Services,hospital,23.7415328,90.3749526,private,False
+OSM-W263802748,dhaka_south,স্কয়ার হাসপাতাল,hospital,23.7530224,90.381634,private,False
+OSM-W296578259,dhaka_south,Padma General Hospital,hospital,23.7473204,90.3924979,public,False
+OSM-W296797390,dhaka_south,PG Outdoor,hospital,23.7405962,90.3952877,private,False
+OSM-W297302859,dhaka_south,PG Nursing Department,hospital,23.7424124,90.3960807,private,True
+OSM-W299229532,dhaka_south,Comfort Hospital;Comfort Diagnostic Center,hospital,23.7492008,90.3862299,private,False
+OSM-W299284344,dhaka_south,Harun Eye Foundation Hospital,hospital,23.7431596,90.3827168,private,False
+OSM-W321032560,dhaka_south,,clinic,23.7385889,90.3641817,private,False
+OSM-W323098339,dhaka_south,Northern Medical College & Hospital,hospital,23.7446962,90.3711552,public,False
+OSM-W323785711,dhaka_south,Md Khayrul Islam,hospital,23.701091,90.4230668,private,False
+OSM-W326624837,dhaka_south,Marie Stopes,hospital,23.7434126,90.3701972,private,True
+OSM-W330163143,dhaka_south,Bibi morium health complex,clinic,23.7058148,90.422775,private,False
+OSM-W337739360,dhaka_south,Ibn Sina Diagnostic Center,laboratory,23.7212377,90.3889569,private,False
+OSM-W343362456,dhaka_south,,clinic,23.7009737,90.4240342,private,True
+OSM-W343539310,dhaka_south,Delta Digonestic & Healt Care Center,clinic,23.7023974,90.4195567,private,False
+OSM-W344865244,dhaka_south,সেন্ট্রাল হসপিটাল লিমিটেড,hospital,23.7432772,90.3842083,private,True
+OSM-W368246944,dhaka_south,Ali Asgar Hospital,hospital,23.7078294,90.4235653,private,False
+OSM-W438488906,dhaka_south,Dhanmondi Oro-Dental Surgery,clinic,23.7380544,90.3793888,private,False
+OSM-W438512213,dhaka_south,Popular Hospital & Diagnostic Center 2,diagnostic (name match only),23.7391496,90.3821689,private,False
+OSM-W438512214,dhaka_south,Popular Diagnostic Centre 1,diagnostic (name match only),23.7390158,90.3816595,private,False
+OSM-W438548318,dhaka_south,Labaid Specialized Hospital,hospital,23.741994,90.3830363,private,False
+OSM-W438552972,dhaka_south,ল্যাব এইড কার্ডিয়াক হাসপাতাল,hospital,23.7416347,90.3833294,private,False
+OSM-W438718938,dhaka_south,Laser Skin,clinic,23.7428927,90.3821534,private,False
+OSM-W438720623,dhaka_south,Gonosastho Pharisaical,clinic,23.7420813,90.3848346,private,False
+OSM-W440313767,dhaka_south,Farazy Hospital,hospital,23.7625456,90.4361686,private,False
+OSM-W478317268,dhaka_south,Maula Buksh Sardar Datobbo Chokkhu Haspatal,hospital,23.7035244,90.4153223,private,False
+OSM-W497127179,dhaka_south,BRAC,clinic,23.7190383,90.4814361,private,True
+OSM-W499441489,dhaka_south,মুগদা মেডিকেল কলেজ ও হাসপাতাল,hospital,23.7324439,90.4300418,private,False
+OSM-W506174604,dhaka_south,Ibn Sina Diagnostic Center,laboratory,23.721088,90.3888699,private,False
+OSM-W509772347,dhaka_south,Holy Family RedCrescent Medical College,hospital,23.7407288,90.3977044,public,True
+OSM-W608008830,dhaka_south,,doctors,23.7511322,90.420692,private,False
+OSM-W610898379,dhaka_south,Popular Diagnostic Center- Unit 1,diagnostic (name match only),23.7409723,90.412334,private,True
+OSM-W610898381,dhaka_south,Popular Diagnostic Centre- Unit 2,diagnostic (name match only),23.7407649,90.4125018,private,False
+OSM-W838150961,dhaka_south,Monowara Hospital,hospital,23.7432651,90.4077525,private,False
+OSM-W975973673,dhaka_south,বারডেম হাসপাতাল,hospital,23.7389567,90.3964373,private,False
+OSM-W999897547,dhaka_south,,doctors,23.7511454,90.4205267,private,False
+OSM-W999897548,dhaka_south,,doctors,23.7518492,90.4204265,private,False
+OSM-W999897549,dhaka_south,,doctors,23.7510451,90.4211921,private,False
+OSM-W999897550,dhaka_south,,doctors,23.751295,90.4216962,private,False
+OSM-W1049690948,dhaka_south,ঢাকা মেডিক্যাল কলেজ হাসপাতাল,hospital,23.7259071,90.3980448,private,False
+OSM-W1085151494,dhaka_south,"Islami Bank Hospital, Motijheel",hospital,23.7380003,90.4223522,private,False
+OSM-W1100986259,dhaka_south,মুগদা মেডিক্যাল কলেজ হাসপাতাল,hospital,23.7325132,90.4300518,private,False
+OSM-W1214509196,dhaka_south,,hospital,23.7465161,90.4027257,private,False
+OSM-W1234793154,dhaka_south,স্যার সলিমুল্লাহ মেডিকেল কলেজ মিটফোর্ড হাসপাতাল,hospital,23.7112264,90.4010994,private,False
+OSM-W1420940405,dhaka_south,বাসাবো সাস্থ্যসেবা কেন্দ্র - বাংলাদেশ ডায়াবেটিক সমিতি,clinic,23.7395081,90.430234,private,False
+OSM-W1465988777,dhaka_south,Yamagata-Dhaka Friendship Hospital,hospital,23.7614507,90.4441319,private,False
+OSM-W1478513844,dhaka_south,,hospital,23.7286717,90.3968538,private,False
+OSM-W1562019222,dhaka_south,Sazzad's Amazing Dental,hospital,23.7368703,90.410726,private,False
+OSM-W1568502560,dhaka_south,Popular Medical College,hospital,23.7386336,90.3797105,public,False
+OSM-N2332686514,gazipur,শহীদ তাজউদ্দীন আহমেদ মেডিকেল কলেজ হাসপাতাল,hospital,23.9925472,90.4248042,private,True
+OSM-N3104950858,gazipur,,clinic,23.8845564,90.4081926,private,False
+OSM-N5209557021,gazipur,"Apex Medical and Diagnostic Centre, Hospital,",hospital,23.9914821,90.3823208,private,True
+OSM-N5209683724,gazipur,ABC Eye Hospital এবিসি চক্ষু হাসপাতাল,hospital,24.0145573,90.3836296,private,False
+OSM-N5683686826,gazipur,,hospital,23.8935476,90.4030017,private,False
+OSM-N6317294590,gazipur,,doctors,23.9210973,90.4015351,private,False
+OSM-N12104079493,gazipur,"Sheba Susrusha Hospital, Seba Hospital",hospital,23.8934272,90.4032762,private,False
+OSM-N12104093358,gazipur,Shaheed Ahsan Ullah Master General Hospital,hospital,23.8934891,90.4021842,public,False
+OSM-N12104110385,gazipur,Tongi Gonosastho Hospital,hospital,23.8843545,90.3964802,private,False
+OSM-N12104117095,gazipur,Bhawal Homeo Clinic,clinic,23.9066282,90.3967355,private,False
+OSM-N12104129277,gazipur,Public Health Engineering (Laboratory),laboratory,23.8960117,90.4023027,private,False
+OSM-N12104164159,gazipur,"Health Care Digital Diagnostic Center, Hospital",hospital,23.9055352,90.3983491,private,False
+OSM-N12104192582,gazipur,Apollo Medicine And Dental Corner,hospital,23.9070321,90.3978971,private,False
+OSM-N12105975856,gazipur,"Dhaka Imperial Hospital, Hospital",hospital,23.9137236,90.3954195,private,True
+OSM-N12106031245,gazipur,"Al Ihsan Hospital, Hospital",hospital,23.9177531,90.3935811,private,False
+OSM-N12108117624,gazipur,"Family Medical And Diagnostic Center, Medical Center",laboratory,23.9189999,90.3931117,private,False
+OSM-N12110018211,gazipur,"Juvenile Development Center (Boy),Child care agency",doctors,23.9083628,90.3989294,private,False
+OSM-N12110092065,gazipur,"Asia General Hospital, Hospital",hospital,23.9106427,90.39798,public,False
+OSM-N12110125420,gazipur,"Tongi Central Hospital, Hospital",hospital,23.9135592,90.3960261,private,False
+OSM-N12112199670,gazipur,Tairunnessa Memorial Medical College And Hospital,hospital,23.930253,90.3889222,public,False
+OSM-N12118226040,gazipur,Sultan General Hospital,hospital,23.9431421,90.3839501,public,False
+OSM-N12118266315,gazipur,"Pacific General Hospital, Hospital",hospital,23.9349266,90.3863607,public,False
+OSM-N12119917636,gazipur,Moonmoon Hospital,hospital,23.963803,90.3790912,private,False
+OSM-N12119932190,gazipur,"BGMEA HEALTH CENTRE And SCHOOL, Hospital",hospital,23.9567269,90.3799726,private,False
+OSM-N12121749971,gazipur,"Saki Daigonostic Center, Hospital",hospital,23.9461059,90.3825217,private,False
+OSM-N12121796922,gazipur,"City Digital Diagnostic And Consultation Center, Hospital",hospital,23.9460545,90.3826164,private,False
+OSM-N12121823203,gazipur,"Rokeya General Hospital, Hospital",hospital,23.9560114,90.3813462,public,False
+OSM-N12124106772,gazipur,"Mother and Child General Hospital, Hospital",hospital,23.9659518,90.3802885,public,False
+OSM-N12127046609,gazipur,Hazrat Shahjalal (RA) Homeo Complex,hospital,23.9811578,90.3803519,private,False
+OSM-N12127205474,gazipur,"Gazipur Metropolitan Hospital And Diagnostic Centre, Hospital",hospital,23.9896554,90.3791837,private,False
+OSM-N12127231702,gazipur,"Medicare Medical Services, Hospital",hospital,23.9925302,90.3816038,private,False
+OSM-N12135508516,gazipur,"Fachi Medical Hall, Hospital",hospital,24.002589,90.3826555,private,False
+OSM-N12139541360,gazipur,"Health care hospital, Hospital",hospital,24.0268515,90.3846539,private,False
+OSM-N12139578941,gazipur,"Ma o Shishu Hospital And Diagnostic Center, Hospital",hospital,24.026877,90.3840444,private,True
+OSM-N12141885361,gazipur,"Galaxy Hospital (pvt) Ltd. Monipur, Hospital",hospital,24.0096187,90.385751,private,False
+OSM-N12143799229,gazipur,"ALAM Homoeo Hall, Doctor",doctors,24.0278256,90.3859734,private,False
+OSM-N12314092958,gazipur,"Sreepur Popular Hospital, Hospital",hospital,23.9626862,90.2688833,private,False
+OSM-N12314157394,gazipur,"Hazi Romzan Molla Medical Center, Hospital",hospital,23.9930741,90.2558476,private,False
+OSM-N12328218327,gazipur,"Hi-Tech Surgicare Hospital And Piles Center, Hospital",hospital,23.9684289,90.2671749,private,False
+OSM-N12328302008,gazipur,"Lab One Hospital, Hospital",hospital,23.969119,90.2668503,private,False
+OSM-N12328531241,gazipur,"New Super Diagnostic Centre, Hospital",hospital,23.9964649,90.2561046,private,False
+OSM-N12330714963,gazipur,City Medical College And Hospital,hospital,23.9894943,90.377135,public,False
+OSM-N12330731048,gazipur,"Seba Hospital, Hospital",hospital,23.9898827,90.3783473,private,False
+OSM-N12330743649,gazipur,City Medical College And Hospital,hospital,23.9890642,90.3682463,public,True
+OSM-N12336985716,gazipur,"Kodda Primary Health Center, Government hospital",hospital,23.9942299,90.3505306,public,True
+OSM-N12339127248,gazipur,"Konabari Popular Hospital, Hospital",hospital,24.0115934,90.319468,private,False
+OSM-N12339135904,gazipur,"Rujan Eye Hospital, Hospital",hospital,24.0107509,90.323555,private,False
+OSM-N12339165072,gazipur,"Central Hospital, Hospital",hospital,24.011405,90.3187425,private,False
+OSM-N12347856800,gazipur,"Angle International, Hospital",hospital,24.0066469,90.3231222,private,False
+OSM-N12347935480,gazipur,"Konabari Eye Hospital, Hospital",hospital,24.0108686,90.319693,private,False
+OSM-N12347941588,gazipur,"Retina Eye Hospital And Phaco Centre, Hospital",hospital,24.0106227,90.320046,private,False
+OSM-N12350969989,gazipur,"Tajmahal Hospital and Diagnostic, Hospital",hospital,24.0108992,90.3087447,private,False
+OSM-N12351054516,gazipur,Kasimpur homoeopathice medical collage and Hospital,hospital,24.0132549,90.3094966,private,False
+OSM-N12351059626,gazipur,"Tajmohol Medical, Hospital",hospital,24.0134898,90.309316,private,False
+OSM-N12438330901,gazipur,গণস্বাস্থ্য হাসপাতাল,hospital,24.0257942,90.3240476,private,False
+OSM-N12451250001,gazipur,Shaheed Tajuddin Ahmad Medical College Hospital,hospital,24.0097257,90.4236421,public,False
+OSM-N13308312569,gazipur,সিটি ডিজিটাল ডায়াগনস্টিক এন্ড কনসালটেশন সেন্টার,hospital,23.9927311,90.3217154,private,False
+OSM-N13634210501,gazipur,"সিটি মেডিকেল কলেজ এন্ড হসপিটাল,গাজীপুর",hospital,23.9904266,90.3619802,private,False
+OSM-N14060875805,gazipur,পপুলার ডায়াগনেস্টিক সেন্টার,hospital,23.9968033,90.416703,private,False
+OSM-N5187825943,narayanganj,Mukti General Hospital মুক্তি জেনারেল হাসপাতাল লিঃ,hospital,23.6219647,90.5010423,public,False
+OSM-N11331245818,narayanganj,ডাক্টার কাউসার চেম্বার,doctors,23.6883666,90.5129512,private,True
+OSM-W68830095,narayanganj,Narayanganj General Hospital,hospital,23.626766,90.50791,public,False
+OSM-W689628097,narayanganj,Victoria General Hospital,hospital,23.60858,90.5033169,public,False
+SYN-NAR-0000,narayanganj,Synthetic facility,clinic,23.67057801573041,90.50350933317706,private,False
+SYN-NAR-0001,narayanganj,Synthetic facility,laboratory,23.62024190608424,90.51495687527972,private,False
+SYN-NAR-0002,narayanganj,Synthetic facility,clinic,23.697961341224843,90.51066572757512,private,False
+SYN-NAR-0003,narayanganj,Synthetic facility,hospital,23.67223253955249,90.48711995760183,private,False
+SYN-NAR-0004,narayanganj,Synthetic facility,clinic,23.67456775246565,90.51543564001204,private,False
+SYN-NAR-0005,narayanganj,Synthetic facility,clinic,23.6724381507274,90.50201573467253,private,False
+SYN-NAR-0006,narayanganj,Synthetic facility,hospital,23.60970965902308,90.49581993222992,private,False
+SYN-NAR-0007,narayanganj,Synthetic facility,hospital,23.64389182180373,90.5156313409426,private,True
+SYN-NAR-0008,narayanganj,Synthetic facility,hospital,23.604969311859048,90.51797908570606,private,False
+SYN-NAR-0009,narayanganj,Synthetic facility,clinic,23.678964283770853,90.49393896879704,private,False
+SYN-NAR-0010,narayanganj,Synthetic facility,clinic,23.690875691913227,90.49153490409684,private,False
+SYN-NAR-0011,narayanganj,Synthetic facility,clinic,23.685605491220365,90.51034345244024,private,True
+SYN-NAR-0012,narayanganj,Synthetic facility,clinic,23.63248201595126,90.50717909742652,private,False
+SYN-NAR-0013,narayanganj,Synthetic facility,laboratory,23.678599764299467,90.52671516065452,private,False
+SYN-NAR-0014,narayanganj,Synthetic facility,hospital,23.69985199707592,90.49203549826568,private,False
+SYN-NAR-0015,narayanganj,Synthetic facility,laboratory,23.680227033417182,90.53330366835552,private,False
+SYN-NAR-0016,narayanganj,Synthetic facility,clinic,23.650303663191703,90.51953951694904,private,True
+SYN-NAR-0017,narayanganj,Synthetic facility,laboratory,23.703089187321165,90.50363558315316,private,False
+SYN-NAR-0018,narayanganj,Synthetic facility,laboratory,23.678475787500503,90.52300637613772,private,False
+SYN-NAR-0019,narayanganj,Synthetic facility,hospital,23.657869452602352,90.49449738594156,private,True
+OSM-N702577422,khulna,Khulna Sadar Hospital,hospital,22.8173748,89.5676428,public,False
+OSM-N2343395452,khulna,Tuberculosis Hospital Khulna,hospital,22.8981361,89.517012,private,False
+OSM-N3098853086,khulna,"Community Clinic, Ward no 14",clinic,22.8379414,89.5235379,private,False
+OSM-N3352996091,khulna,Gazi Medical College and Hospital,hospital,22.8175849,89.5457201,public,False
+OSM-N3606431697,khulna,Surjer Hasi Paribarik Health Clinic,clinic,22.8888859,89.5139438,private,False
+OSM-N3752379008,khulna,Mim Nursing home,clinic,22.8040833,89.5738685,private,False
+OSM-N3752540748,khulna,Dr.Prodip debnath,doctors,22.8065995,89.5685643,private,True
+OSM-N3752545149,khulna,Dr. Md. Nazmul Alam,doctors,22.8066012,89.5685448,private,False
+OSM-N4339288289,khulna,Nargis Memorial Hospital (Pvt) Ltd.,hospital,22.8096271,89.572642,private,False
+OSM-N4510104495,khulna,Shandhani clinic,clinic,22.8117315,89.5673462,private,False
+OSM-N4557344989,khulna,,doctors,22.8228485,89.5500069,private,False
+OSM-N4730838321,khulna,,hospital,22.8267389,89.5386225,private,False
+OSM-N5914973387,khulna,,hospital,22.8103369,89.5612186,private,False
+OSM-N6146720193,khulna,Al Haz Clinic,hospital,22.8471838,89.5391081,private,True
+OSM-N7395111892,khulna,Ankur Diagonastic,clinic,22.8068356,89.5683381,private,True
+OSM-N7395143911,khulna,National Diagonistic & Hospital,clinic,22.8066214,89.5681803,private,False
+OSM-N7396481533,khulna,DR. RAHIM HOMEOPATHY FOUNDATION,hospital,22.8089985,89.5559857,private,False
+OSM-N9578996200,khulna,Fatima hospital and Diagnostic Center,clinic,22.8106567,89.5619584,private,False
+OSM-N9578996201,khulna,Fatima Diagonestic Center,clinic,22.8142642,89.5552888,private,False
+OSM-N9578996202,khulna,Shikdar Dental Home,clinic,22.8120189,89.5566337,private,False
+OSM-N9578996205,khulna,Rayan Clinic and Diagonestic Center,clinic,22.8123231,89.5569618,private,False
+OSM-N9578996212,khulna,Shapla Clinic,clinic,22.8140305,89.5571515,private,False
+OSM-N9578996213,khulna,S Habibur Chamber,clinic,22.8140915,89.5571503,private,False
+OSM-N9578996214,khulna,Nagar shastha bhobon,clinic,22.8165835,89.5574587,private,False
+OSM-N9578996215,khulna,Khulna health care hospital,hospital,22.8160292,89.5435517,private,False
+OSM-N9692137605,khulna,dighalia upazila health complex,hospital,22.8729881,89.5245853,public,False
+OSM-N14099599601,khulna,ইনসাফ মেডিকেল হল,hospital,22.8029217,89.5782998,private,False
+OSM-W305106655,khulna,"Community Clinic, Ward 14",hospital,22.8379509,89.5234971,private,False
+OSM-W324365704,khulna,Matri Sadan,hospital,22.8130499,89.5640066,private,False
+OSM-W330211222,khulna,Shishu Hospital,hospital,22.8152895,89.566653,private,True
+OSM-W330217405,khulna,Raisa clinic,clinic,22.8004844,89.5406928,private,True
+OSM-W334629872,khulna,,clinic,22.8112292,89.5664993,private,False
+OSM-W354996591,khulna,Surjer Hasi Paribarik Health Clinic,clinic,22.8888904,89.5139402,private,True
+OSM-W371754179,khulna,B M A Vabon,doctors,22.8103833,89.561253,private,False
+OSM-W371779038,khulna,Kinder Clinic,clinic,22.8156834,89.5627298,private,False
+OSM-W402318150,khulna,Matri Sadan,hospital,22.8130708,89.5638059,private,False
+OSM-W551374316,khulna,Khulna Medical College Hospital,hospital,22.8289335,89.5374135,public,False
+OSM-W608009385,khulna,Ad Din Akij Medical College Hospital,hospital,22.841185,89.5387646,public,False
+OSM-W610687242,khulna,Shaheed Sheikh Abu Naser Specialized Hospital,hospital,22.853188,89.5291118,private,True
+OSM-W655857224,khulna,Khalishpur Clinic,hospital,22.8467316,89.5400905,private,False
+OSM-W665275437,khulna,Khulna Diabetic Hospital,hospital,22.8311944,89.5434256,private,False
+OSM-W1071308432,khulna,Infectious Disease Hospital,hospital,22.8989376,89.5180117,private,False
+OSM-N3575340362,mymensingh,Mymensingh medical collage hospital,hospital,24.7429322,90.40919,private,True
+OSM-N5217708246,mymensingh,Sodesh Hospital Pvt. Ltd.,hospital,24.7545246,90.4028376,private,False
+OSM-N5217724472,mymensingh,Quality General Hospital কোয়ালিটির জেনারেল হাসপাতালে,hospital,24.7568224,90.4019915,public,False
+OSM-N7425803090,mymensingh,SK Hospital,hospital,24.7520522,90.4167955,private,False
+OSM-N7425803091,mymensingh,"Civil Surgeon Office, Mymensingh",hospital,24.7517295,90.4172124,private,True
+OSM-N12201368592,mymensingh,Desh Specialised Hospital And Diagnostic,hospital,24.741997,90.4076925,private,False
+OSM-N12201386854,mymensingh,"Degital diagnostic center, Hospital",hospital,24.7413978,90.4075909,private,False
+OSM-N12201388394,mymensingh,"Somota (Pvt)hospital, Hospital",hospital,24.7396276,90.4072791,private,False
+OSM-N12201415117,mymensingh,"The Peoples Hospital and Diagnostic Centre, Private hospital",hospital,24.7403887,90.4072822,private,False
+OSM-N12208718952,mymensingh,LabAid hospital,hospital,24.7429267,90.4077594,private,False
+OSM-N12208757815,mymensingh,"Sapon Hospital and Diagnostic Centre, Hospital",hospital,24.7452616,90.4075613,private,False
+OSM-N12208759492,mymensingh,"Central Hospital (Pr.), Hospital",hospital,24.7456542,90.4080426,private,False
+OSM-N12208761108,mymensingh,"Pranto Specialized Hospital, Private hospital",hospital,24.7427643,90.4078402,private,False
+OSM-N12208761109,mymensingh,B N Clinic and Diagnostic Center,clinic,24.7448878,90.4084628,private,False
+OSM-N12208762705,mymensingh,"Unicare Diagnostic Centre, Hospital",hospital,24.7441805,90.4083896,private,True
+OSM-N12208764771,mymensingh,"New Nagorik Hospital (Pvt.), Hospital",hospital,24.7458138,90.4082165,private,False
+OSM-N12208764969,mymensingh,Mymensingh Divisional Specialized Hospital,hospital,24.7434993,90.407916,private,False
+OSM-N12208775593,mymensingh,"Shathy Privete Hospital And Diagnostic Centre, Private hospital",hospital,24.7464531,90.4085139,private,False
+OSM-N12208775595,mymensingh,"The United Chokkho Hospital, Hospital",hospital,24.7236032,90.4097104,private,False
+OSM-N12208804027,mymensingh,"Tania Hospital (Pvt), Private hospital",hospital,24.7434152,90.407495,private,False
+OSM-N12211569302,mymensingh,"Maa-O-Shishu Hospital, Hospital",hospital,24.7181111,90.4047304,private,False
+OSM-N12214020001,mymensingh,"Bagher Kanda Community Clinic, Hospital",hospital,24.7637281,90.360388,private,False
+OSM-N12215789194,mymensingh,"Evercare Information Centre Mymensingh, Hospital",hospital,24.7492978,90.4064246,private,False
+OSM-N12215789195,mymensingh,"Army General Hospital and Diagnostic Centre, Hospital",hospital,24.7480992,90.4072732,public,False
+OSM-N12215804099,mymensingh,"Sayem Diagno Complex And Hospital, Private hospital",hospital,24.7487812,90.4073514,private,False
+OSM-N12215829886,mymensingh,"L. Harun Health Complex, Hospital",hospital,24.7485056,90.4067126,private,False
+OSM-N12215829887,mymensingh,"Hazrat Shahjalal (Pr) Hospital, Hospital",hospital,24.7475713,90.4092266,private,False
+OSM-N12215833836,mymensingh,"Mymensingh Union Specialized Hospital Limited, General hospital",hospital,24.7471778,90.4082479,public,False
+OSM-N12215834958,mymensingh,"Alfa Hospital, Hospital",hospital,24.7486577,90.4066336,private,False
+OSM-N12215837232,mymensingh,Al Hera Hospital And Trauma Centre,hospital,24.7470102,90.4118286,private,False
+OSM-N12215840053,mymensingh,"Marristop clinic, Charpara, Hospital",hospital,24.7491079,90.4070184,private,True
+OSM-N12215840526,mymensingh,"Al-Razi Clinic, Hospital",hospital,24.7463972,90.4103415,private,False
+OSM-N12215842749,mymensingh,Serum Lab And Hospital Pvt. Ltd.,hospital,24.7468089,90.4094484,private,False
+OSM-N12215849610,mymensingh,Janayed private hospitalAndDiagnostic Centre,hospital,24.7466565,90.4084963,private,False
+OSM-N12250155473,mymensingh,Mustakin (Pvt.) Hospital,hospital,24.7444308,90.4128051,private,False
+OSM-N12250202362,mymensingh,"Al-Jannat Haspatal (Pvt.), Private hospital",hospital,24.7455923,90.4127757,private,False
+OSM-N12250215574,mymensingh,"Porosh (Pvt.) Hospital, Private hospital",hospital,24.7459152,90.4167709,private,False
+OSM-N12250227210,mymensingh,"Rajdhani Hospital Mymensingh, Hospital",hospital,24.7448622,90.4125191,private,True
+OSM-N12250228718,mymensingh,"VENUS HOSPITAL, Hospital",hospital,24.744618,90.4139132,private,False
+OSM-N12462885217,mymensingh,"Ananda Mohan College Medical Center, Hospital",hospital,24.7608575,90.395123,private,False
+OSM-N12468649025,mymensingh,"Mother and Child Welfare Centre, Hospital",hospital,24.7577881,90.412666,private,False
+OSM-N12468678687,mymensingh,"Civil Surgeon Coatar, Hospital",hospital,24.7496712,90.4186545,private,False
+OSM-W566943511,mymensingh,Marie Stopes Clinic,clinic,24.7567876,90.4012932,private,False
+OSM-N1635332528,rajshahi,Altaf Uz Zaman Collage & Hospital,hospital,24.3718395,88.5863408,private,False
+OSM-N2344448874,rajshahi,Tuberculosis Hospital Rajshahi,hospital,24.3767363,88.5820023,private,True
+OSM-N4403772589,rajshahi,রাজশাহী মডেল হাসপাতাল,clinic,24.3752744,88.5930964,private,False
+OSM-N5350285191,rajshahi,Rajshahi Shishu Hospital রাজশাহী শিশু হাসপাতালের,hospital,24.3674935,88.5886686,private,False
+OSM-N6787597209,rajshahi,Mohanagar Clinic,clinic,24.3694803,88.5735114,private,False
+OSM-N8083788817,rajshahi,,hospital,24.3719485,88.581049,private,False
+OSM-N9587894838,rajshahi,Islami Bank Hospital,hospital,24.3716317,88.5829562,private,False
+OSM-N9587894839,rajshahi,Mukti Clinic,hospital,24.3715913,88.5830929,private,False
+OSM-N9587894840,rajshahi,Micropath Zone,clinic,24.3715685,88.5831642,private,False
+OSM-N9587894845,rajshahi,Medicson Diagonestic Center,clinic,24.3714761,88.5834598,private,False
+OSM-N9587894846,rajshahi,Green Diagonestic Center,clinic,24.3713025,88.5835449,private,False
+OSM-N9587894857,rajshahi,Tropical Clinic,clinic,24.371297,88.5835639,private,True
+OSM-N9587894858,rajshahi,Mukti Clinic,clinic,24.371297,88.583588,private,False
+OSM-N9587894861,rajshahi,Shapla Diagonestic Center,clinic,24.3722339,88.5826075,private,False
+OSM-N9587894864,rajshahi,Lifeline Diagonestic Center,clinic,24.372608,88.5827969,private,False
+OSM-N9587894865,rajshahi,City Diagonestic Center,clinic,24.3726965,88.5828506,private,False
+OSM-N9587894867,rajshahi,Rafi Hospital,clinic,24.3728309,88.5829311,private,False
+OSM-N9587894868,rajshahi,SPRC Center,hospital,24.372837,88.5831892,private,False
+OSM-N9587894869,rajshahi,Bengle City Scan,clinic,24.3728034,88.5831657,private,False
+OSM-N9587894874,rajshahi,Rajshahi Diagonestic Center,clinic,24.3724018,88.582973,private,False
+OSM-N9587894876,rajshahi,Boikali Medical Center,clinic,24.3722201,88.5828556,private,False
+OSM-N9589195158,rajshahi,Moon Diagonestics,clinic,24.371903,88.5821429,private,True
+OSM-N9589195159,rajshahi,Human Care,clinic,24.3719123,88.5820794,private,False
+OSM-N9589195160,rajshahi,The Pathology,clinic,24.3718602,88.5818647,private,False
+OSM-N9589195161,rajshahi,Dina Dent 2,clinic,24.3718984,88.5817313,private,False
+OSM-N9589195163,rajshahi,CDM Hospital,hospital,24.3719679,88.581824,private,False
+OSM-N9589195164,rajshahi,CDM Dental,hospital,24.3719794,88.5817872,private,False
+OSM-N9589195165,rajshahi,Popular Diagonestics,hospital,24.3720442,88.5815738,private,True
+OSM-N9589195166,rajshahi,Rajshahi Diagonestics,hospital,24.3719077,88.581528,private,False
+OSM-N9589195167,rajshahi,Prime Diagonestics,hospital,24.3720546,88.580955,private,False
+OSM-N9589195168,rajshahi,One Lab Diagonestics,clinic,24.3721391,88.580828,private,False
+OSM-N9589195171,rajshahi,Jamuna Clinic,clinic,24.372315,88.5806196,private,False
+OSM-N9589195174,rajshahi,Al Barak Diagonestics,clinic,24.3722275,88.580564,private,False
+OSM-N9589195175,rajshahi,Holy Crecent Diagonetics,clinic,24.3722564,88.5804985,private,False
+OSM-N9589195177,rajshahi,Medinova Diagonetics Center,clinic,24.3723064,88.5803608,private,False
+OSM-N9589195178,rajshahi,Square Hospital,hospital,24.3723406,88.5804995,private,False
+OSM-N9589195179,rajshahi,Graduate Hospital,hospital,24.3723608,88.5803666,private,False
+OSM-N9589195180,rajshahi,North Bengal Hospital,hospital,24.3723178,88.580252,private,False
+OSM-N9589195181,rajshahi,Fare Hospital,hospital,24.3723634,88.5801143,private,False
+OSM-N9590393403,rajshahi,Nima Fatima Diagonestic Center,clinic,24.3707549,88.5816359,private,False
+OSM-N9590393405,rajshahi,Jamjam Islami Hospital,hospital,24.3704561,88.5816462,private,False
+OSM-N9590393406,rajshahi,Raj Pathology,clinic,24.370036,88.5816231,private,False
+OSM-N9590393407,rajshahi,B N Institute Medical,clinic,24.369915,88.5813246,private,False
+OSM-N9590393408,rajshahi,Life Gard Institute Medical,clinic,24.3698018,88.581289,private,False
+OSM-N9590393409,rajshahi,Lab Med,clinic,24.3696834,88.5812196,private,False
+OSM-N9590393410,rajshahi,Comfort Pheotheraphy,hospital,24.3693773,88.5810983,private,False
+OSM-N9590393411,rajshahi,Bangladesh Private Clinic Association,clinic,24.3688765,88.581002,private,False
+OSM-N9590393412,rajshahi,Rajshahi Metropalitan Hospital,hospital,24.3685845,88.5809741,private,False
+OSM-N9590393415,rajshahi,Amana Hospital,hospital,24.372735,88.5785242,private,False
+OSM-N9590402419,rajshahi,Prime Medical Technology,hospital,24.3604558,88.6242573,private,False
+OSM-N10578771311,rajshahi,"Hospital Main Gate,Rajshahi",hospital,24.3708293,88.5860103,private,False
+OSM-N12700376301,rajshahi,Padma Nursing,clinic,24.3608343,88.6249601,private,True
+OSM-W499221438,rajshahi,Surjer Hashi Clinic,clinic,24.3980832,88.5975256,private,False
+OSM-W499248787,rajshahi,Tuberculosis Hospital Rajshahi,hospital,24.376281,88.5809411,private,True
+OSM-W1040919993,rajshahi,RUET Medical Center,hospital,24.3685282,88.6267113,private,False
+OSM-W1041699316,rajshahi,Padma Homeo Medicare,hospital,24.3608826,88.6249437,private,False
+OSM-W1046815143,rajshahi,Rajshahi University Medical Center,doctors,24.3692135,88.6442596,private,False
+OSM-W1058576793,rajshahi,"Surjer Hasi Clinic,Rajshahi",clinic,24.3703812,88.5641799,private,False
+OSM-W1189587863,rajshahi,tyu,hospital,24.3771963,88.6425214,private,True
+OSM-W1392886977,rajshahi,Barind Medical College,hospital,24.3824118,88.6242688,public,False
+OSM-W1447378455,rajshahi,RUET Medical Center,hospital,24.3686757,88.6266421,private,False
+OSM-N1950821381,rangpur,Rangpur Medial College Hospital,hospital,25.7670137,89.2315591,private,False
+OSM-N4437413921,rangpur,Sonar Bangla Diagnostic Center,diagnostic (name match only),25.7610929,89.2361152,private,False
+OSM-N4446031799,rangpur,,clinic,25.7641337,89.231921,private,False
+OSM-N4449205753,rangpur,Sondhany Clinic,clinic,25.7638701,89.2328921,private,False
+OSM-N4493118989,rangpur,Standard Dental Lab,clinic,25.7534136,89.2517356,private,False
+OSM-N4529860702,rangpur,Star Clinic,clinic,25.7644887,89.2316225,private,False
+OSM-N9596434711,rangpur,Appollo Diagonestics Center,clinic,25.764691,89.231751,private,False
+OSM-N9596436417,rangpur,Central Clinic and Diagonestics Centr,clinic,25.7644748,89.2320903,private,False
+OSM-N9596436418,rangpur,Anex Diagonestics Center,clinic,25.7644253,89.2321506,private,False
+OSM-N9596436425,rangpur,New Patgram Diagonestics Center,clinic,25.7642844,89.2324159,private,False
+OSM-N9596436426,rangpur,Ahmed Dental Care,clinic,25.764266,89.2324425,private,False
+OSM-N9596436427,rangpur,Appollo Diagonestics Center,clinic,25.7642511,89.2324667,private,False
+OSM-N9596436433,rangpur,Sheba Hospital,hospital,25.7642014,89.2325457,private,False
+OSM-N9596531110,rangpur,Appex Dental Care,clinic,25.7645183,89.232456,private,False
+OSM-N9596531111,rangpur,Ekota Diagonestics Center,clinic,25.7647334,89.2323159,private,False
+OSM-N9596531116,rangpur,Sun Diagonestics Center,clinic,25.7640959,89.2326621,private,False
+OSM-N9596532319,rangpur,Sondhani Clinic,clinic,25.7639184,89.2328337,private,False
+OSM-N9596532326,rangpur,Sheba Vaccine Center,clinic,25.7633519,89.2336659,private,False
+OSM-N9596532327,rangpur,pathology Center,clinic,25.7633304,89.2337191,private,False
+OSM-N9596532328,rangpur,Fare Diagonestics,clinic,25.7632367,89.2338569,private,False
+OSM-N9596532329,rangpur,Anko Pathology,clinic,25.7632132,89.2338962,private,False
+OSM-N9596532330,rangpur,The New Pathology,clinic,25.7628497,89.2340295,private,False
+OSM-N9596532331,rangpur,Tech Care Lab,clinic,25.7632062,89.234219,private,False
+OSM-N9596532339,rangpur,Classic Diagonestics,clinic,25.7628497,89.234363,private,False
+OSM-N9596532340,rangpur,Alam Ex Re Diagonestics,clinic,25.7628309,89.2343938,private,True
+OSM-N9596532341,rangpur,Royal Diagonestics,clinic,25.7628441,89.2345887,private,False
+OSM-N9596532342,rangpur,Metro Dental Care,clinic,25.7628288,89.2346118,private,False
+OSM-N9596532346,rangpur,Brothers Lab,clinic,25.7627831,89.2346973,private,False
+OSM-N9596532351,rangpur,Uttam Sheba Hospital,hospital,25.7622969,89.2347577,private,True
+OSM-N9596532352,rangpur,Prime Diagonestics,clinic,25.7624736,89.2347472,private,False
+OSM-N9596532353,rangpur,Health Care Hospital,clinic,25.7624357,89.2348429,private,False
+OSM-N9596532358,rangpur,Recent Diagonestics,clinic,25.762626,89.2349445,private,False
+OSM-N9596532359,rangpur,Mohammadi Diagonestics,clinic,25.7624904,89.235039,private,False
+OSM-N9598732155,rangpur,Delta Dagonestics Center,clinic,25.7620614,89.2351126,private,False
+OSM-N9598732159,rangpur,Islami Bank Community Hospital,hospital,25.7618482,89.2350026,private,False
+OSM-N9598732161,rangpur,Dhap Bio Lab,hospital,25.7619001,89.2354474,private,False
+OSM-N9598732166,rangpur,Crecent Dental Center,clinic,25.7616004,89.2356799,private,False
+OSM-N9598732167,rangpur,Jhorna Altrasnowgram,clinic,25.7612985,89.2362535,private,False
+OSM-N9598732168,rangpur,Dentist Point,clinic,25.7612163,89.2364104,private,False
+OSM-N9598732169,rangpur,Comfort Dental Care,clinic,25.7611789,89.2365123,private,False
+OSM-N9598732171,rangpur,Bright Dental Care,clinic,25.761104,89.2366504,private,False
+OSM-N9598732175,rangpur,Kabir Uddin Memorial College Hospital,hospital,25.7611578,89.2396858,private,False
+OSM-N9598732176,rangpur,Lifeline Community Hospital,hospital,25.7611217,89.2393685,private,True
+OSM-N9771922574,rangpur,Sky Diagonestics Center,clinic,25.7423483,89.2337867,private,False
+OSM-N9771922575,rangpur,Aroggo Clinic,clinic,25.7423407,89.2338699,private,False
+OSM-N9771922576,rangpur,Pathology House,clinic,25.7423413,89.2339446,private,False
+OSM-N13063249915,rangpur,"Makbul Hosen General Hospital, Hospital",hospital,25.7173066,89.246357,public,False
+OSM-N13065127429,rangpur,"Manob Seba Hospital, Hospital",hospital,25.7569399,89.2314081,private,True
+OSM-N13065134179,rangpur,"Asian General Hospital, Hospital",hospital,25.7560779,89.2313057,public,True
+OSM-N13065134686,rangpur,"Metro Hospital, Hospital",hospital,25.7587184,89.2310047,private,False
+OSM-N13065139209,rangpur,"Hasan homoeo hall, Doctor",doctors,25.7386928,89.2299566,private,False
+OSM-N13065144854,rangpur,"Nirjon Clinic And Nursing Home, Hospital",hospital,25.7582564,89.231162,private,False
+OSM-N13065159557,rangpur,"Apollo Eye Hospital, Hospital",hospital,25.749218,89.2307625,private,False
+OSM-N13065165401,rangpur,"Ideal General Hospital, Hospital",hospital,25.7597384,89.231189,public,False
+OSM-N13068595309,rangpur,"Bangladesh Hospital, Hospital",hospital,25.7618687,89.2360146,private,False
+OSM-N13068600987,rangpur,"Active Hospital Rangpur, Hospital",hospital,25.7626967,89.2364204,private,False
+OSM-N13068604685,rangpur,"Health Plus Diagnostic, Hospital",hospital,25.7649268,89.232468,private,True
+OSM-N13068611922,rangpur,"Evergreen Hospital, Hospital",hospital,25.7623916,89.2361573,private,False
+OSM-N13068616772,rangpur,"Rangpur City Hospital, Private hospital",hospital,25.7612079,89.237322,private,False
+OSM-N13068622421,rangpur,"Prime Care Hospital And Diagnostic Center, Hospital",hospital,25.7606704,89.2379057,private,False
+OSM-N13068674813,rangpur,"Rangpur Police Hospital, Government hospital",hospital,25.75768,89.2494843,public,False
+OSM-N13068723172,rangpur,"Update Care Hospital, Hospital",hospital,25.7629606,89.2351,private,False
+OSM-N13070677911,rangpur,"Begum Rokeya Medical College And Hospital, Hospital",hospital,25.7284915,89.2403485,public,False
+OSM-N13075738953,rangpur,"Lucky Hospital, Hospital",hospital,25.7401329,89.2344236,private,True
+OSM-N13075749930,rangpur,"Good Helth Clinic, Hospital",hospital,25.7606959,89.2369753,private,False
+OSM-N13075761102,rangpur,"Holy Crescent Hospital, Hospital",hospital,25.7421667,89.233822,private,False
+OSM-N13075764396,rangpur,"RK Hospital, Hospital",hospital,25.7609428,89.23596,private,False
+OSM-N13075777014,rangpur,"International Hospital, Hospital",hospital,25.757876,89.23179,private,True
+OSM-N13075784450,rangpur,"Uttomsheba Hospital, Hospital",hospital,25.7621969,89.2344517,private,False
+OSM-N13075787395,rangpur,"Padma Digital Diagonstic Centre, Hospital",hospital,25.7601298,89.232633,private,False
+OSM-N13075790362,rangpur,"Mount Pacific Hospital, Hospital",hospital,25.7614644,89.2353284,private,False
+OSM-N13075793330,rangpur,"Elma General Hospital, Hospital",hospital,25.7616243,89.23425,public,False
+OSM-N13075793352,rangpur,"Asha Hospital And Diagnostic Center, Hospital",hospital,25.7637831,89.2324693,private,False
+OSM-N13075798880,rangpur,"Rangpur General Hospital, Hospital",hospital,25.7623094,89.2341904,public,False
+OSM-N13075809820,rangpur,"Impulse Care Hospital, Hospital",hospital,25.7599146,89.238739,private,True
+OSM-N13075837210,rangpur,"Rainbow Clinic, Private hospital",hospital,25.7641919,89.2323733,private,False
+OSM-N13075841207,rangpur,"Rangpur Talukdar Hospital Private Limited, Hospital",hospital,25.7633039,89.231868,private,False
+OSM-N13077628798,rangpur,"Upazila Health Complex, Sadar Rangpur, Government hospital",hospital,25.7525091,89.250884,public,False
+OSM-N13077954053,rangpur,"Childrens Hospital, Hospital",hospital,25.7523819,89.251889,private,False
+OSM-N13084204881,rangpur,"Rangpur Good Health Nursing College, Hospital",hospital,25.7676016,89.2355886,private,False
+OSM-N13084246356,rangpur,"Medinova Clinic And Nursing Home, Hospital",hospital,25.7699373,89.2286683,private,False
+OSM-N13086726461,rangpur,"Hearing Care Center, Hearing aid store",clinic,25.7768591,89.221831,private,False
+OSM-N13086748595,rangpur,"Emergency And Casualty, Hospital",hospital,25.7673749,89.2303717,private,False
+OSM-N13094299016,rangpur,"Sufia Kamal Memorial Hospital, Hospital",hospital,25.7723302,89.2267407,private,False
+OSM-N13094307462,rangpur,"Health care Hospital, Hospitalt",hospital,25.772708,89.226008,private,True
+OSM-W180018211,rangpur,Rangpur Medical College Hospital,hospital,25.7672871,89.2317006,public,False
+OSM-W442755501,rangpur,Desh Clinic,clinic,25.7621711,89.2318305,private,False
+OSM-W447851008,rangpur,Rangpur City scan Diagnostic Center,clinic,25.7646349,89.2325245,private,False
+OSM-W447855706,rangpur,Central,clinic,25.7642843,89.2328178,private,False
+OSM-W447855707,rangpur,Rainbow Clinic,clinic,25.7641854,89.2329768,private,False
+OSM-W447855710,rangpur,Green Life Clinic,clinic,25.7638409,89.2328774,private,False
+OSM-W447855715,rangpur,Apollo Diagnosti center,clinic,25.7627598,89.234203,private,False
+OSM-W447855716,rangpur,Classic Dignostic center,clinic,25.7627502,89.2343485,private,False
+OSM-W447855717,rangpur,Alam X-Ray and Diagnostic Center,clinic,25.7627123,89.2344265,private,False
+OSM-W447855718,rangpur,Seba Drug House,clinic,25.7626826,89.2345057,private,False
+OSM-W447857752,rangpur,Lab Aid Diagnostic,clinic,25.762068,89.2355226,private,False
+OSM-W447857755,rangpur,Mohammadia Diagnostic center,clinic,25.7623542,89.2354002,private,False
+OSM-W447857759,rangpur,Dhaka Sergical,clinic,25.7626257,89.235087,private,False
+OSM-W447857761,rangpur,Brothers Lab,clinic,25.7627341,89.2349234,private,False
+OSM-W447857764,rangpur,Royal Diagnostic Center,clinic,25.7628917,89.2347006,private,True
+OSM-W447859386,rangpur,City Dentel,clinic,25.7602815,89.2401841,private,False
+OSM-W447861787,rangpur,Health care Lab,clinic,25.760967,89.2370698,private,False
+OSM-W447864655,rangpur,Advanced Diagnostic Center Clinic,clinic,25.7607634,89.2377201,private,False
+OSM-W447864656,rangpur,Petient Care Clinic,clinic,25.7607332,89.2378303,private,False
+OSM-W447867275,rangpur,Surgi Home সার্জি হোম,hospital,25.7561827,89.2319974,private,False
+OSM-W448556417,rangpur,Rangpur Life Line Comunity Hospital,clinic,25.7616095,89.2392348,private,True
+OSM-W536569817,rangpur,Holy Family Clinic হলি ফ্যামিলি ক্লিনিক,clinic,25.7572759,89.2320622,private,True
+OSM-W1292823822,rangpur,Nazmun Nahar Hospital,hospital,25.7378456,89.2781481,private,False
+OSM-N265945386,sylhet,"M.A.G Osmani Medical College Hospital, Sylhet",hospital,24.9003678,91.8532444,public,False
+OSM-N3715173181,sylhet,Square Hospital Consultancy & Diagnostic Center,doctors,24.8997786,91.8513238,private,False
+OSM-N3715192060,sylhet,"Medinova medical services, Sylhet",doctors,24.8999637,91.8551517,private,False
+OSM-N3715197651,sylhet,Comfort medical services,doctors,24.8995029,91.8561449,private,False
+OSM-N3715197755,sylhet,Police Lines Hospital,hospital,24.899578,91.8592555,private,False
+OSM-N3715198432,sylhet,Popular medical center,doctors,24.8991767,91.8572635,private,False
+OSM-N3715212193,sylhet,Trust Medical Services,hospital,24.8983946,91.8601202,private,False
+OSM-N3720243035,sylhet,Shahid Samsuddin Ahmed Hospital,hospital,24.8990649,91.8673142,private,False
+OSM-N3720261994,sylhet,Central Hospital,hospital,24.8985678,91.8709395,private,False
+OSM-N3720274144,sylhet,IBN SINA Hospital,hospital,24.8918061,91.8777267,private,False
+OSM-N6062653342,sylhet,আল আমিন ডেন্টাল কলেজ ও জেনারেল হাসপাতালে,hospital,24.8866372,91.8833747,private,False
+OSM-N6062978892,sylhet,Mohanagar Hospital,hospital,24.9003241,91.8655743,private,False
+OSM-N7870620038,sylhet,Aysha Medicare,clinic,24.8955822,91.8627785,private,False
+OSM-N9603054353,sylhet,Oyesis Hospital,hospital,24.8878229,91.8801888,private,False
+OSM-N9812388576,sylhet,Jalalabad Ragib Rabeya Medical  College  & Hospital,hospital,24.9134102,91.8523865,private,True
+OSM-N9812654386,sylhet,Sylhet Pet Care,hospital,24.9067001,91.8620377,private,False
+OSM-N10791274805,sylhet,,hospital,24.8907868,91.8626941,private,False
+OSM-N10791276005,sylhet,,hospital,24.8943462,91.8783304,private,False
+OSM-N12511401694,sylhet,Mount Adora Hospital,hospital,24.9001442,91.8739425,private,False
+OSM-N13059204801,sylhet,Shah Jalal Hospital,hospital,24.8984469,91.8595489,private,False
+OSM-W368010825,sylhet,"M.A.G Osmani Medical College Hospital, Sylhet",hospital,24.9022319,91.8535274,public,False
+OSM-W521300782,sylhet,,hospital,24.8866436,91.8833856,private,False
+OSM-W537079689,sylhet,Adhunik Hospital আধুনিক হাসপাতালের,hospital,24.8976687,91.8619681,private,False
+OSM-W974896494,sylhet,Mount Adora Hospital,hospital,24.9095639,91.8441261,private,False
+OSM-W1352899133,sylhet,জালালাবাদ রাগিব-রাবেয়া মেডিকেল কলেজ এন্ড হাসপাতাল,hospital,24.9132782,91.8520661,private,False

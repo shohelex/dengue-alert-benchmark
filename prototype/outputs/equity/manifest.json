@@ -1,0 +1,12 @@
+{
+  "status": "pilot: endogenous outbreaks from one generator run",
+  "run_dir": "<scratch>/regen/large",
+  "cities": [
+    "dhaka_north",
+    "dhaka_south",
+    "chattogram"
+  ],
+  "onset_rule": "realcheck.define_onset on true symptomatic onsets per cell-year (baseline 16 weeks, min 5)",
+  "git_commit": "35e14b0",
+  "created": "2026-10-30 20:41:17"
+}

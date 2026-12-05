@@ -1,0 +1,9 @@
+{
+  "ears_c1_k": 5.5,
+  "ears_c1_k_seeds": 100,
+  "ears_c1_k_cities": 12,
+  "rt_q": 0.99,
+  "rt_q_seeds": 100,
+  "rt_q_cities": 12,
+  "source": "~/runs/D_leakage_2019_2023/denguesim"
+}

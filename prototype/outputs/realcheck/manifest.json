@@ -1,0 +1,11 @@
+{
+  "status": "plausibility check on real series without outbreak labels",
+  "onset_rule": "first week after a 16-week baseline from which 3 consecutive weeks are >= 2x the baseline median and >= 5 cases",
+  "window": "alarm counts as detection from 4 weeks before to 8 weeks after onset",
+  "sources": [
+    "EpiST-Shield v2.0.0 (doi:10.5281/zenodo.23572711)",
+    "Recife SINAN (Zenodo 19412786)"
+  ],
+  "git_commit": "1c6f6d8",
+  "created": "2026-10-30 20:03:55"
+}

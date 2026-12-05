@@ -1,0 +1,163 @@
+{
+  "run_name": "small",
+  "seed": 20261019,
+  "generator_version": "0.1.0",
+  "years": [
+    2023
+  ],
+  "cities": [
+    "dhaka_north",
+    "dhaka_south",
+    "chattogram",
+    "barishal"
+  ],
+  "national_series_source": "data/raw/dengue/dghs_annual_cases_deaths.csv",
+  "census_source": "data/raw/population (census table)",
+  "boundaries_available": [
+    "barishal",
+    "chattogram",
+    "cumilla",
+    "dhaka_north",
+    "dhaka_south",
+    "gazipur",
+    "khulna",
+    "mymensingh",
+    "narayanganj",
+    "rajshahi",
+    "rangpur",
+    "sylhet"
+  ],
+  "groups": {
+    "greater_dhaka": {
+      "cities": [
+        "dhaka_north",
+        "dhaka_south"
+      ],
+      "cells": 411,
+      "population": 10295731.209458727,
+      "facilities": 898,
+      "participating": 139
+    },
+    "chattogram": {
+      "cities": [
+        "chattogram"
+      ],
+      "cells": 242,
+      "population": 3230466.8453242555,
+      "facilities": 180,
+      "participating": 20
+    },
+    "barishal": {
+      "cities": [
+        "barishal"
+      ],
+      "cells": 77,
+      "population": 419484.0000000001,
+      "facilities": 18,
+      "participating": 2
+    }
+  },
+  "calibration": [
+    {
+      "year": 2023,
+      "city": "dhaka_north",
+      "m0": 1.922279055032881,
+      "target_reported": 64100,
+      "simulated_reported": 66131,
+      "symptomatic_infections": 582314,
+      "monthly_shape_source": "DGHS year-end releases (verified)",
+      "g_month": [
+        2.314,
+        2.314,
+        2.314,
+        2.314,
+        1.044,
+        0.629,
+        0.464,
+        0.4,
+        0.4,
+        0.4,
+        0.949,
+        2.314
+      ]
+    },
+    {
+      "year": 2023,
+      "city": "dhaka_south",
+      "m0": 1.3463579161285315,
+      "target_reported": 46064,
+      "simulated_reported": 46694,
+      "symptomatic_infections": 413594,
+      "monthly_shape_source": "DGHS year-end releases (verified)",
+      "g_month": [
+        2.314,
+        2.314,
+        2.314,
+        2.314,
+        1.044,
+        0.629,
+        0.464,
+        0.4,
+        0.4,
+        0.4,
+        0.949,
+        2.314
+      ]
+    },
+    {
+      "year": 2023,
+      "city": "chattogram",
+      "m0": 1.7346903102290496,
+      "target_reported": 8548,
+      "simulated_reported": 7153,
+      "symptomatic_infections": 65701,
+      "monthly_shape_source": "DGHS year-end releases (verified)",
+      "g_month": [
+        2.373,
+        2.373,
+        2.373,
+        2.373,
+        1.091,
+        0.675,
+        0.615,
+        0.504,
+        0.4,
+        0.4,
+        0.4,
+        2.373
+      ]
+    },
+    {
+      "year": 2023,
+      "city": "barishal",
+      "m0": 1.5190775348596264,
+      "target_reported": 2220,
+      "simulated_reported": 2309,
+      "symptomatic_infections": 20925,
+      "monthly_shape_source": "DGHS year-end releases (verified)",
+      "g_month": [
+        2.279,
+        2.279,
+        2.279,
+        2.279,
+        1.34,
+        0.82,
+        0.627,
+        0.4,
+        0.4,
+        0.4,
+        0.466,
+        2.279
+      ]
+    }
+  ],
+  "row_counts": {
+    "reports": 168689,
+    "ground_truth": 168689,
+    "diary": 344069,
+    "official_daily": 1460,
+    "latent_cell_week": 38690,
+    "cells": 730,
+    "facilities": 1096
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "final (plan b1a682e): replay of real notifications; simulated participation; not a field trial",
+  "source": "Recife SINAN, Zenodo 19412786",
+  "replicates": 1000,
+  "seed": 3001,
+  "zones": "k-means on positions, not official districts",
+  "seasons": "September-August, 2013/14 to 2024/25",
+  "onset": "realcheck.define_onset on dengue-class cases by symptom onset (baseline 16 weeks, min 5)",
+  "matched_target": "1.0 false alarm per unit-year",
+  "git_commit": "b1a682e",
+  "created": "2026-11-11 12:39:43"
+}

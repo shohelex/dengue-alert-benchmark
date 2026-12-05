@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_97422ce34425efb1df2b3294380b8d0b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    <div style="position:fixed;top:10px;left:50px;z-index:9999;background:white;padding:6px;border:1px solid #888;font-size:13px">rajshahi: smoothed rate per 10,000, Aug-Sep 2025</div>
+    
+            <div class="folium-map" id="map_97422ce34425efb1df2b3294380b8d0b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_97422ce34425efb1df2b3294380b8d0b = L.map(
+                "map_97422ce34425efb1df2b3294380b8d0b",
+                {
+                    center: [24.381274565475522, 88.60770927482163],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_97422ce34425efb1df2b3294380b8d0b);
+
+            
+
+        
+    
+            var tile_layer_d594cae5decc8be02caae1663e21fdb6 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d594cae5decc8be02caae1663e21fdb6.addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            var polygon_9e4fc9ae81bbc0326c12e790620f7f03 = L.polygon(
+                [[24.353698503901814, 88.61505938043824], [24.358597121343145, 88.61534620128047], [24.361127075763356, 88.61073081416849], [24.358758463849323, 88.6058287786788], [24.353859935245328, 88.60554212918741], [24.351329929706043, 88.61015734383412]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb539", "fillOpacity": 0.30806516269427325, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_9e4fc9ae81bbc0326c12e790620f7f03.bindTooltip(
+                `<div>
+                     883cf422d9fffff: 3.53
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_0081cf0936dd1d26a3fb8afac6abbdee = L.polygon(
+                [[24.353536471818828, 88.62457700854583], [24.358435177990966, 88.62486400073648], [24.36096547722903, 88.62024851093715], [24.358597121343145, 88.61534620128047], [24.353698503901814, 88.61505938043824], [24.351168153603563, 88.61967469790348]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffd542", "fillOpacity": 0.23993848898440837, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_0081cf0936dd1d26a3fb8afac6abbdee.bindTooltip(
+                `<div>
+                     883cf422dbfffff: 2.01
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_ca85d10f617de186259b6f0102dacbb7 = L.polygon(
+                [[24.345615711696343, 88.65746029834261], [24.35051504140166, 88.65774787521684], [24.35304677051281, 88.65313214897967], [24.350679220744706, 88.64822901773925], [24.345779979416896, 88.64794161219599], [24.343248199467677, 88.65255716656141]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe046", "fillOpacity": 0.21479585702917392, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_ca85d10f617de186259b6f0102dacbb7.bindTooltip(
+                `<div>
+                     883cf42749fffff: 1.45
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_1ba7ec1472c612552b3b512f771b0037 = L.polygon(
+                [[24.384200733197737, 88.55016044103233], [24.38909747087851, 88.5504461220502], [24.391624114485648, 88.5458309764254], [24.389254071995545, 88.54093032317606], [24.384357423817505, 88.54064481355982], [24.381830728614872, 88.54525978579063]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb238", "fillOpacity": 0.31491227842318614, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_1ba7ec1472c612552b3b512f771b0037.bindTooltip(
+                `<div>
+                     883cf43093fffff: 3.69
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_2e58d74c1762d47f669c1662fe6446ea = L.polygon(
+                [[24.37693372156907, 88.5449742053913], [24.381830728614872, 88.54525978579063], [24.384357423817505, 88.54064481355982], [24.381987163571402, 88.5357444343856], [24.377090246101496, 88.53545902538049], [24.374563499289803, 88.54007382415467]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffad36", "fillOpacity": 0.32682381128308824, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_2e58d74c1762d47f669c1662fe6446ea.bindTooltip(
+                `<div>
+                     883cf43097fffff: 3.95
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_cb895731a1ba59d1d9e43830d754dbb1 = L.polygon(
+                [[24.405203868568343, 88.61331192489129], [24.41010024190686, 88.61359876490276], [24.412628457729305, 88.60898258187046], [24.41026035146137, 88.60407973137625], [24.405364066874377, 88.6037930627766], [24.40283579979179, 88.60840907325861]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7926", "fillOpacity": 0.4370789338699623, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_cb895731a1ba59d1d9e43830d754dbb1.bindTooltip(
+                `<div>
+                     883cf43421fffff: 6.42
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_815c73076d15079df51e4020dc1c51a1 = L.polygon(
+                [[24.405043068435937, 88.62283116408821], [24.409939530419575, 88.62311817550902], [24.412468091560406, 88.61850188970719], [24.41010024190686, 88.61359876490276], [24.405203868568343, 88.61331192489129], [24.402675256226235, 88.61792803827413]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9b30", "fillOpacity": 0.3649990067491418, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_815c73076d15079df51e4020dc1c51a1.bindTooltip(
+                `<div>
+                     883cf43423fffff: 4.81
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_954245a8dded18af8f76085afa204e69 = L.polygon(
+                [[24.397939156188528, 88.60812233392967], [24.40283579979179, 88.60840907325861], [24.405364066874377, 88.6037930627766], [24.402995741615403, 88.59889048557805], [24.398099186836745, 88.59860391765365], [24.39557086848046, 88.6032197555225]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff621e", "fillOpacity": 0.4884038405731361, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_954245a8dded18af8f76085afa204e69.bindTooltip(
+                `<div>
+                     883cf43425fffff: 7.56
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_018b580a3315040ab0a43aefc7536b3b = L.polygon(
+                [[24.397778523904755, 88.61764112754312], [24.402675256226235, 88.61792803827413], [24.405203868568343, 88.61331192489129], [24.40283579979179, 88.60840907325861], [24.397939156188528, 88.60812233392967], [24.395410492631594, 88.6127382748306]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff952e", "fillOpacity": 0.3770750535282057, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_018b580a3315040ab0a43aefc7536b3b.bindTooltip(
+                `<div>
+                     883cf43427fffff: 5.08
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_1003ce81d5f3911c861fe244944b4336 = L.polygon(
+                [[24.412628457729305, 88.60898258187046], [24.417524471946752, 88.60926935115438], [24.420052291123426, 88.60465309852322], [24.41768414737609, 88.59975024922609], [24.412788221943472, 88.59946365136378], [24.41026035146137, 88.60407973137625]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7b26", "fillOpacity": 0.432941019481873, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_1003ce81d5f3911c861fe244944b4336.bindTooltip(
+                `<div>
+                     883cf43429fffff: 6.32
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_1c25384da0a142dfb2bb6e83617086ba = L.polygon(
+                [[24.412468091560406, 88.61850188970719], [24.417364194456262, 88.61878883041024], [24.419892359032172, 88.6141724748905], [24.417524471946752, 88.60926935115438], [24.412628457729305, 88.60898258187046], [24.41010024190686, 88.61359876490276]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6b21", "fillOpacity": 0.46756808583281617, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_1c25384da0a142dfb2bb6e83617086ba.bindTooltip(
+                `<div>
+                     883cf4342bfffff: 7.10
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_f97ef6c637c424aa53273473a6940c3f = L.polygon(
+                [[24.405364066874377, 88.6037930627766], [24.41026035146137, 88.60407973137625], [24.412788221943472, 88.59946365136378], [24.410419859145602, 88.5945610754325], [24.405523663416506, 88.59427457824715], [24.402995741615403, 88.59889048557805]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff3310", "fillOpacity": 0.5895566929539175, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_f97ef6c637c424aa53273473a6940c3f.bindTooltip(
+                `<div>
+                     883cf4342dfffff: 9.82
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_4466c20f8002ea3dcab85e8291f5e098 = L.polygon(
+                [[24.404881666414823, 88.63235077986417], [24.409778216937166, 88.63263796269183], [24.412307123374323, 88.6280215743708], [24.409939530419575, 88.62311817550902], [24.405043068435937, 88.62283116408821], [24.402514110856334, 88.62744738012154]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffa333", "fillOpacity": 0.3478422029694068, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_4466c20f8002ea3dcab85e8291f5e098.bindTooltip(
+                `<div>
+                     883cf43435fffff: 4.42
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_63914637c8a654e4a56ea25a0c62a636 = L.polygon(
+                [[24.412307123374323, 88.6280215743708], [24.417203314842258, 88.62830868649051], [24.41973182479538, 88.62369222833254], [24.417364194456262, 88.61878883041024], [24.412468091560406, 88.61850188970719], [24.409939530419575, 88.62311817550902]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f31", "fillOpacity": 0.35645368058760885, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_63914637c8a654e4a56ea25a0c62a636.bindTooltip(
+                `<div>
+                     883cf4343dfffff: 4.61
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_62156269f26c5fb21ba95c1dac83b058 = L.polygon(
+                [[24.412788221943472, 88.59946365136378], [24.41768414737609, 88.59975024922609], [24.42021162113166, 88.59513409973383], [24.41784322080689, 88.59023152512843], [24.412947384265447, 88.58994509869014], [24.410419859145602, 88.5945610754325]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6c22", "fillOpacity": 0.4652237635805656, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_62156269f26c5fb21ba95c1dac83b058.bindTooltip(
+                `<div>
+                     883cf43467fffff: 7.05
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_ab1d73d6a1c81ea209244c68bc838d79 = L.polygon(
+                [[24.3763016153226, 88.58303872655702], [24.3811989796083, 88.58332499251019], [24.383727055447864, 88.57870960360066], [24.38135781836299, 88.57380812166988], [24.37646054322768, 88.57352202710167], [24.373932416014878, 88.57813724307856]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb137", "fillOpacity": 0.3172511861460507, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_ab1d73d6a1c81ea209244c68bc838d79.bindTooltip(
+                `<div>
+                     883cf43501fffff: 3.74
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_073782b060a21fd7515a2457efb6be96 = L.polygon(
+                [[24.376142086417264, 88.5925558046176], [24.381039539746908, 88.59284224195333], [24.38356796069125, 88.5882267494992], [24.3811989796083, 88.58332499251019], [24.3763016153226, 88.58303872655702], [24.37377314306394, 88.5876540462096]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff651f", "fillOpacity": 0.4804041093730239, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_073782b060a21fd7515a2457efb6be96.bindTooltip(
+                `<div>
+                     883cf43503fffff: 7.38
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_efca05b1a5324b6b8735f9e8cca37d15 = L.polygon(
+                [[24.369034782249706, 88.57785107776435], [24.373932416014878, 88.57813724307856], [24.37646054322768, 88.57352202710167], [24.374091088050083, 88.5686208188052], [24.36919354350843, 88.56833482486857], [24.366665364908858, 88.5729498678501]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffba3a", "fillOpacity": 0.29816197904489083, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_efca05b1a5324b6b8735f9e8cca37d15.bindTooltip(
+                `<div>
+                     883cf43505fffff: 3.31
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_41ae0c64ea835875ec537ef72efcffd4 = L.polygon(
+                [[24.3688754201817, 88.58736770952015], [24.37377314306394, 88.5876540462096], [24.3763016153226, 88.58303872655702], [24.373932416014878, 88.57813724307856], [24.369034782249706, 88.57785107776435], [24.366506258663204, 88.58246622455262]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff912d", "fillOpacity": 0.3859937790988046, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_41ae0c64ea835875ec537ef72efcffd4.bindTooltip(
+                `<div>
+                     883cf43507fffff: 5.27
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_195e3214ab41da87340ec95370d29011 = L.polygon(
+                [[24.383727055447864, 88.57870960360066], [24.388624060998676, 88.57899579880952], [24.391151740292962, 88.57438034069368], [24.388782465443086, 88.56947886036923], [24.38388554907591, 88.56919283655503], [24.38135781836299, 88.57380812166988]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffad36", "fillOpacity": 0.32642610160597996, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_195e3214ab41da87340ec95370d29011.bindTooltip(
+                `<div>
+                     883cf43509fffff: 3.94
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_b35dde3965555e4e03e653f554e51bc6 = L.polygon(
+                [[24.38356796069125, 88.5882267494992], [24.388465055319312, 88.58851311610037], [24.390993079799173, 88.58389755432096], [24.388624060998676, 88.57899579880952], [24.383727055447864, 88.57870960360066], [24.3811989796083, 88.58332499251019]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f27", "fillOpacity": 0.4250266035139779, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_b35dde3965555e4e03e653f554e51bc6.bindTooltip(
+                `<div>
+                     883cf4350bfffff: 6.15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_cc912556121ed5a9d6baab6477a97e67 = L.polygon(
+                [[24.37646054322768, 88.57352202710167], [24.38135781836299, 88.57380812166988], [24.38388554907591, 88.56919283655503], [24.38151605607371, 88.56429162993496], [24.376618870195188, 88.56400570675407], [24.374091088050083, 88.5686208188052]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb739", "fillOpacity": 0.3032770249137249, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_cc912556121ed5a9d6baab6477a97e67.bindTooltip(
+                `<div>
+                     883cf4350dfffff: 3.43
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_080c5039e352704da55335f09dc95cf1 = L.polygon(
+                [[24.383247967541767, 88.6072621758447], [24.388145240005056, 88.60754888522321], [24.390673954790373, 88.60293311686705], [24.3883054483423, 88.59803081173919], [24.383408264743412, 88.59774427374813], [24.380879498716194, 88.60235986949671]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff641f", "fillOpacity": 0.4839154853063252, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_080c5039e352704da55335f09dc95cf1.bindTooltip(
+                `<div>
+                     883cf43511fffff: 7.46
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_a07819870e1ea8a4924385518563b9aa = L.polygon(
+                [[24.383087069023887, 88.61678045528608], [24.387984430245133, 88.61706733604962], [24.3905134901502, 88.61245146478035], [24.388145240005056, 88.60754888522321], [24.383247967541767, 88.6072621758447], [24.38071885645368, 88.61187787463757]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff962f", "fillOpacity": 0.3757913865719241, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_a07819870e1ea8a4924385518563b9aa.bindTooltip(
+                `<div>
+                     883cf43513fffff: 5.05
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_93f5232ed0d37767128c9f11a6d09093 = L.polygon(
+                [[24.37598195644906, 88.60207326078086], [24.380879498716194, 88.60235986949671], [24.383408264743412, 88.59774427374813], [24.381039539746908, 88.59284224195333], [24.376142086417264, 88.5925558046176], [24.373613269134648, 88.5971712276958]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff4c17", "fillOpacity": 0.5352858437221099, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_93f5232ed0d37767128c9f11a6d09093.bindTooltip(
+                `<div>
+                     883cf43515fffff: 8.61
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_be1043b7043c1b49f32303c2f853ee58 = L.polygon(
+                [[24.375821225355494, 88.611591094544], [24.38071885645368, 88.61187787463757], [24.383247967541767, 88.6072621758447], [24.380879498716194, 88.60235986949671], [24.37598195644906, 88.60207326078086], [24.373452794164447, 88.60668878703451]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7324", "fillOpacity": 0.45022244074439755, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_be1043b7043c1b49f32303c2f853ee58.bindTooltip(
+                `<div>
+                     883cf43517fffff: 6.71
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_2396e43de1466e5d1ce8bb6b3e299b48 = L.polygon(
+                [[24.390673954790373, 88.60293311686705], [24.39557086848046, 88.6032197555225], [24.398099186836745, 88.59860391765365], [24.39573064277822, 88.59370161380455], [24.390833817985847, 88.5934151465463], [24.3883054483423, 88.59803081173919]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff4515", "fillOpacity": 0.5510307487060022, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_2396e43de1466e5d1ce8bb6b3e299b48.bindTooltip(
+                `<div>
+                     883cf43519fffff: 8.96
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_43461766da2b7331e621bb60cd1ed2df = L.polygon(
+                [[24.3905134901502, 88.61245146478035], [24.395410492631594, 88.6127382748306], [24.397939156188528, 88.60812233392967], [24.39557086848046, 88.6032197555225], [24.390673954790373, 88.60293311686705], [24.388145240005056, 88.60754888522321]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff962f", "fillOpacity": 0.3756661044960812, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_43461766da2b7331e621bb60cd1ed2df.bindTooltip(
+                `<div>
+                     883cf4351bfffff: 5.04
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_7abde41b2d5e1cbb3d657fbe7b3ebfaf = L.polygon(
+                [[24.383408264743412, 88.59774427374813], [24.3883054483423, 88.59803081173919], [24.390833817985847, 88.5934151465463], [24.388465055319312, 88.58851311610037], [24.38356796069125, 88.5882267494992], [24.381039539746908, 88.59284224195333]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff4315", "fillOpacity": 0.5551042683109538, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_7abde41b2d5e1cbb3d657fbe7b3ebfaf.bindTooltip(
+                `<div>
+                     883cf4351dfffff: 9.05
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_a2f81fe7fc9f84b22bd4f05a31224c24 = L.polygon(
+                [[24.361767461842398, 88.57266380316572], [24.366665364908858, 88.5729498678501], [24.36919354350843, 88.56833482486857], [24.366823870429826, 88.56343389026004], [24.361926056660028, 88.56314799694589], [24.35939782666019, 88.56776286686934]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffc33d", "fillOpacity": 0.27786513457774775, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_a2f81fe7fc9f84b22bd4f05a31224c24.bindTooltip(
+                `<div>
+                     883cf43529fffff: 2.86
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_689354044cc3c3710ec4dbf8f6fb6735 = L.polygon(
+                [[24.361608266406535, 88.58217998850039], [24.366506258663204, 88.58246622455262], [24.369034782249706, 88.57785107776435], [24.366665364908858, 88.5729498678501], [24.361767461842398, 88.57266380316572], [24.359238886914596, 88.577278777027]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffbd3b", "fillOpacity": 0.29108848504549956, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_689354044cc3c3710ec4dbf8f6fb6735.bindTooltip(
+                `<div>
+                     883cf4352bfffff: 3.15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_d2862bfb77caa623d8bf3f8530332cd5 = L.polygon(
+                [[24.361288073429495, 88.60121349450434], [24.366186243747176, 88.60150007328515], [24.36871545724178, 88.59688471963352], [24.36634655163017, 88.59198295986515], [24.361448470289748, 88.5916965524474], [24.35891920557169, 88.5963117334342]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6720", "fillOpacity": 0.4776425579565863, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_d2862bfb77caa623d8bf3f8530332cd5.bindTooltip(
+                `<div>
+                     883cf43531fffff: 7.32
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_5f75bceb7e34485a7db8bf9cb00c5c2d = L.polygon(
+                [[24.361127075763356, 88.61073081416849], [24.3660253349518, 88.61101756430996], [24.368554893367424, 88.60640210760184], [24.366186243747176, 88.60150007328515], [24.361288073429495, 88.60121349450434], [24.358758463849323, 88.6058287786788]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff922d", "fillOpacity": 0.38417837431968216, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_5f75bceb7e34485a7db8bf9cb00c5c2d.bindTooltip(
+                `<div>
+                     883cf43533fffff: 5.23
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_ae6ff5e887661026234b7cb29211a581 = L.polygon(
+                [[24.36871545724178, 88.59688471963352], [24.373613269134648, 88.5971712276958], [24.376142086417264, 88.5925558046176], [24.37377314306394, 88.5876540462096], [24.3688754201817, 88.58736770952015], [24.36634655163017, 88.59198295986515]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff641f", "fillOpacity": 0.48307438611421794, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_ae6ff5e887661026234b7cb29211a581.bindTooltip(
+                `<div>
+                     883cf43539fffff: 7.44
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_94c0653b8b94d6eb4f37ce87055b122d = L.polygon(
+                [[24.368554893367424, 88.60640210760184], [24.373452794164447, 88.60668878703451], [24.37598195644906, 88.60207326078086], [24.373613269134648, 88.5971712276958], [24.36871545724178, 88.59688471963352], [24.366186243747176, 88.60150007328515]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff631f", "fillOpacity": 0.4856263739885266, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_94c0653b8b94d6eb4f37ce87055b122d.bindTooltip(
+                `<div>
+                     883cf4353bfffff: 7.50
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_7b56cc6712155ec1a53b050763adad55 = L.polygon(
+                [[24.361448470289748, 88.5916965524474], [24.36634655163017, 88.59198295986515], [24.3688754201817, 88.58736770952015], [24.366506258663204, 88.58246622455262], [24.361608266406535, 88.58217998850039], [24.35907934657263, 88.58679506604943]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7a26", "fillOpacity": 0.4360870280558643, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_7b56cc6712155ec1a53b050763adad55.bindTooltip(
+                `<div>
+                     883cf4353dfffff: 6.39
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_5c76c653e7e790542cb6a3990f3e48d1 = L.polygon(
+                [[24.39130979953002, 88.56486350616706], [24.396206356990884, 88.56514945921927], [24.39873329432582, 88.56053403598041], [24.396363725710863, 88.55563283288902], [24.39146725757324, 88.55534705124353], [24.388940268715388, 88.55996230128201]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffa533", "fillOpacity": 0.3438285777141411, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_5c76c653e7e790542cb6a3990f3e48d1.bindTooltip(
+                `<div>
+                     883cf43541fffff: 4.33
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_fe15c1035f5b172817157fc433514ee3 = L.polygon(
+                [[24.391151740292962, 88.57438034069368], [24.396048386970694, 88.57466646515027], [24.398575669593654, 88.57005093787875], [24.396206356990884, 88.56514945921927], [24.39130979953002, 88.56486350616706], [24.388782465443086, 88.56947886036923]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff892b", "fillOpacity": 0.4034037463329594, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_fe15c1035f5b172817157fc433514ee3.bindTooltip(
+                `<div>
+                     883cf43543fffff: 5.66
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_6aa7df45a8b124e21a2ade6dc1456768 = L.polygon(
+                [[24.384043441638227, 88.55967644886482], [24.388940268715388, 88.55996230128201], [24.39146725757324, 88.55534705124353], [24.38909747087851, 88.5504461220502], [24.384200733197737, 88.55016044103233], [24.381673692803357, 88.55477551780778]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb739", "fillOpacity": 0.3040775271824563, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_6aa7df45a8b124e21a2ade6dc1456768.bindTooltip(
+                `<div>
+                     883cf43545fffff: 3.44
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_1b74c8a36c1086f763e774aa6292f701 = L.polygon(
+                [[24.38388554907591, 88.56919283655503], [24.388782465443086, 88.56947886036923], [24.39130979953002, 88.56486350616706], [24.388940268715388, 88.55996230128201], [24.384043441638227, 88.55967644886482], [24.38151605607371, 88.56429162993496]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffaf36", "fillOpacity": 0.32229668410598566, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_1b74c8a36c1086f763e774aa6292f701.bindTooltip(
+                `<div>
+                     883cf43547fffff: 3.85
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_e9d6cf0d77bda9c5fa3e36723b21b945 = L.polygon(
+                [[24.39873329432582, 88.56053403598041], [24.403629492742237, 88.56081991826264], [24.40615603319927, 88.55620442603777], [24.403786426796152, 88.55130322479869], [24.39889031773615, 88.55101751393286], [24.396363725710863, 88.55563283288902]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6e22", "fillOpacity": 0.46159102282298237, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_e9d6cf0d77bda9c5fa3e36723b21b945.bindTooltip(
+                `<div>
+                     883cf43549fffff: 6.96
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_004907691b58bf6c41ed3a5932778b45 = L.polygon(
+                [[24.398575669593654, 88.57005093787875], [24.403471957260155, 88.57033699157508], [24.405998843085786, 88.56572139519854], [24.403629492742237, 88.56081991826264], [24.39873329432582, 88.56053403598041], [24.396206356990884, 88.56514945921927]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6620", "fillOpacity": 0.4779043484327742, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_004907691b58bf6c41ed3a5932778b45.bindTooltip(
+                `<div>
+                     883cf4354bfffff: 7.33
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_99f34da985c7f6de07f47bee84b48561 = L.polygon(
+                [[24.39146725757324, 88.55534705124353], [24.396363725710863, 88.55563283288902], [24.39889031773615, 88.55101751393286], [24.3965204931937, 88.54611658666188], [24.391624114485648, 88.5458309764254], [24.38909747087851, 88.5504461220502]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffab35", "fillOpacity": 0.3296452765715824, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_99f34da985c7f6de07f47bee84b48561.bindTooltip(
+                `<div>
+                     883cf4354dfffff: 4.02
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_fd294ba1b8533fbc4c453cf3debdab2d = L.polygon(
+                [[24.398099186836745, 88.59860391765365], [24.402995741615403, 88.59889048557805], [24.405523663416506, 88.59427457824715], [24.403155081759564, 88.58937227573544], [24.39825861591191, 88.58908587921798], [24.39573064277822, 88.59370161380455]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0d04", "fillOpacity": 0.6715478762764058, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_fd294ba1b8533fbc4c453cf3debdab2d.bindTooltip(
+                `<div>
+                     883cf43553fffff: 11.66
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_366122df0dab1dbe22eb3261811c2c15 = L.polygon(
+                [[24.390833817985847, 88.5934151465463], [24.39573064277822, 88.59370161380455], [24.39825861591191, 88.58908587921798], [24.395889815587413, 88.58418385017956], [24.390993079799173, 88.58389755432096], [24.388465055319312, 88.58851311610037]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7000000000000001, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_366122df0dab1dbe22eb3261811c2c15.bindTooltip(
+                `<div>
+                     883cf43557fffff: 14.45
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_0a64d4fd5f85287ab770f34ec5d89510 = L.polygon(
+                [[24.405523663416506, 88.59427457824715], [24.410419859145602, 88.5945610754325], [24.412947384265447, 88.58994509869014], [24.410578765022105, 88.58504279757445], [24.405682658257295, 88.5847564718058], [24.403155081759564, 88.58937227573544]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7000000000000001, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_0a64d4fd5f85287ab770f34ec5d89510.bindTooltip(
+                `<div>
+                     883cf4355bfffff: 13.64
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_9c9afd01f92c6583f0ba8c014241dca2 = L.polygon(
+                [[24.369351704020634, 88.55881895133525], [24.37424915923237, 88.55910477389195], [24.376776596288003, 88.55448976601653], [24.374406629624595, 88.54958910884105], [24.369509263849192, 88.54930345766662], [24.366981775288895, 88.55391829228468]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffad36", "fillOpacity": 0.3265045967847761, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_9c9afd01f92c6583f0ba8c014241dca2.bindTooltip(
+                `<div>
+                     883cf43561fffff: 3.94
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_1c99c7231dd2c2794de957b76d26c053 = L.polygon(
+                [[24.36919354350843, 88.56833482486857], [24.374091088050083, 88.5686208188052], [24.376618870195188, 88.56400570675407], [24.37424915923237, 88.55910477389195], [24.369351704020634, 88.55881895133525], [24.366823870429826, 88.56343389026004]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffc23c", "fillOpacity": 0.28079874960254964, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_1c99c7231dd2c2794de957b76d26c053.bindTooltip(
+                `<div>
+                     883cf43563fffff: 2.92
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_ecd0d6bb60f3fb9a14d855f66ac81f61 = L.polygon(
+                [[24.361926056660028, 88.56314799694589], [24.366823870429826, 88.56343389026004], [24.369351704020634, 88.55881895133525], [24.366981775288895, 88.55391829228468], [24.36208405092218, 88.55363257034311], [24.35955616587214, 88.55824733607884]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffc33d", "fillOpacity": 0.2787490453471726, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_ecd0d6bb60f3fb9a14d855f66ac81f61.bindTooltip(
+                `<div>
+                     883cf43567fffff: 2.88
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_0a37841be781bff847e1303694c689ac = L.polygon(
+                [[24.376776596288003, 88.55448976601653], [24.381673692803357, 88.55477551780778], [24.384200733197737, 88.55016044103233], [24.381830728614872, 88.54525978579063], [24.37693372156907, 88.5449742053913], [24.374406629624595, 88.54958910884105]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffc03c", "fillOpacity": 0.2854757832453031, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_0a37841be781bff847e1303694c689ac.bindTooltip(
+                `<div>
+                     883cf43569fffff: 3.03
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_a74c4fd90be9d44e73d08b45cbc3816b = L.polygon(
+                [[24.376618870195188, 88.56400570675407], [24.38151605607371, 88.56429162993496], [24.384043441638227, 88.55967644886482], [24.381673692803357, 88.55477551780778], [24.376776596288003, 88.55448976601653], [24.37424915923237, 88.55910477389195]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb237", "fillOpacity": 0.315250110774128, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_a74c4fd90be9d44e73d08b45cbc3816b.bindTooltip(
+                `<div>
+                     883cf4356bfffff: 3.69
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_17973236e10b95c0af93de1b605e0d87 = L.polygon(
+                [[24.375172288482688, 88.64966619553692], [24.38007027384009, 88.64995366111629], [24.382600764950347, 88.64533755264898], [24.380233321652252, 88.64043415061555], [24.375335424699863, 88.64014685640383], [24.372804882628554, 88.64476279285712]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9e31", "fillOpacity": 0.35797495528946477, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_17973236e10b95c0af93de1b605e0d87.bindTooltip(
+                `<div>
+                     883cf43581fffff: 4.65
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_49d4f5ffd8732ed672691537f17ecf10 = L.polygon(
+                [[24.375008550829666, 88.65918590975447], [24.379906624485553, 88.65947354669886], [24.382437460545663, 88.65485733643887], [24.38007027384009, 88.64995366111629], [24.375172288482688, 88.64966619553692], [24.37264140152035, 88.65428223391433]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9a30", "fillOpacity": 0.36680681540035764, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_49d4f5ffd8732ed672691537f17ecf10.bindTooltip(
+                `<div>
+                     883cf43583fffff: 4.85
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_5cc2e6d5e93847fef4761a4b02628c05 = L.polygon(
+                [[24.367906627280007, 88.64447542796775], [24.372804882628554, 88.64476279285712], [24.375335424699863, 88.64014685640383], [24.3729677623851, 88.63524372713735], [24.368069595514633, 88.63495653360835], [24.365539002468836, 88.63957229798467]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffab35", "fillOpacity": 0.32988417950568294, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_5cc2e6d5e93847fef4761a4b02628c05.bindTooltip(
+                `<div>
+                     883cf43585fffff: 4.02
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_f85c0986ddaa63485e290eab58ba8644 = L.polygon(
+                [[24.367743057800265, 88.65399469766712], [24.37264140152035, 88.65428223391433], [24.375172288482688, 88.64966619553692], [24.372804882628554, 88.64476279285712], [24.367906627280007, 88.64447542796775], [24.36537568940203, 88.64909129439955]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9b30", "fillOpacity": 0.3647823478536033, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_f85c0986ddaa63485e290eab58ba8644.bindTooltip(
+                `<div>
+                     883cf43587fffff: 4.80
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_104e452642c49cb107faffe35ea1568c = L.polygon(
+                [[24.382600764950347, 88.64533755264898], [24.387498391806552, 88.64562494755245], [24.390028486938174, 88.64100876904583], [24.387661006208017, 88.63610536771739], [24.38276346779031, 88.63581814419136], [24.380233321652252, 88.64043415061555]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb538", "fillOpacity": 0.3094008359101883, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_104e452642c49cb107faffe35ea1568c.bindTooltip(
+                `<div>
+                     883cf43589fffff: 3.56
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_5665d14ea7efc401ddc1b19cc4803f3f = L.polygon(
+                [[24.382437460545663, 88.65485733643887], [24.38733517573384, 88.6551449027172], [24.38986561589649, 88.65052862229886], [24.387498391806552, 88.64562494755245], [24.382600764950347, 88.64533755264898], [24.38007027384009, 88.64995366111629]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9d31", "fillOpacity": 0.3596683518916549, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_5665d14ea7efc401ddc1b19cc4803f3f.bindTooltip(
+                `<div>
+                     883cf4358bfffff: 4.69
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_09f64bea52c250679e6fb74b4c347624 = L.polygon(
+                [[24.375335424699863, 88.64014685640383], [24.380233321652252, 88.64043415061555], [24.38276346779031, 88.63581814419136], [24.38039576798388, 88.63091501570005], [24.37549795954306, 88.63062789285851], [24.3729677623851, 88.63524372713735]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffbe3b", "fillOpacity": 0.2890214921456855, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_09f64bea52c250679e6fb74b4c347624.bindTooltip(
+                `<div>
+                     883cf4358dfffff: 3.11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_6d6ed21d8af57826ca427610e2ba78af = L.polygon(
+                [[24.37484421167908, 88.66870599855298], [24.379742373526877, 88.6689938068598], [24.382273554514423, 88.66437749505756], [24.379906624485553, 88.65947354669886], [24.375008550829666, 88.65918590975447], [24.372477318998726, 88.66380204980557]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7524", "fillOpacity": 0.44596442687864124, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_6d6ed21d8af57826ca427610e2ba78af.bindTooltip(
+                `<div>
+                     883cf43595fffff: 6.61
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_de3175dda9fe44bc12fb1420ffae8205 = L.polygon(
+                [[24.382273554514423, 88.66437749505756], [24.38717135792805, 88.66466523270817], [24.389702143099363, 88.6600488506286], [24.38733517573384, 88.6551449027172], [24.382437460545663, 88.65485733643887], [24.379906624485553, 88.65947354669886]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb338", "fillOpacity": 0.312287731177709, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_de3175dda9fe44bc12fb1420ffae8205.bindTooltip(
+                `<div>
+                     883cf4359dfffff: 3.63
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_4ae541f371dab350ddca9460e191b071 = L.polygon(
+                [[24.353210605186216, 88.64361339331964], [24.358109488500265, 88.6439007281995], [24.360640477307275, 88.63928503377625], [24.358272633730664, 88.63438217654384], [24.353373838934278, 88.63409501300731], [24.350842799184843, 88.63871053535908]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffbc3b", "fillOpacity": 0.2929352236813314, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_4ae541f371dab350ddca9460e191b071.bindTooltip(
+                `<div>
+                     883cf435a1fffff: 3.19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_c0e355759e6ff77cf9f069afbfa8abe0 = L.polygon(
+                [[24.35304677051281, 88.65313214897967], [24.357945742237927, 88.65341965520031], [24.360477075795874, 88.64880385884054], [24.358109488500265, 88.6439007281995], [24.353210605186216, 88.64361339331964], [24.350679220744706, 88.64822901773925]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffbd3b", "fillOpacity": 0.2914519500600048, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_c0e355759e6ff77cf9f069afbfa8abe0.bindTooltip(
+                `<div>
+                     883cf435a3fffff: 3.16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_95d588bb91808a99043e8bf1d96dacf0 = L.polygon(
+                [[24.345779979416896, 88.64794161219599], [24.350679220744706, 88.64822901773925], [24.353210605186216, 88.64361339331964], [24.350842799184843, 88.63871053535908], [24.34594364634116, 88.63842330114933], [24.343412211002722, 88.64303875356586]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffca3f", "fillOpacity": 0.2634102062097832, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_95d588bb91808a99043e8bf1d96dacf0.bindTooltip(
+                `<div>
+                     883cf435a7fffff: 2.53
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_55827998e979608fc6de6b548d44b844 = L.polygon(
+                [[24.360640477307275, 88.63928503377625], [24.365539002468836, 88.63957229798467], [24.368069595514633, 88.63495653360835], [24.365701714374755, 88.63005367716269], [24.360803277764344, 88.6297665843074], [24.358272633730664, 88.63438217654384]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb83a", "fillOpacity": 0.30111938774696667, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_55827998e979608fc6de6b548d44b844.bindTooltip(
+                `<div>
+                     883cf435a9fffff: 3.38
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_1ab9f68b5dca15ed4c21bda100530a97 = L.polygon(
+                [[24.360477075795874, 88.64880385884054], [24.36537568940203, 88.64909129439955], [24.367906627280007, 88.64447542796775], [24.365539002468836, 88.63957229798467], [24.360640477307275, 88.63928503377625], [24.358109488500265, 88.6439007281995]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb137", "fillOpacity": 0.3160798520278109, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_1ab9f68b5dca15ed4c21bda100530a97.bindTooltip(
+                `<div>
+                     883cf435abfffff: 3.71
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_b946294a63eb6c795d806bc075d4a0dc = L.polygon(
+                [[24.353373838934278, 88.63409501300731], [24.358272633730664, 88.63438217654384], [24.360803277764344, 88.6297665843074], [24.358435177990966, 88.62486400073648], [24.353536471818828, 88.62457700854583], [24.35100577678384, 88.62919242857947]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffc73e", "fillOpacity": 0.2707748728815639, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_b946294a63eb6c795d806bc075d4a0dc.bindTooltip(
+                `<div>
+                     883cf435adfffff: 2.70
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_1895423daa75a004bc9bc69d257ba38f = L.polygon(
+                [[24.36014846936303, 88.66784263374238], [24.36504725953861, 88.66813041199478], [24.36757888701367, 88.66351434220316], [24.36521177511252, 88.65861066590406], [24.36031307316835, 88.65832305899706], [24.35778139488192, 88.66293895704295]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff8b2b", "fillOpacity": 0.3992193015149098, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_1895423daa75a004bc9bc69d257ba38f.bindTooltip(
+                `<div>
+                     883cf435b1fffff: 5.57
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_8bcc85e3a30ed4d872894eb16d3539fe = L.polygon(
+                [[24.36757888701367, 88.66351434220316], [24.372477318998726, 88.66380204980557], [24.375008550829666, 88.65918590975447], [24.37264140152035, 88.65428223391433], [24.367743057800265, 88.65399469766712], [24.36521177511252, 88.65861066590406]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff8128", "fillOpacity": 0.4214730807274092, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_8bcc85e3a30ed4d872894eb16d3539fe.bindTooltip(
+                `<div>
+                     883cf435b9fffff: 6.07
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_f7b99772ca05b06c3ea4b01d4378e35e = L.polygon(
+                [[24.367414114858583, 88.67303436107231], [24.372312635002004, 88.67332224002732], [24.37484421167908, 88.66870599855298], [24.372477318998726, 88.66380204980557], [24.36757888701367, 88.66351434220316], [24.36504725953861, 88.66813041199478]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff601e", "fillOpacity": 0.4928157840360904, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_f7b99772ca05b06c3ea4b01d4378e35e.bindTooltip(
+                `<div>
+                     883cf435bbfffff: 7.66
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_767cdd4a7d8eea1df7b1c1d857b4d498 = L.polygon(
+                [[24.36031307316835, 88.65832305899706], [24.36521177511252, 88.65861066590406], [24.367743057800265, 88.65399469766712], [24.36537568940203, 88.64909129439955], [24.360477075795874, 88.64880385884054], [24.357945742237927, 88.65341965520031]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffa032", "fillOpacity": 0.3546511570976927, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_767cdd4a7d8eea1df7b1c1d857b4d498.bindTooltip(
+                `<div>
+                     883cf435bdfffff: 4.57
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_c65ed53f72f4f5f027ab279e267cc514 = L.polygon(
+                [[24.390190756286312, 88.63148929137287], [24.395087936030947, 88.63177644420519], [24.39761728992308, 88.62716029799097], [24.395249515169183, 88.62225717122587], [24.390352424002938, 88.62197018978333], [24.387823019000187, 88.62658616371536]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffbc3b", "fillOpacity": 0.2927448199199621, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_c65ed53f72f4f5f027ab279e267cc514.bindTooltip(
+                `<div>
+                     883cf435c1fffff: 3.19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_6aee2e69f83944c847431bdac555b5dc = L.polygon(
+                [[24.390028486938174, 88.64100876904583], [24.39492575515474, 88.6412960932654], [24.39745545418124, 88.63667984477003], [24.395087936030947, 88.63177644420519], [24.390190756286312, 88.63148929137287], [24.387661006208017, 88.63610536771739]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9c31", "fillOpacity": 0.3622579961397417, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_6aee2e69f83944c847431bdac555b5dc.bindTooltip(
+                `<div>
+                     883cf435c3fffff: 4.74
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_f574b365bceb93788cfbe44d8ee996e0 = L.polygon(
+                [[24.382925569127462, 88.62629911156932], [24.387823019000187, 88.62658616371536], [24.390352424002938, 88.62197018978333], [24.387984430245133, 88.61706733604962], [24.383087069023887, 88.61678045528608], [24.380557612896983, 88.62139625687301]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffd442", "fillOpacity": 0.2423172759464172, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_f574b365bceb93788cfbe44d8ee996e0.bindTooltip(
+                `<div>
+                     883cf435c5fffff: 2.06
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_2a8fee5fe95d22f0d3805c4be90b500a = L.polygon(
+                [[24.38276346779031, 88.63581814419136], [24.387661006208017, 88.63610536771739], [24.390190756286312, 88.63148929137287], [24.387823019000187, 88.62658616371536], [24.382925569127462, 88.62629911156932], [24.38039576798388, 88.63091501570005]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffc03c", "fillOpacity": 0.2852514059680663, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_2a8fee5fe95d22f0d3805c4be90b500a.bindTooltip(
+                `<div>
+                     883cf435c7fffff: 3.02
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_0138e570e2daf4cc4ae011309895a225 = L.polygon(
+                [[24.39761728992308, 88.62716029799097], [24.402514110856334, 88.62744738012154], [24.405043068435937, 88.62283116408821], [24.402675256226235, 88.61792803827413], [24.397778523904755, 88.61764112754312], [24.395249515169183, 88.62225717122587]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffa534", "fillOpacity": 0.3422933987483297, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_0138e570e2daf4cc4ae011309895a225.bindTooltip(
+                `<div>
+                     883cf435c9fffff: 4.30
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_cfc01ec0e632f2c05e70013e061371f4 = L.polygon(
+                [[24.39745545418124, 88.63667984477003], [24.402352363619844, 88.63696709829767], [24.404881666414823, 88.63235077986417], [24.402514110856334, 88.62744738012154], [24.39761728992308, 88.62716029799097], [24.395087936030947, 88.63177644420519]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffd442", "fillOpacity": 0.24169255580435875, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_cfc01ec0e632f2c05e70013e061371f4.bindTooltip(
+                `<div>
+                     883cf435cbfffff: 2.05
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_b2c43995cbefaf5825c22b0f69e38723 = L.polygon(
+                [[24.390352424002938, 88.62197018978333], [24.395249515169183, 88.62225717122587], [24.397778523904755, 88.61764112754312], [24.395410492631594, 88.6127382748306], [24.3905134901502, 88.61245146478035], [24.387984430245133, 88.61706733604962]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffcf41", "fillOpacity": 0.2521268172790447, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_b2c43995cbefaf5825c22b0f69e38723.bindTooltip(
+                `<div>
+                     883cf435cdfffff: 2.28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_ab685683153fdad1b2caa28bef139455 = L.polygon(
+                [[24.38986561589649, 88.65052862229886], [24.394762972478503, 88.65081611790312], [24.397293016617155, 88.64619976737706], [24.39492575515474, 88.6412960932654], [24.390028486938174, 88.64100876904583], [24.387498391806552, 88.64562494755245]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7b26", "fillOpacity": 0.4332010011005032, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_ab685683153fdad1b2caa28bef139455.bindTooltip(
+                `<div>
+                     883cf435d5fffff: 6.33
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_c18e4e30cf12090e7e888ba4145179b5 = L.polygon(
+                [[24.368231962566053, 88.62543801509219], [24.37313004085189, 88.62572503725822], [24.375659893074236, 88.6211093054042], [24.37329171809096, 88.61620672372295], [24.36839372849628, 88.61591987292235], [24.365863825181723, 88.62053543243678]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffc43d", "fillOpacity": 0.2770753176408851, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_c18e4e30cf12090e7e888ba4145179b5.bindTooltip(
+                `<div>
+                     883cf435e1fffff: 2.84
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_876932fc03b0bfaf814986e68330ffa9 = L.polygon(
+                [[24.368069595514633, 88.63495653360835], [24.3729677623851, 88.63524372713735], [24.37549795954306, 88.63062789285851], [24.37313004085189, 88.62572503725822], [24.368231962566053, 88.62543801509219], [24.365701714374755, 88.63005367716269]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffc23c", "fillOpacity": 0.28086807989357243, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_876932fc03b0bfaf814986e68330ffa9.bindTooltip(
+                `<div>
+                     883cf435e3fffff: 2.92
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_f367f8de9a51814fea7efc7e7c2f1a88 = L.polygon(
+                [[24.36096547722903, 88.62024851093715], [24.365863825181723, 88.62053543243678], [24.36839372849628, 88.61591987292235], [24.3660253349518, 88.61101756430996], [24.361127075763356, 88.61073081416849], [24.358597121343145, 88.61534620128047]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb739", "fillOpacity": 0.30429201744569456, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_f367f8de9a51814fea7efc7e7c2f1a88.bindTooltip(
+                `<div>
+                     883cf435e5fffff: 3.45
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_2ffe059dd22c8f1faa413794ff114549 = L.polygon(
+                [[24.360803277764344, 88.6297665843074], [24.365701714374755, 88.63005367716269], [24.368231962566053, 88.62543801509219], [24.365863825181723, 88.62053543243678], [24.36096547722903, 88.62024851093715], [24.358435177990966, 88.62486400073648]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffcc40", "fillOpacity": 0.25839589160146487, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_2ffe059dd22c8f1faa413794ff114549.bindTooltip(
+                `<div>
+                     883cf435e7fffff: 2.42
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_634d22e5fd44160588ae102d2b8a418a = L.polygon(
+                [[24.375659893074236, 88.6211093054042], [24.380557612896983, 88.62139625687301], [24.383087069023887, 88.61678045528608], [24.38071885645368, 88.61187787463757], [24.375821225355494, 88.611591094544], [24.37329171809096, 88.61620672372295]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffa634", "fillOpacity": 0.3417708239817415, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_634d22e5fd44160588ae102d2b8a418a.bindTooltip(
+                `<div>
+                     883cf435e9fffff: 4.29
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_14bb5cb851cbd7df89d9f0892d369312 = L.polygon(
+                [[24.37549795954306, 88.63062789285851], [24.38039576798388, 88.63091501570005], [24.382925569127462, 88.62629911156932], [24.380557612896983, 88.62139625687301], [24.375659893074236, 88.6211093054042], [24.37313004085189, 88.62572503725822]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffc33d", "fillOpacity": 0.27771950107312215, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_14bb5cb851cbd7df89d9f0892d369312.bindTooltip(
+                `<div>
+                     883cf435ebfffff: 2.85
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_4fd50fbf3abeeafdbd1ac96d6a3fe310 = L.polygon(
+                [[24.36839372849628, 88.61591987292235], [24.37329171809096, 88.61620672372295], [24.375821225355494, 88.611591094544], [24.373452794164447, 88.60668878703451], [24.368554893367424, 88.60640210760184], [24.3660253349518, 88.61101756430996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff8f2c", "fillOpacity": 0.3910431146287653, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_97422ce34425efb1df2b3294380b8d0b);
+        
+    
+            polygon_4fd50fbf3abeeafdbd1ac96d6a3fe310.bindTooltip(
+                `<div>
+                     883cf435edfffff: 5.39
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
