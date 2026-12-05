@@ -1,5 +1,7 @@
 # dengue-alert-benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24864833.svg)](https://doi.org/10.5281/zenodo.24864833)
+
 Code, configuration and results of a benchmark of outbreak alert rules for dengue surveillance in the
 12 city corporations of Bangladesh. It asks what reports from the community (patients, participating
 diagnostic centres and citizens) add to detectors that run on hospital-based counts, when the reports
@@ -185,6 +187,12 @@ It is a research prototype, not a production system.
 - Facility participation, citizen uptake, fake-report rates and diary attrition are assumptions; values
   marked `assumption` in `parameters.yaml` have no published Bangladeshi estimate.
 - Bogura (the 13th city corporation since May 2026) is not included: no open boundary yet.
+
+## Archive
+
+Release v1.0.0 is archived on Zenodo: [doi:10.5281/zenodo.24864833](https://doi.org/10.5281/zenodo.24864833).
+The concept DOI [10.5281/zenodo.24864832](https://doi.org/10.5281/zenodo.24864832) always resolves to the
+latest archived release.
 
 ## Data sources and licences
 
