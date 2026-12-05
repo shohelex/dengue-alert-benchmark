@@ -48,6 +48,7 @@ on the privacy layer (home inference, membership inference).
 | `data/scripts/` | Scripts that download and prepare the real inputs into `data/raw/` |
 | `data/synthetic/` | Generated datasets (`small`, `large`) |
 | `prototype/outputs/` | Results; `final/` holds the final runs |
+| `docs/ANALYSIS_PLAN.md` | The analysis plan, fixed and approved before the final runs |
 
 ## Installation
 
@@ -146,7 +147,9 @@ python -I prototype/run_realcheck.py <out_dir> --ears-k 5.5 --rt-q 0.99        #
 
 ## Results
 
-`prototype/outputs/final/` holds the final runs; its `README.md` describes each folder.
+`prototype/outputs/final/` holds the final runs; its `README.md` describes each folder. The research
+questions, primary endpoints, seeds, decision rules and the pilot results seen beforehand were fixed in
+[`docs/ANALYSIS_PLAN.md`](docs/ANALYSIS_PLAN.md) before any final run.
 
 | Folder | Contents |
 |---|---|
