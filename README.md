@@ -1,6 +1,6 @@
 # dengue-alert-benchmark
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24865167.svg)](https://doi.org/10.5281/zenodo.24865167)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25694260.svg)](https://doi.org/10.5281/zenodo.25694260)
 
 Code, configuration and results of a benchmark of outbreak alert rules for dengue surveillance in the
 12 city corporations of Bangladesh. It asks what reports from the community (patients, participating
@@ -265,7 +265,8 @@ It is a research prototype, not a production system.
 
 ## Archive
 
-Release v1.1.0 adds the post hoc analyses; release v1.0.1 is archived on Zenodo:
+Release v1.1.0, which adds the post hoc analyses, is archived on Zenodo:
+[doi:10.5281/zenodo.25694260](https://doi.org/10.5281/zenodo.25694260); release v1.0.1:
 [doi:10.5281/zenodo.24865167](https://doi.org/10.5281/zenodo.24865167). The concept DOI
 [10.5281/zenodo.24864832](https://doi.org/10.5281/zenodo.24864832) always resolves to the latest archived release.
 
