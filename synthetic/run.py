@@ -170,6 +170,8 @@ def main(config_path):
                 "years": run.years, "cities": run.cities, "national_series_source": nat_source,
                 "census_source": "data/raw/population (census table)" if census else "fallback in cities.yaml",
                 "boundaries_available": sorted(boundaries), "groups": {}, "calibration": []}
+    if run.param_overrides:
+        manifest["param_overrides"] = run.param_overrides
     seq_groups = master.spawn(len(groups))
     only = [x for x in os.environ.get("DENGUESIM_ONLY_GROUPS", "").split(",") if x]
     for g, seq in zip(groups, seq_groups):
@@ -297,6 +299,8 @@ def main_combine(config_path):
                 "years": run.years, "cities": run.cities, "national_series_source": nat_source,
                 "census_source": "data/raw/population (census table)" if census else "fallback in cities.yaml",
                 "boundaries_available": sorted(load_boundaries()), "groups": {}, "calibration": []}
+    if run.param_overrides:
+        manifest["param_overrides"] = run.param_overrides
     groups = list(dict.fromkeys(cities_cfg["cities"][k]["group"] for k in run.cities))
     missing = [f"{y}_{g}" for g in groups for y in run.years
                if not ((parts_dir / f"reports_{y}_{g}.parquet").exists() and (parts_dir / f"calib_{y}_{g}.json").exists())]

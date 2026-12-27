@@ -1,0 +1,32 @@
+\documentclass[border=1mm]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\begin{document}
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\fontsize{8}{9.5}\selectfont, minimum height=9mm, inner sep=3pt},
+  arrow/.style={-{Stealth[length=2mm]}, thick},
+  node distance=5mm and 5mm]
+\node[box, fill=blue!8, text width=27mm] (dc) {Diagnostic centre\\(test result, staff entry)};
+\node[box, fill=blue!8, text width=27mm, below=of dc] (pt) {Patient\\(one-time code)};
+\node[box, fill=orange!12, text width=27mm, below=of pt] (cc) {Citizen\\(cases,\\breeding sites)};
+\node[box, fill=gray!10, text width=24mm, right=10mm of pt] (api) {Ingestion API\\(validation, roles)};
+\node[box, fill=green!12, text width=27mm, right=7mm of api] (priv) {Privacy layer:\\pseudonyms,\\location noise};
+\node[box, fill=gray!10, text width=24mm, above=of priv] (store) {Protected\\store};
+\node[box, fill=yellow!20, text width=27mm, below=of priv] (ana) {Alert rules,\\weekly\\release};
+\node[box, fill=red!8, text width=27mm, below=13mm of ana] (off) {Health officer:\\alerts, records};
+\node[box, fill=red!8, text width=24mm, left=7mm of off] (pub) {Public: noisy,\\suppressed maps};
+\draw[arrow] (dc) -- (api);
+\draw[arrow] (pt) -- (api);
+\draw[arrow] (cc) -- (api);
+\draw[arrow] (api) -- (priv);
+\draw[arrow] (priv) -- (store);
+\draw[arrow] (store.east) -- ++(3mm,0) |- (ana.east);
+\draw[arrow] (ana.south) -- (off.north);
+\draw[arrow] (ana.south) ++(0,-8mm) -| (pub.north);
+\begin{scope}[on background layer]
+\node[draw, dashed, rounded corners, fit=(api)(priv)(store)(ana), inner sep=3mm, label={[font=\fontsize{8}{9.5}\selectfont]above:Protected service}] {};
+\end{scope}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,11 @@
+# Job lists of design item 8 as run (after the rebalancing of 19:54-19:55); the lists themselves stay on the VMs.
+# list  lines  md5
+large_gold_1  1116  bd04a4958ca569b6c796f9b1e8917232
+large_gold_2  1126  90105b2b09540c3909db174f3a5f4740
+large_silver_1  1684  8f04c97545588d104c8eeaf88d1b2066
+large_silver_2  1699  7221df0024649a9bb5376d5341f5f595
+small_1  507  f5657f9f20bbc93cd36e73baf86671dd
+small_2  558  ec4ecf7016c6b44d94b365a91bc43662
+small_3  510  e66c5ae0dca0be6e4e945d0f322a2306
+# all seven lists: 7200 lines, 7200 unique jobs, 7200 unique manifests
+# before the rebalancing: 7200 unique jobs; same set as after: yes

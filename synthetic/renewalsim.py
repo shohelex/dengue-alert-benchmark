@@ -202,6 +202,9 @@ def eid_export(cfg, dhaka_weekly, year):
     return out
 
 
+SWEEP_STREAM = 10 ** 6
+
+
 def run(cfg, out_dir, seed):
     t0 = time.time()
     root = np.random.SeedSequence(seed)
@@ -213,6 +216,8 @@ def run(cfg, out_dir, seed):
     order = list(DHAKA) + [c for c in cfg["cities"] if c not in DHAKA]
     seqs = dict(zip(order, root.spawn(len(order))))
     reports, truths, latents, calib, counter = [], [], [], [], 0
+    overrides = {k: float(cfg[f"{k}_override"]) for k in ("citizen_ses_log_ratio", "ofi_per_person_year")
+                 if cfg.get(f"{k}_override") is not None}
     dhaka_weekly = {y: np.zeros((4, WEEKS)) for y in cfg["years"]}
     for city in order:
         cc = cells[cells["city"] == city].reset_index(drop=True)
@@ -232,6 +237,9 @@ def run(cfg, out_dir, seed):
             if city in DHAKA:
                 dhaka_weekly[year] += inf.sum(axis=1)
             rep, tr = report_rows(city, year, inf, sec, cc, ses, fc, cfg, rng_city, counter)
+            if overrides:
+                rep, tr = report_rows(city, year, inf, sec, cc, ses, fc, {**cfg, **overrides},
+                                      np.random.default_rng([base_seed, SWEEP_STREAM]), counter)
             counter += len(rep)
             reports.append(rep)
             truths.append(tr)
@@ -263,8 +271,17 @@ def main():
     ap.add_argument("config")
     ap.add_argument("out_dir")
     ap.add_argument("--seed", type=int, default=7001)
+    ap.add_argument("--citizen-ses-log-ratio", type=float, default=None,
+                    help="sensitivity run: income gradient of citizen reports, with the epidemics of the run without it")
+    ap.add_argument("--ofi-per-person-year", type=float, default=None,
+                    help="sensitivity run: rate of other febrile illness that reaches care or an app, with the epidemics "
+                         "of the run without it (post hoc, 26 December 2026)")
     a = ap.parse_args()
     cfg = yaml.safe_load(Path(a.config).read_text(encoding="utf-8"))
+    if a.citizen_ses_log_ratio is not None:
+        cfg["citizen_ses_log_ratio_override"] = a.citizen_ses_log_ratio
+    if a.ofi_per_person_year is not None:
+        cfg["ofi_per_person_year_override"] = a.ofi_per_person_year
     run(cfg, a.out_dir, a.seed)
 
 

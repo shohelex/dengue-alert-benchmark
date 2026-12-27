@@ -95,3 +95,39 @@ def test_small_run_writes_the_tables_the_prototype_reads(tmp_path):
     assert set(rep["case_status"]) <= {"confirmed", "suspected", "discarded"}
     assert {"true_new_symptomatic_onsets", "ses_index", "week_start", "h3_cell"} <= set(lat.columns)
     assert set(rep["city"]) <= {"sylhet", "barishal", "dhaka_north", "dhaka_south"}
+
+
+def test_gradient_override_keeps_the_epidemics_and_changes_only_the_reports(tmp_path):
+    cfg = dict(CFG, cities=["barishal"], years=[2022, 2023], calibration_iterations=4)
+    rs.run(cfg, tmp_path / "base", 7001)
+    rs.run(dict(cfg, citizen_ses_log_ratio_override=0.0), tmp_path / "flat", 7001)
+    rs.run(dict(cfg, citizen_ses_log_ratio_override=1.2), tmp_path / "steep", 7001)
+    lat = {k: pd.read_parquet(tmp_path / k / "latent_cell_week.parquet") for k in ("base", "flat", "steep")}
+    pd.testing.assert_frame_equal(lat["base"], lat["flat"])
+    pd.testing.assert_frame_equal(lat["base"], lat["steep"])
+    ses = lat["base"].drop_duplicates("h3_cell").set_index("h3_cell")["ses_index"]
+
+    def citizen_share_in_richer_half(name):
+        rep = pd.read_parquet(tmp_path / name / "reports.parquet")
+        rep = rep[rep["stream"] == "citizen"]
+        cell = pd.Series([rs.h3.latlng_to_cell(a, b, 8) for a, b in zip(rep["lat"], rep["lon"])])
+        return float((cell.map(ses) > ses.median()).mean())
+
+    assert citizen_share_in_richer_half("flat") < citizen_share_in_richer_half("base") < citizen_share_in_richer_half("steep")
+    n_fac = {k: int((pd.read_parquet(tmp_path / k / "reports.parquet")["stream"] == "facility").sum()) for k in lat}
+    assert abs(n_fac["flat"] - n_fac["base"]) < 0.2 * n_fac["base"]
+
+
+def test_ofi_override_keeps_the_epidemics_and_lowers_the_dengue_share(tmp_path):
+    cfg = dict(CFG, cities=["barishal"], years=[2022, 2023], calibration_iterations=4)
+    rs.run(cfg, tmp_path / "base", 7001)
+    rs.run(dict(cfg, ofi_per_person_year_override=3 * cfg["ofi_per_person_year"]), tmp_path / "noisy", 7001)
+    lat = {k: pd.read_parquet(tmp_path / k / "latent_cell_week.parquet") for k in ("base", "noisy")}
+    pd.testing.assert_frame_equal(lat["base"], lat["noisy"])
+
+    def dengue_share(name):
+        rep = pd.read_parquet(tmp_path / name / "reports.parquet")
+        truth = pd.read_parquet(tmp_path / name / "ground_truth.parquet")
+        return float(rep.merge(truth, on="report_id")["true_condition"].eq("dengue").mean())
+
+    assert dengue_share("noisy") < dengue_share("base")

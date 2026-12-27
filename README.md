@@ -42,13 +42,14 @@ on the privacy layer (home inference, membership inference).
 | `prototype/dengue_alerts/` | The package: detectors, privacy layer, federated detection, benchmark harness, equity audit, replay, attacks, forecasting, API |
 | `prototype/run_*.py`, `prototype/aggregate_benchmark.py` | Drivers of the benchmark and the side analyses |
 | `prototype/real_forecast.py`, `prototype/score_prospective.py` | Real-data forecast backtests, a frozen prospective forecast, and its later scoring |
-| `prototype/cloud/` | Job lists, worker and post-processing scripts of the final multi-VM runs; MD5 checksums of the generator data used |
+| `prototype/cloud/` | Job lists, worker and post-processing scripts of the final multi-VM runs; MD5 checksums of the generator data used; the designs of the post hoc analyses (`README.md`) and their run scripts (`gradient_sweep.sh`, `posthoc_27dec/`) |
 | `prototype/deploy/` | Dockerfile and compose file for the API (not tested with Docker) |
 | `prototype/tests/`, `synthetic/tests/` | Test suites |
 | `data/scripts/` | Scripts that download and prepare the real inputs into `data/raw/` |
 | `data/synthetic/` | Generated datasets (`small`, `large`) |
 | `prototype/outputs/` | Results; `final/` holds the final runs |
 | `docs/ANALYSIS_PLAN.md` | The analysis plan, fixed and approved before the final runs |
+| `paper/tools/` | Pooling over cities (`make_results.py`), the readings of the post hoc designs, and the scripts that draw the tables and figures |
 
 ## Installation
 
@@ -161,10 +162,81 @@ questions, primary endpoints, seeds, decision rules and the pilot results seen b
 | `side/equity_<generator>_<onset>` | Equity audit |
 | `side/replay` | Recife replay, 1,000 replicates |
 | `side/attacks` | Attacks on the privacy layer |
+| `A_main_eps1.5/fixed_counts*.csv` | Cluster rules at their own counts (post hoc) |
+| `side_gradient/` | Equity audit with the income gradient of reporting varied, and at one false-alarm rate (post hoc) |
+| `posthoc_laptop/` | Post hoc analyses: four ceilings on false alarms and alert workload, the equity gap corrected for chance, the share of case reports that are dengue, and new datasets of both generators |
 
 Each benchmark folder holds `in_sample.csv`, `cross_fitted.csv` (primary), `paired_vs_reference.csv`,
 `paired_vs_central_z.csv`, `seeds_needed.csv` and `summary.md`. The other folders in
 `prototype/outputs/` are earlier pilot and development runs; their `manifest.json` files say so.
+
+## Post hoc analyses
+
+The analyses added in release v1.1.0 are not in the analysis plan. Each design was written before its results, in
+`prototype/cloud/README.md` (the gradient runs, and items 0 to 8); `prototype/outputs/final/posthoc_laptop/RUN_LOG.md`
+records every step with its time and checksums, including the SHA-256 of each design item, and
+`prototype/outputs/final/README.md` lists the output folders. Each `RESULTS_*.md` in `posthoc_laptop/` reports one
+analysis.
+
+### Datasets
+
+The new datasets are not included. They are regenerated from the code, configurations and seeds, and must match
+`prototype/cloud/data_checksums_gradient.md5` and `prototype/cloud/data_checksums_posthoc.md5`:
+
+```bash
+# generator 2: other febrile illness per person-year (0.0854, 0.1239, 0.1697) and new seeds (7002, 7003)
+python -I synthetic/renewalsim.py synthetic/configs/renewal.yaml <out_dir>/renewal_ofi0.1239 --seed 7001 --ofi-per-person-year 0.1239
+python -I synthetic/renewalsim.py synthetic/configs/renewal.yaml <out_dir>/renewal_s7002 --seed 7002
+python -I synthetic/renewalsim.py synthetic/configs/renewal.yaml <out_dir>/renewal_s7002_ofi0.1239 --seed 7002 --ofi-per-person-year 0.1239
+# generator 1: lower rate of other febrile illness and new seeds
+python -I synthetic/run.py synthetic/configs/large_ofi0.1453.yaml
+python -I synthetic/run.py synthetic/configs/large_s20261021.yaml
+python -I synthetic/run.py synthetic/configs/large_s20261022.yaml
+```
+
+The gradient datasets come from `synthetic/configs/large_gradient_x*.yaml` and from `renewalsim.py --citizen-ses-log-ratio`,
+as run by `prototype/cloud/gradient_sweep.sh`.
+
+### Runs
+
+Each dataset gets the main benchmark (100 seeds, 12 cities) through `prototype/run_benchmark_counted.py`, which takes the
+arguments of `run_benchmark.py` and also writes the false alarms of every threshold. The job lists and the worker of
+the runs on the VMs are in `prototype/cloud/posthoc_27dec/`. `prototype/run_equity_alarms.py` takes the arguments of
+`run_equity.py` and keeps the weekly alarms.
+
+```bash
+python -I prototype/aggregate_benchmark.py <runs>/<dataset>
+python -I prototype/tabulate_amoc.py <runs>/<dataset> <dataset_dir>/cells.csv <out_dir>
+python -I prototype/plot_amoc.py <amoc_dir> <out_prefix>
+python -I prototype/tabulate_equity_chance.py <out_dir> <audit_dir> [<audit_dir> ...]
+python -I prototype/tabulate_gradient_sweep.py prototype/outputs/final/side_gradient
+python -I prototype/tabulate_fixed_counts.py <runs>/A_main_eps1.5 [out.csv]
+```
+
+The per-seed outputs of the runs are not included; the aggregates are in `prototype/outputs/final/`.
+
+### Readings, tables and figures
+
+These read only the files in this repository (run from the repository root):
+
+```bash
+python -I paper/tools/outcome_ofi.py .                # reading of item 5
+python -I paper/tools/outcome_item6.py .              # items 6, 7 and 8 likewise
+python -I paper/tools/write_results8.py .             # rewrites posthoc_laptop/RESULTS_replication.md (also 6 and 7)
+python -I paper/tools/tabulate_post_hoc.py prototype/outputs/final
+python -I paper/tools/make_post_hoc_tex.py prototype/outputs/final
+python -I paper/tools/make_fig3_fig4.py paper/tools/figure_data Fig3.tif Fig4.tif
+python -I paper/tools/make_fig5_fig6_fig9.py prototype/outputs/final Fig5.tif Fig6.tif Fig9.tif
+python -I paper/tools/make_fig7.py prototype/outputs/final/side/replay/lead_by_participation.csv Fig7.tif
+python -I paper/tools/make_fig8.py prototype/outputs/final/side_gradient/gradient_sweep.csv Fig8.tif
+```
+
+Pooling over cities (`paper/tools/make_results.py`): the unweighted mean of the per-city means, with Monte Carlo
+standard error sqrt(sum of the per-city MCSE squared) / n and intervals of mean +- 1.96 MCSE. The figures were drawn
+with matplotlib 3.10.8 and the Arial font; with another font only the text is rendered differently. `Fig1.tex` and
+`Fig2.tex` are diagrams (`pdflatex`). `paper/tools/figure_data/` holds the data behind Figs 3 and 4, extracted from the
+`large` dataset by `extract_figure_data.py`. `paper/tools/check_rerun.py <repo> <rerun_root> <archived_dir>` compares
+a rerun with the archived aggregates.
 
 ## The API
 
@@ -193,9 +265,9 @@ It is a research prototype, not a production system.
 
 ## Archive
 
-Release v1.0.1 is archived on Zenodo: [doi:10.5281/zenodo.24865167](https://doi.org/10.5281/zenodo.24865167).
-The concept DOI [10.5281/zenodo.24864832](https://doi.org/10.5281/zenodo.24864832) always resolves to the
-latest archived release.
+Release v1.1.0 adds the post hoc analyses; release v1.0.1 is archived on Zenodo:
+[doi:10.5281/zenodo.24865167](https://doi.org/10.5281/zenodo.24865167). The concept DOI
+[10.5281/zenodo.24864832](https://doi.org/10.5281/zenodo.24864832) always resolves to the latest archived release.
 
 ## Data sources and licences
 

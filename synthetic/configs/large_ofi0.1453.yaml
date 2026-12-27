@@ -1,0 +1,8 @@
+run_name: large_ofi0.1453
+seed: 20261020
+years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+cities: [dhaka_north, dhaka_south, gazipur, narayanganj, chattogram, cumilla, khulna, rajshahi, sylhet, barishal, rangpur, mymensingh]
+calibration_iterations: 18
+output_csv: false
+param_overrides:
+  clinical.ofi_incidence_per_person_year: 0.1453

@@ -1,0 +1,23 @@
+{
+  "status": "post hoc (21 December 2026): income gradient of reporting varied, renewal",
+  "run_dir": "~/dengue_alerts_data/renewal",
+  "cities": [
+    "dhaka_north",
+    "dhaka_south",
+    "gazipur",
+    "narayanganj",
+    "chattogram",
+    "cumilla",
+    "khulna",
+    "rajshahi",
+    "sylhet",
+    "barishal",
+    "rangpur",
+    "mymensingh"
+  ],
+  "onset_rule": "realcheck.define_onset, method changepoint, on true symptomatic onsets per cell-year (baseline 16 weeks, min 5)",
+  "gap_errors": "gap_se independent; gap_se_cell, gap_se_year, gap_se_cell_year clustered (equity.clustered_gap_se)",
+  "matched": "post hoc: rules at the grid threshold closest to 1 false alarms before onset per cell-year, chosen in each city (see the module docstring for the grids)",
+  "git_commit": "4e59f36",
+  "created": "2026-12-21 09:40:00"
+}

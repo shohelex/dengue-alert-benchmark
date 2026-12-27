@@ -1,0 +1,46 @@
+\documentclass[border=1mm]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\begin{document}
+\begin{tikzpicture}[x=1cm, y=1cm, font=\fontsize{8}{9.5}\selectfont,
+  hdr/.style={font=\fontsize{8.5}{10}\selectfont\bfseries, anchor=base},
+  bx/.style={draw, rounded corners=2pt, align=left, inner sep=2.5pt, anchor=north west,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+  grp/.style={fill=gray!8, rounded corners=3pt, inner sep=1.5mm},
+  arr/.style={-{Stealth[length=1.8mm]}, thick, draw=black!70}]
+\node[hdr] at (1.89, 0.33) {Data sources};
+\node[hdr] at (6.77, 0.33) {Rules and designs evaluated};
+\node[hdr] at (12.35, 0.33) {Evaluation steps};
+\node[hdr] at (17.08, 0.33) {Research question};
+\node[bx, fill=blue!8, text width=36mm, minimum height=20.7mm] (a1) at (0, 0) {\textbf{Simulator 1}\\Human--mosquito model on H3 cells, daily, calibrated to DGHS totals};
+\node[bx, fill=blue!8, text width=36mm, minimum height=20.7mm] (a2) at (0, -2.275) {\textbf{Simulator 2}\\Weekly renewal model with four serotypes; shares input data with simulator 1};
+\node[bx, fill=yellow!15, text width=36mm, minimum height=20.7mm] (a3) at (0, -4.55) {\textbf{Real data}\\DGHS district admissions; Recife notification line list};
+\node[bx, fill=orange!12, text width=38mm, minimum height=20.7mm] (b1) at (4.78, 0) {\textbf{Community rules}\\IEDCR (3 reports in 500\,m, 14 days), Singapore (2 in 150\,m), ten-report and rate rules};
+\node[bx, fill=orange!12, text width=38mm, minimum height=20.7mm] (b2) at (4.78, -2.275) {\textbf{Standard detectors}\\EARS C1--C3, seasonal methods, $R_t$ growth, hidden Markov model};
+\node[bx, fill=green!10, text width=38mm, minimum height=20.7mm] (b3) at (4.78, -4.55) {\textbf{Privacy designs}\\Federated tests; secure aggregation and local noise with differential privacy};
+\node[bx, fill=white, text width=50mm, minimum height=8.6mm] (c1) at (9.76, 0) {\textbf{(i)} Common ceiling on false alarms; thresholds cross-fitted across seeds};
+\node[bx, fill=white, text width=50mm, minimum height=8.6mm] (c2) at (9.76, -0.96) {\textbf{(ii)} A difference is claimed only if it holds on both simulators};
+\node[bx, fill=white, text width=50mm, minimum height=8.6mm] (c3) at (9.76, -1.92) {\textbf{(iii)} Misspecified reporting: saturation, seasonal drift, delay};
+\node[bx, fill=white, text width=50mm, minimum height=8.6mm] (c4) at (9.76, -2.88) {\textbf{(iv)} Thresholds tuned on earlier years, applied to real series};
+\node[bx, fill=white, text width=50mm, minimum height=8.6mm] (c5) at (9.76, -3.84) {\textbf{(v)} Participation replay with a timing control};
+\node[bx, fill=white, text width=50mm, minimum height=8.6mm] (c6) at (9.76, -4.80) {\textbf{(vi)} Equity audit on natural outbreaks, poorer and richer cells};
+\node[bx, fill=white, text width=50mm, minimum height=8.6mm] (c7) at (9.76, -5.76) {\textbf{(vii)} Privacy cost against the same test without noise; attacks};
+\node[bx, fill=red!7, text width=27mm, minimum height=37.4mm] (d1) at (15.64, 0) {\textbf{RQ1}\\Speed and accuracy of the alert rules};
+\node[bx, fill=red!7, text width=27mm, minimum height=8.6mm] (d2) at (15.64, -3.84) {\textbf{RQ2} Participation: volume or timing};
+\node[bx, fill=red!7, text width=27mm, minimum height=8.6mm] (d3) at (15.64, -4.80) {\textbf{RQ3} Equity};
+\node[bx, fill=red!7, text width=27mm, minimum height=8.6mm] (d4) at (15.64, -5.76) {\textbf{RQ4} Privacy cost in weeks};
+\begin{scope}[on background layer]
+\node[grp, fit=(a1)(a3)] (A) {};
+\node[grp, fit=(b1)(b3)] (B) {};
+\node[grp, fit=(c1)(c7)] (C) {};
+\end{scope}
+\draw[arr] (A.east) -- (B.west);
+\draw[arr] (B.east) -- (C.west);
+\foreach \i in {1,2,3,4} {\draw[arr] (c\i.east) -- (c\i.east -| d1.west);}
+\draw[arr] (c5.east) -- (d2.west);
+\draw[arr] (c6.east) -- (d3.west);
+\draw[arr] (c7.east) -- (d4.west);
+\end{tikzpicture}
+\end{document}

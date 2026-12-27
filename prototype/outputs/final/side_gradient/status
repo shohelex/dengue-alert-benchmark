@@ -1,0 +1,20 @@
+vm1 09:39:34 equity_renewal_gradient_x0.5_threshold exit=0
+vm1 09:39:34 equity_renewal_gradient_x2_threshold exit=0
+vm1 09:39:35 equity_renewal_threshold exit=0
+vm1 09:39:36 equity_renewal_gradient_x0_threshold exit=0
+vm1 09:39:40 equity_large_threshold exit=0
+vm1 09:39:59 equity_renewal_gradient_x2_changepoint exit=0
+vm1 09:39:59 equity_renewal_gradient_x0.5_changepoint exit=0
+vm1 09:40:00 equity_renewal_changepoint exit=0
+vm1 09:40:01 equity_renewal_gradient_x0_changepoint exit=0
+vm1 09:40:09 equity_large_changepoint exit=0
+vm1 09:40:09 DRIVER_DONE
+vm2 09:41:47 equity_large_gradient_x0_threshold exit=0
+vm2 09:42:25 equity_large_gradient_x0_changepoint exit=0
+vm2 09:42:25 DRIVER_DONE
+vm3 09:41:49 equity_large_gradient_x0.5_threshold exit=0
+vm3 09:42:27 equity_large_gradient_x0.5_changepoint exit=0
+vm3 09:42:27 DRIVER_DONE
+vm4 09:40:59 equity_large_gradient_x2_threshold exit=0
+vm4 09:41:24 equity_large_gradient_x2_changepoint exit=0
+vm4 09:41:24 DRIVER_DONE

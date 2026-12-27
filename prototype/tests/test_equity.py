@@ -80,3 +80,58 @@ def test_summarise_reports_clustered_errors():
     g = gaps.iloc[0]
     assert g["gap_low_minus_high"] == pytest.approx(0.75 - 0.25)
     assert {"gap_se_cell", "gap_se_year", "gap_se_cell_year"} <= set(gaps.columns)
+
+
+def test_cell_year_max_keeps_the_largest_value_of_a_week():
+    m = equity.cell_year_max(["a", "a", "a", "b"], [2023] * 4, [3, 3, 52, 0], [2.0, 5.0, 9.0, 4.0])
+    assert m["a"][2023][3] == 5.0 and m["a"][2023].sum() == 5.0 and m["b"][2023][0] == 4.0
+
+
+def _quiet(level, n=52):
+    return np.full(n, float(level))
+
+
+def test_matched_audit_picks_the_threshold_closest_to_the_target():
+    truth = {c: {2023: _quiet(0)} for c in "abcd"}
+    reports = {c: {2023: _quiet(i + 1)} for i, c in enumerate("abcd")}
+    tert = {"a": "low", "b": "low", "c": "high", "d": "high"}
+    count = {"count": (lambda y, h, pop: np.asarray(y, float), np.arange(1, 7), False)}
+    d, chosen = equity.audit_matched(truth, reports, tert, count, target=13.0)
+    c = chosen.iloc[0]
+    assert c["threshold"] == 4 and c["pre_onset_false_alarms_per_cell_year"] == pytest.approx(13.0)
+    assert not c["at_grid_end"]
+    table, _ = equity.summarise(d)
+    assert table["pre_onset_false_alarms_per_cell_year"].mean() == pytest.approx(13.0)
+    assert table.set_index("ses").loc["low", "pre_onset_false_alarms_per_cell_year"] == 0.0
+    _, chosen = equity.audit_matched(truth, reports, tert, count, target=6.5)
+    assert chosen.iloc[0]["threshold"] == 5
+    _, chosen = equity.audit_matched(truth, reports, tert, count, target=1000.0)
+    assert chosen.iloc[0]["threshold"] == 1 and chosen.iloc[0]["at_grid_end"]
+
+
+def test_matched_audit_counts_only_weeks_before_onset_and_strict_rules():
+    truth = {"e": {2023: _truth()}, "q": {2023: _quiet(0)}}
+    reports = {"e": {2023: _truth()}, "q": {2023: _quiet(1)}}
+    tert = {"e": "low", "q": "high"}
+    rules = {"ge": (lambda y, h, pop: np.asarray(y, float), [1.0, 2.0], False),
+             "gt": (lambda y, h, pop: np.asarray(y, float), [0.0, 1.0], True)}
+    d, chosen = equity.audit_matched(truth, reports, tert, rules, target=52.0)
+    by_rule = chosen.set_index("rule")
+    assert by_rule.loc["ge", "threshold"] == 1.0 and by_rule.loc["gt", "threshold"] == 0.0
+    assert by_rule["pre_onset_false_alarms_per_cell_year"].tolist() == pytest.approx([52.0, 52.0])
+    assert d.groupby("rule")["pre_onset_weeks"].sum().tolist() == [68, 68]
+    assert d[d["cell"] == "e"]["detected"].all()
+
+
+def test_matched_audit_scores_point_rules_like_the_fixed_audit():
+    truth = {"c": {2023: _truth()}}
+    size = np.zeros(52)
+    size[18], size[30] = 3, 7
+    d, chosen = equity.audit_matched(truth, {}, {"c": "low"}, {}, target=0.0,
+                                     point_scores={"p": ({"c": {2023: size}}, np.arange(2, 9), False)})
+    assert chosen.iloc[0]["threshold"] == 2 and d.iloc[0]["detected"] and d.iloc[0]["lag"] == -2
+    flags = equity.audit(truth, {}, {"c": "low"}, {}, flags={"p": {"c": {2023: size >= 3}}})
+    d3, _ = equity.audit_matched(truth, {}, {"c": "low"}, {}, target=0.0,
+                                 point_scores={"p": ({"c": {2023: size}}, [3], False)})
+    for col in ("detected", "lag", "pre_onset_alarms", "pre_onset_weeks"):
+        assert d3.iloc[0][col] == flags.iloc[0][col]

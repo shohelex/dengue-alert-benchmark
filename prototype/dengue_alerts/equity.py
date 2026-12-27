@@ -23,6 +23,17 @@ def cell_year_matrix(cells, years, bins, values=None):
     return out
 
 
+def cell_year_max(cells, years, bins, values):
+    df = pd.DataFrame({"cell": cells, "year": years, "bin": bins, "value": np.asarray(values, float)})
+    df = df[df["bin"] < N_WEEKS]
+    out = {}
+    for (cell, year), g in df.groupby(["cell", "year"]):
+        arr = np.zeros(N_WEEKS)
+        np.maximum.at(arr, g["bin"].to_numpy(), g["value"].to_numpy())
+        out.setdefault(cell, {})[int(year)] = arr
+    return out
+
+
 def ses_tertiles(ses_by_cell):
     s = pd.Series(ses_by_cell)
     return pd.qcut(s.rank(method="first"), 3, labels=["low", "middle", "high"]).astype(str)
@@ -47,6 +58,50 @@ def audit(truth, reports, tertile, detectors, flags=None, years=None, onset_kw=N
                 arr = by_cell.get(cell, {}).get(year, np.zeros(N_WEEKS, bool))
                 rows.append({**base, "rule": name, **realcheck.evaluate_unit_season(arr, onset)})
     return pd.DataFrame(rows)
+
+
+def audit_matched(truth, reports, tertile, scorers, target=1.0, point_scores=None, years=None, onset_kw=None):
+    onset_kw = onset_kw or {"baseline_weeks": 16, "min_count": 5}
+    rules = {**{k: v[1:] for k, v in scorers.items()}, **{k: v[1:] for k, v in (point_scores or {}).items()}}
+    base, onsets, pre, score = [], [], [], {name: [] for name in rules}
+    for cell, by_year in truth.items():
+        rep = reports.get(cell, {})
+        for year in sorted(by_year):
+            if years is not None and year not in years:
+                continue
+            onset = realcheck.define_onset(by_year[year], **onset_kw)
+            y = rep.get(year, np.zeros(N_WEEKS))
+            history = [rep.get(k, np.zeros(N_WEEKS)) for k in sorted(by_year) if k < year]
+            base.append({"cell": cell, "year": year, "ses": tertile[cell], "true_onsets": float(by_year[year].sum()),
+                         "reports": float(y.sum()), "onset_week": onset})
+            onsets.append(onset)
+            quiet = np.zeros(N_WEEKS, bool)
+            quiet[:realcheck.evaluate_unit_season(np.zeros(N_WEEKS, bool), onset)["pre_onset_weeks"]] = True
+            pre.append(quiet)
+            for name, (fn, _, _) in scorers.items():
+                score[name].append(np.asarray(fn(y, history, np.nan), float))
+            for name, (by_cell, _, _) in (point_scores or {}).items():
+                score[name].append(np.asarray(by_cell.get(cell, {}).get(year, np.zeros(N_WEEKS)), float))
+    pre = np.array(pre, bool).reshape(-1, N_WEEKS)
+    weeks = int(pre.sum())
+    rows, chosen = [], []
+    for name, (grid, strict) in rules.items():
+        grid = np.asarray(grid, float)
+        s = np.array(score[name], float).reshape(-1, N_WEEKS)
+        if not weeks or not grid.size:
+            continue
+        rates = np.array([52.0 * (((s > thr) if strict else (s >= thr)) & pre).sum() / weeks for thr in grid])
+        gap = np.abs(rates - target)
+        best = np.flatnonzero(np.isclose(gap, gap.min(), rtol=0, atol=1e-12))
+        best = best[np.isclose(rates[best], rates[best].min(), rtol=0, atol=1e-12)]
+        i = int(best[np.argmin(grid[best])])
+        alarms = (s > grid[i]) if strict else (s >= grid[i])
+        for b, a, onset in zip(base, alarms, onsets):
+            rows.append({**b, "rule": name, **realcheck.evaluate_unit_season(a, onset)})
+        chosen.append({"rule": name, "threshold": float(grid[i]), "target_false_alarms_per_cell_year": float(target),
+                       "pre_onset_false_alarms_per_cell_year": float(rates[i]), "cell_years": len(base),
+                       "at_grid_end": bool(grid[i] in (grid.min(), grid.max()))})
+    return pd.DataFrame(rows), pd.DataFrame(chosen)
 
 
 def clustered_gap_se(ep, clusters=("cell", "year")):
