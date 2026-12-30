@@ -68,7 +68,7 @@ def _footprint_cells(centre, cell_set):
 
 
 def inject_cell_outbreaks(cell_weeks, n_outbreaks, sizes, rng, duration_sd=0.5, centre_share=0.5,
-                          season_len=52, start_range=None, max_tries=2000):
+                          season_len=52, start_range=None, max_tries=2000, centre_p=None):
     cw = cell_weeks.sort_values(["h3_cell", "week"]).reset_index(drop=True)
     cells = list(dict.fromkeys(cw["h3_cell"]))
     weeks = np.sort(cw["week"].unique())
@@ -89,7 +89,7 @@ def inject_cell_outbreaks(cell_weeks, n_outbreaks, sizes, rng, duration_sd=0.5, 
     for o in range(n_outbreaks):
         for _ in range(max_tries):
             size = int(rng.choice(np.asarray(sizes)))
-            centre = cells[int(rng.integers(n_c))]
+            centre = cells[int(rng.integers(n_c) if centre_p is None else rng.choice(n_c, p=centre_p))]
             start = int(rng.integers(start_range[0], start_range[1]))
             fp = [cidx[c] for c in _footprint_cells(centre, cell_set)]
             y, flag = inject_outbreak(np.zeros(n_w), start, size, rng, duration_sd)

@@ -7,8 +7,8 @@ Code, configuration and results of a benchmark of outbreak alert rules for dengu
 diagnostic centres and citizens) add to detectors that run on hospital-based counts, when the reports
 pass through a privacy layer first.
 
-Real line-level reports are not public, so the benchmark runs on two independently specified synthetic
-generators with known truth. Two public real sources are used for plausibility checks: daily dengue
+Real line-level reports are not public, so the benchmark runs on two structurally different synthetic
+generators with known truth, which share part of their input data. Two public real sources are used for plausibility checks: daily dengue
 admissions per district in Bangladesh, and geocoded dengue notifications from Recife, Brazil.
 
 **No row of the synthetic data describes a real person.**
@@ -26,7 +26,7 @@ admissions per district in Bangladesh, and geocoded dengue notifications from Re
   and place), per-person and per-season report caps, k-anonymous and differentially private weekly
   releases, with privacy accounting.
 
-Rules are compared at a matched false-alarm rate (one false alarm per 52 cell-weeks), with thresholds
+Rules are compared under a common ceiling of one false alarm per 52 cell-weeks, with thresholds
 chosen on half of the seeds and scored on the other half (cross-fitting). Side analyses cover equity
 across socioeconomic levels, a replay of real notifications under simulated participation, and attacks
 on the privacy layer (home inference, membership inference).
@@ -40,7 +40,7 @@ on the privacy layer (home inference, membership inference).
 | `synthetic/validate.py`, `synthetic/RENEWAL_VALIDATION.md` | Realism checks of a generated run |
 | `synthetic/configs/`, `synthetic/params/parameters.yaml` | Run configurations; every parameter with its value and source |
 | `prototype/dengue_alerts/` | The package: detectors, privacy layer, federated detection, benchmark harness, equity audit, replay, attacks, forecasting, API |
-| `prototype/run_*.py`, `prototype/aggregate_benchmark.py` | Drivers of the benchmark and the side analyses |
+| `prototype/run_*.py`, `prototype/aggregate_benchmark.py`, `prototype/tabulate_*.py` | Drivers of the benchmark, the side analyses and the post hoc analyses, and their tables |
 | `prototype/real_forecast.py`, `prototype/score_prospective.py` | Real-data forecast backtests, a frozen prospective forecast, and its later scoring |
 | `prototype/cloud/` | Job lists, worker and post-processing scripts of the final multi-VM runs; MD5 checksums of the generator data used; the designs of the post hoc analyses (`README.md`) and their run scripts (`gradient_sweep.sh`, `posthoc_27dec/`) |
 | `prototype/deploy/` | Dockerfile and compose file for the API (not tested with Docker) |
@@ -165,6 +165,8 @@ questions, primary endpoints, seeds, decision rules and the pilot results seen b
 | `A_main_eps1.5/fixed_counts*.csv` | Cluster rules at their own counts (post hoc) |
 | `side_gradient/` | Equity audit with the income gradient of reporting varied, and at one false-alarm rate (post hoc) |
 | `posthoc_laptop/` | Post hoc analyses: four ceilings on false alarms and alert workload, the equity gap corrected for chance, the share of case reports that are dengue, and new datasets of both generators |
+| `common_rate/` | Post hoc analyses added in v1.2.0: rules at a common false-alarm rate, random alarms, the replayed runs, the split of the Recife lead, and the place of the injected outbreaks |
+| `text_checks/` | Facts about the planned datasets, the detectors run at default settings only, and the EARS detectors on the real series with the weeks before each season (v1.2.0) |
 
 Each benchmark folder holds `in_sample.csv`, `cross_fitted.csv` (primary), `paired_vs_reference.csv`,
 `paired_vs_central_z.csv`, `seeds_needed.csv` and `summary.md`. The other folders in
@@ -172,7 +174,7 @@ Each benchmark folder holds `in_sample.csv`, `cross_fitted.csv` (primary), `pair
 
 ## Post hoc analyses
 
-The analyses added in release v1.1.0 are not in the analysis plan. Each design was written before its results, in
+The analyses added in releases v1.1.0 and v1.2.0 are not in the analysis plan. For v1.1.0 each design was written before its results, in
 `prototype/cloud/README.md` (the gradient runs, and items 0 to 8); `prototype/outputs/final/posthoc_laptop/RUN_LOG.md`
 records every step with its time and checksums, including the SHA-256 of each design item, and
 `prototype/outputs/final/README.md` lists the output folders. Each `RESULTS_*.md` in `posthoc_laptop/` reports one
@@ -214,6 +216,38 @@ python -I prototype/tabulate_fixed_counts.py <runs>/A_main_eps1.5 [out.csv]
 ```
 
 The per-seed outputs of the runs are not included; the aggregates are in `prototype/outputs/final/`.
+
+### Analyses added in release v1.2.0
+
+Two further groups of post hoc analyses, described in `prototype/outputs/final/README.md`. The design of the first (rules at a
+common false-alarm rate, random alarms, the replayed runs) was not fixed before its results. The designs of the second (where the
+injected outbreaks lie) are items 9 to 11 of `prototype/cloud/README.md`, written before their runs.
+
+The tables are rebuilt from the files in this repository:
+
+```bash
+python prototype/tabulate_common_rate.py
+python prototype/tabulate_placement.py
+python prototype/tabulate_outbreak_design.py
+python prototype/tabulate_replay_split.py          # needs the Recife data
+python prototype/tabulate_realcheck_baseline.py    # needs the real data
+```
+
+The runs behind them need both planned datasets, `large` and `renewal` (seed 7001), which must match
+`prototype/cloud/data_checksums.md5`. `<sim>` is `sim1` or `sim2`, `<work>` a scratch directory; seeds 1001 to 1100:
+
+```bash
+python prototype/run_common_rate_replay.py prep <sim> <dataset_dir> <work>
+python prototype/run_common_rate_replay.py run <sim> <city> 1001 1101 <work>
+python prototype/run_common_rate_replay.py summarise <work> <out_dir>
+python prototype/run_placement_sensitivity.py run <sim> <city> 1001 1101 <work>
+python prototype/run_placement_sensitivity.py summarise <work> <out_dir>
+python prototype/run_outbreak_design.py weights <large_dir> <renewal_dir> <work>
+python prototype/run_outbreak_design.py run <sim> <city> 1001 1101 <work>
+python prototype/run_outbreak_design.py summarise <work> <out_dir>
+python prototype/tabulate_text_checks.py <large_dir> <renewal_dir>
+python prototype/tabulate_default_detectors.py <runs>    # needs the per-seed outputs
+```
 
 ### Readings, tables and figures
 

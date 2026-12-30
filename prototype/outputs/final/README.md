@@ -52,3 +52,30 @@ dataset. Checksums of the new datasets: `prototype/cloud/data_checksums_posthoc.
 are applied by `paper/tools/outcome_ofi.py` (item 5) and `outcome_item6.py` to `outcome_item8.py`, and the reports of
 items 6 to 8 are written by `paper/tools/write_results6.py` to `write_results8.py`, all with the pooling over cities of
 `paper/tools/make_results.py`. The per-seed outputs of these runs are kept outside git.
+
+## Post hoc outputs of 29 December 2026 (not in the analysis plan; design not committed before the results)
+
+All in `common_rate/`, from `prototype/run_common_rate_replay.py`, `prototype/tabulate_common_rate.py` and
+`prototype/tabulate_replay_split.py`. Every table can be made again from files in this repository; only
+`replay_curves.csv.gz` and `outbreak_areas.csv` need the datasets of the planned runs.
+
+`text_checks/` holds facts about the planned datasets that the article states and no other file gives (case reports by kind, fit
+to the calibration targets, share of onsets by month, detected epidemics by city and income third, cells without a known
+population). It is written by `prototype/tabulate_text_checks.py`, which needs those datasets and the raw Recife records. Two
+files there have their own scripts: `default_detectors.csv` (the detectors run at default settings only, on both simulators;
+`tabulate_default_detectors.py`, needs the per-seed outputs) and `realcheck_baseline.csv` (false alarms of the EARS detectors on
+the real series when they know the weeks before the season; `tabulate_realcheck_baseline.py`, needs the raw Recife records).
+
+| File | What |
+|---|---|
+| `common_rate.csv`, `common_rate_by_city.csv` | Each rule against EARS C1 at 0.5, 1 and 2 false alarms per cell-year, and the cluster rules at their own counts against EARS C1 at the same rate; six datasets |
+| `privacy_common_rate.csv`, `privacy_common_rate_by_city.csv` | The privacy designs (season budget of 3) against the test without noise at the same rates |
+| `random_alarms.csv` | Each rule against alarms raised at random at its false-alarm rate, on the outbreak areas of the planned runs |
+| `replay_curves.csv.gz`, `outbreak_areas.csv` | The planned runs replayed on finer threshold grids, with and without the outbreaks (means over 100 seeds) |
+| `ears_c1_step.csv`, `replay_common_rate.csv`, `without_outbreaks.csv` | From the replay: the step of EARS C1, the comparison at a common rate under other choices, and the outbreak areas alerted without outbreaks |
+| `runs_common_rate.csv` | From the replay: the comparison at a common rate with a run of alert weeks counted as one false alarm |
+| `rate_known_population.csv` | From the replay: the rate rule with and without its alerts in cells that have no known population, at a common rate and under the ceiling |
+| `recife_split.csv` | The lead over the hospital stream in Recife by whether that stream detected the epidemic |
+| `recife_common_rate.csv`, `recife_comparator_curves.csv` | The lead with the hospital stream, and with all notifications, read at the false-alarm rate of the community stream; false alarms, missed epidemics and lag of both comparators by threshold |
+| `placement.csv`, `placement_curves.csv.gz` | 30 December 2026, items 9 and 10 of `prototype/cloud/README.md`: the planned outbreaks with their cases at other points (`run_placement_sensitivity.py`) |
+| `outbreak_design.csv`, `outbreak_design_curves.csv.gz` | 30 December 2026, item 11: centre cell, placement of the cases and baseline of EARS crossed (`run_outbreak_design.py`, `tabulate_outbreak_design.py`) |

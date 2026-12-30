@@ -37,7 +37,7 @@ def own_count_rows(root):
             assert a.cities == 12 and b.cities == 12
             out.append(f"{name} & {num(a.mean_delay_penalised)} & {num(a.sensitivity)} & {num(a.ppv)} & "
                        f"{num(a.false_alarms_per_cell_year)} & -- & --\\\\")
-            for r, label in ((a, "at the ceiling"), (b, "at the rule's rate")):
+            for r, label in ((a, "at the ceiling"), (b, "allowed the rule's rate")):
                 out.append(f"\\quad against EARS C1 {label} & {num(r.reference_mean_delay_penalised)} & "
                            f"{num(r.reference_sensitivity)} & {num(r.reference_ppv)} & "
                            f"{num(r.reference_false_alarms_per_cell_year)} & {ci(r.diff_mean, r.diff_lo, r.diff_hi)} & "
@@ -270,15 +270,79 @@ def replication_rows(root):
     return out
 
 
+COMMON = (("ears_c3", "EARS C3"), ("rate_per_100k", "Rate per 100,000"), ("fixed_count_7d", "Count in 7 days"),
+          ("fixed_count_14d", "Count in 14 days"), ("iedcr_500m_14d", "IEDCR rule (500 m)"),
+          ("nea_150m_14d", "Singapore rule (150 m)"), ("rt_growth", "Growth ($R_t$)"))
+FAMILY = (("large", "large_s20261021", "large_s20261022"), ("renewal", "renewal_s7002", "renewal_s7003"))
+
+
+def few(n):
+    return "" if n == 12 else f"$^{{{int(n)}}}$"
+
+
+def common_row(d, setting, rule, dataset):
+    x = d[(d.setting == setting) & (d.rule == rule) & (d.dataset == dataset)]
+    assert len(x) == 1, (setting, rule, dataset, len(x))
+    return x.iloc[0]
+
+
+def equal_rows(root):
+    d = pd.read_csv(Path(root) / "common_rate" / "common_rate.csv")
+    out = []
+    for setting, rules in (("rate 1", COMMON), ("own count", OWN)):
+        for rule, name in rules:
+            cells = [name]
+            for planned, *new in FAMILY:
+                p, q = common_row(d, setting, rule, planned), [common_row(d, setting, rule, s) for s in new]
+                cells += [ci(p["diff"], p.lo, p.hi) + few(p.cities), f"{int(p.slower)}/{int(p.faster)}",
+                          ", ".join(num(x["diff"], 2, True) + few(x.cities) for x in q)]
+            out.append(" & ".join(cells) + "\\\\")
+    return out
+
+
+def chance_rows(root):
+    d = pd.read_csv(Path(root) / "common_rate" / "random_alarms.csv")
+    out = []
+    for setting, rules in (("tuned", (("ears_c1", "EARS C1"),) + COMMON), ("own count", OWN)):
+        for rule, name in rules:
+            cells = [name]
+            for sim in (1, 2):
+                x = d[(d.setting == setting) & (d.rule == rule) & (d.simulator == sim)]
+                assert len(x) == 1
+                x = x.iloc[0]
+                cells += [num(x.sensitivity) + few(x.cities), num(x.sensitivity_random), num(x.delay), num(x.delay_random), str(int(x.cities_later))]
+            out.append(" & ".join(cells) + "\\\\")
+    return out
+
+
+DESIGN = [(s, c, p) for s in (1, 2) for c in ("cells", "residents", "epidemics") for p in ("spread", "within_200m")]
+
+
+def design_rows(root):
+    d = pd.read_csv(Path(root) / "common_rate" / "outbreak_design.csv")
+    d = d[d.baseline == "full"].set_index(["comparison", "rule", "simulator", "centre", "placement"])
+    out = []
+    for comparison, rules in (("ceiling 1", COMMON[:-1]), ("rate 1", COMMON[:-1]), ("own count", OWN)):
+        for rule, name in rules:
+            cells = [name]
+            for key in DESIGN:
+                x = d.loc[(comparison, rule, *key)]
+                assert x.cities == 12 or (comparison == "ceiling 1" and rule in ("ears_c3", "rate_per_100k") and x.cities >= 10)
+                cells.append(num(x["diff"], 2, True) + ("$^{*}$" if x.lo <= 0 <= x.hi else ""))
+            out.append(" & ".join(cells) + "\\\\")
+    return out
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
-    for title, rows in (("Table 6", own_count_rows(root)), ("Table 12", table_f(root)),
-                        ("Table 13", table_g(root)), ("Table 14", table_h(root))):
+    for title, rows in (("Table 6", own_count_rows(root)), ("Table 15", table_f(root)),
+                        ("Table 16", table_g(root)), ("Table 17", table_h(root))):
         print(f"%%% {title}")
         print("\n".join(rows))
         print()
     print("%%% median true cases per epidemic cell-year without the gradient:", epidemic_sizes(root))
-    for title, f in (("Table 7", share_rows), ("Table 9", ceiling_rows), ("Table 17", replication_rows)):
+    for title, f in (("Table 7", share_rows), ("Table 9", ceiling_rows), ("Table 10", equal_rows),
+                     ("Table 11", chance_rows), ("Table 12", design_rows), ("Table 20", replication_rows)):
         try:
             rows = f(root)
         except FileNotFoundError as e:

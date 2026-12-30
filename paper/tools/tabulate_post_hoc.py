@@ -47,7 +47,7 @@ for gen, name in (("denguesim", "Simulator 1"), ("renewal", "Simulator 2")):
         print(f"  {label:24s} {m:+.2f} [{m - h:+.2f}, {m + h:+.2f}], {n} cities")
 
 print()
-print("Table 10: real-data checks (epidemics, detected %, warned by onset %, alerts per unit-year before onset)")
+print("Table 12: real-data checks (epidemics, detected %, warned by onset %, alerts per unit-year before onset)")
 for f, name in (("bangladesh_districts_summary.csv", "Bangladesh districts"), ("recife_neighbourhoods_summary.csv", "Recife neighbourhoods")):
     d = pd.read_csv(root.parent / "realcheck_threshold" / f)
     print(name)

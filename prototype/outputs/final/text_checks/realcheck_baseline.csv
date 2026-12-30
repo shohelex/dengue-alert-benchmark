@@ -1,0 +1,25 @@
+series,rule,baseline,false_alarms_per_year,epidemics,detected
+Districts,"EARS C1, k = 3",season,1.6756,173,96.5318
+Districts,"EARS C1, k = 3",blind weeks not at risk,2.2338,173,96.5318
+Districts,"EARS C1, k = 5.5",season,0.7521,173,83.8150
+Districts,"EARS C1, k = 5.5",blind weeks not at risk,1.0027,173,83.8150
+Districts,EARS C2,season,2.2278,173,98.2659
+Districts,EARS C2,blind weeks not at risk,3.2824,173,98.2659
+Districts,EARS C3,season,4.4936,173,100.0000
+Districts,EARS C3,blind weeks not at risk,6.6210,173,100.0000
+Districts 2025,"EARS C1, k = 3",season,2.4778,60,90.0000
+Districts 2025,"EARS C1, k = 3",blind weeks not at risk,3.4853,60,90.0000
+Districts 2025,"EARS C1, k = 5.5",season,1.1893,60,63.3333
+Districts 2025,"EARS C1, k = 5.5",blind weeks not at risk,1.6729,60,63.3333
+Districts 2025,EARS C2,season,3.1715,60,95.0000
+Districts 2025,EARS C2,blind weeks not at risk,5.0475,60,95.0000
+Districts 2025,EARS C3,season,6.5413,60,100.0000
+Districts 2025,EARS C3,blind weeks not at risk,10.4105,60,100.0000
+Recife neighbourhoods,"EARS C1, k = 3",season,2.4388,230,90.4348
+Recife neighbourhoods,"EARS C1, k = 3",full,2.7809,230,90.4348
+Recife neighbourhoods,"EARS C1, k = 5.5",season,0.5545,230,58.6957
+Recife neighbourhoods,"EARS C1, k = 5.5",full,0.6309,230,58.6957
+Recife neighbourhoods,EARS C2,season,2.9180,230,93.4783
+Recife neighbourhoods,EARS C2,full,3.3936,230,93.4783
+Recife neighbourhoods,EARS C3,season,7.5444,230,97.8261
+Recife neighbourhoods,EARS C3,full,8.9918,230,97.8261

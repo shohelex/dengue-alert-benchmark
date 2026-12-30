@@ -1,0 +1,35 @@
+simulator,fact,value
+1,case reports,507770
+1,"case reports: confirmed tests, facility stream",180875
+1,"case reports: citizen reports, not fake",283919
+1,case reports: fake,42976
+1,calibration target,355744
+1,simulated reported admissions,354434
+1,"city-years with a target of at least 1,000",28
+1,of these within 15%,14
+1,monthly factor: share at the lower bound,0.292659
+1,monthly factor: share at the upper bound before rescaling,0.506944
+1,true onsets: share in month 7,0.101663
+1,true onsets: share in month 8,0.14623
+1,true onsets: share in month 9,0.208239
+1,true onsets: share in month 10,0.295758
+1,true onsets: share in month 11,0.191142
+1,true onsets: share in month 12,0.0263116
+2,case reports,220002
+2,"case reports: confirmed tests, facility stream",117856
+2,"case reports: citizen reports, not fake",102146
+2,case reports: fake,0
+2,calibration target,314760
+2,simulated reported admissions,354670
+2,"city-years with a target of at least 1,000",25
+2,of these within 15%,16
+2,true onsets: share in month 7,0.0170815
+2,true onsets: share in month 8,0.0659211
+2,true onsets: share in month 9,0.210729
+2,true onsets: share in month 10,0.41268
+2,true onsets: share in month 11,0.22345
+2,true onsets: share in month 12,0.0609568
+1,parameter entries with a source,91
+1,of these an assumption,66
+,Recife notifications used,101259
+,of these hospitalised with a valid date,2934

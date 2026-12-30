@@ -1,0 +1,21 @@
+simulator,setting,rule,diff,lo,hi,slower,faster,cities,mean_rate
+1,rate 0.5,rate_per_100k,0.189791,-0.372123,0.751705,6,6,12,0.602413
+1,rate 1,rate_per_100k,0.344241,-0.043915,0.732397,7,5,12,1.016698
+1,rate 2,rate_per_100k,0.545231,0.271607,0.818856,11,1,12,2.000000
+1,ceiling 1,rate_per_100k,-0.650799,-1.570447,0.268849,4,7,11,0.712043
+1,"ceiling 1, cities of the planned comparison",rate_per_100k,-0.650799,-1.570447,0.268849,4,7,11,0.712043
+1,rate 0.5,rate_known_population,0.387907,-0.206802,0.982616,7,5,12,0.500000
+1,rate 1,rate_known_population,0.704340,0.084469,1.324210,9,3,12,1.000000
+1,rate 2,rate_known_population,1.011218,0.388260,1.634175,11,1,12,2.000000
+1,ceiling 1,rate_known_population,0.021838,-1.159718,1.203395,5,7,12,0.621946
+1,"ceiling 1, cities of the planned comparison",rate_known_population,-0.219274,-1.389975,0.951427,4,7,11,0.630318
+2,rate 0.5,rate_per_100k,-0.315574,-0.782534,0.151386,2,10,12,0.500000
+2,rate 1,rate_per_100k,0.018448,-0.259749,0.296645,5,7,12,1.000000
+2,rate 2,rate_per_100k,0.183676,-0.052409,0.419761,6,6,12,1.950500
+2,ceiling 1,rate_per_100k,-1.162647,-1.870446,-0.454848,2,10,12,0.628673
+2,"ceiling 1, cities of the planned comparison",rate_per_100k,-1.162647,-1.870446,-0.454848,2,10,12,0.628673
+2,rate 0.5,rate_known_population,0.079277,-0.422063,0.580618,5,7,12,0.500000
+2,rate 1,rate_known_population,0.359148,-0.047599,0.765896,7,5,12,1.000000
+2,rate 2,rate_known_population,0.456096,0.082975,0.829216,9,3,12,1.950500
+2,ceiling 1,rate_known_population,-0.645426,-1.566903,0.276052,4,8,12,0.558846
+2,"ceiling 1, cities of the planned comparison",rate_known_population,-0.645426,-1.566903,0.276052,4,8,12,0.558846

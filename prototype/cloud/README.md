@@ -179,5 +179,50 @@ results were computed; its SHA-256 is recorded in the run log.
    planned share with the 95% intervals not overlapping; partly replicated when this holds on one seed or for one
    rule only; not replicated otherwise. Jobs of (a) run before those of (b).
 
+9. **Where the injected cases lie inside an outbreak** (added on 30 December 2026 at 07:05, after all other results and
+   before the code of this item was run). The benchmark draws each injected case
+   uniformly in its cell (0.74 km2), half of them in the cells around the centre, so rules that count cases within 500 m or
+   150 m see a more diffuse outbreak than rules that count the cases of a cell. Real dengue cases often gather within a few
+   hundred metres. If this explained why the cluster rules were slower than EARS C1, the main result would be a product of
+   the design. The injected outbreaks of the planned runs (seeds 1001-1100, same random stream, sizes, places, weeks and
+   thinning; both planned datasets) are scored again by `prototype/run_placement_sensitivity.py` with their cases at other
+   points: `spread` (planned), `cell_place` (the cases of an outbreak in one cell at one point), `one_place` (all cases of
+   an outbreak at one point of the centre cell, the counts by cell unchanged: the most favourable case for the cluster
+   rules, since EARS C1 still sees the outbreak spread) and `one_place_all` (the counts moved too, so that every rule sees
+   the same concentrated outbreak). Outcome: difference in penalised delay from EARS C1, mean over cities with a 95% t
+   interval over cities, for the IEDCR rule and Singapore's rule, in three comparisons: tuned count under the ceiling of one
+   false alarm per cell-year (planned grids; threshold chosen on the mean over all seeds), tuned count at a common rate of
+   one, and own count (three; two) at the rule's own rate. Reading, for the IEDCR rule on each simulator and in each
+   comparison: the planned direction is *robust to placement* if the mean difference stays above zero under all placements;
+   it *depends on placement* if the mean difference is below zero under `cell_place` or `one_place_all`; and if it is below
+   zero under `one_place` only, it holds unless outbreaks are far more concentrated than the counts that EARS C1 reads.
+   If the rule is faster than EARS C1 on both simulators under `cell_place` or `one_place_all` in the first comparison, the
+   main statement has to be made conditional on placement. The count rules are reported beside it for
+   `one_place_all`, without a reading.
+
+10. **Injected cases within 200 m of one point** (added on 30 December 2026 at 07:16, after the results of item 9 and before
+   its own). Item 9 showed that the result for the IEDCR rule on the second simulator and for Singapore's rule on both depends
+   on placement, but one single point for a whole outbreak is an extreme. A fifth placement is therefore run with the same code
+   and comparisons: each case at a point drawn uniformly within 200 m of the outbreak's point, counted in the cell where it
+   falls, for every rule. No new reading: the direction of each comparison is reported beside those of item 9. The four
+   placements of item 9 are run again and must not change.
+
+11. **Where the outbreaks are, and the first weeks of the year** (added on 30 December 2026 at 07:24, before its run). A
+   check of the code found two more choices of the planned benchmark whose effect had not been examined. (a) The
+   centre cell of an injected outbreak is drawn with equal probability from all cells, also cells without residents, while
+   natural epidemics occur where people live. (b) The scored year is cut off from the weeks before it for EARS C1 and C3,
+   which therefore cannot alert in its first seven and nine weeks; the other rules read the earlier weeks. The check scored
+   both on the planned datasets, one at a time, with 10 to 100 seeds, so the direction of these results was known when this
+   item was written; not known were their combination with each other and with item 9, and the results over all seeds.
+   `prototype/run_outbreak_design.py` crosses them, seeds 1001-1100: centre cell drawn from all cells (planned), by
+   residents, or by the natural epidemics of the cell (a city with fewer than ten uses residents, the rule of the planned
+   sizes); cases at random in their cell (planned) or within 200 m of one point; EARS with the season only (planned) or
+   with the full baseline. Comparisons and intervals as in item 9, for the IEDCR rule and, beside it, the other rules; the
+   count rules also with a window that moves with every report. Check: the planned combination must equal the replay.
+   Reading, for the IEDCR rule against EARS C1 with the full baseline, on each simulator and in each comparison: the
+   planned direction is *robust* if the mean difference is above zero in all six combinations of centre and placement, and
+   *depends on the design* if it is below zero in any. The text then says "slower than EARS C1" only for a simulator where
+   the direction is robust in all three comparisons, and otherwise that the simulations do not settle it.
+
 Scripts: `prototype/run_benchmark_counted.py`, `prototype/run_equity_alarms.py`, `prototype/tabulate_amoc.py`,
 `prototype/tabulate_equity_chance.py`; item 5 also `synthetic/renewalsim.py --ofi-per-person-year`. Outputs: `prototype/outputs/final/posthoc_laptop/`.
